@@ -16,7 +16,7 @@ prerequisites: ["Python 101"]
 
 قواعد جدار النار هي حواجز الأمان للشبكة ، قاعدة واحدة مضبوطة خطأ يمكن أن تفتح منفذًا للإنترنت أو تحجب حركة مرور مشروعة بصمت. يبني هذا المشروع أداة سطر أوامر تدير مجموعة قواعد كبيانات منظمة: تكتب القواعد في Python، وتتحقق منها بحثًا عن التعارضات، وتحاكي كيف ستمر حركة المرور الحقيقية عبر القواعد، وتنشر التغييرات كفارق مقابل الحالة الحالية مع تراجع بأمر واحد. الهدف أداة تجعل إدارة جدار النار قابلة للتدقيق والعكس بدلًا من أن تكون مخيفة وغامضة.
 
-هذا يفترض أساسيات Python ، لا شيء من تحليل البيانات مطلوب. المشروع اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة.
+هذا يفترض أساسيات Python ، لا شيء من تحليل البيانات مطلوب. المشروع اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة.
 
 ## 🎯 ما ستفعله
 
@@ -33,9 +33,9 @@ prerequisites: ["Python 101"]
 
 **Google Colab وKaggle Notebooks وBinder** تعمل لتجربة الأداة. يثبّت الدفتر الحزم نفسها ويستخدم الكود نفسه؛ ويستخدم قواعد نموذجية وحركة مرور محاكاة بدلًا من لمس إعدادات جدار النار الحقيقية.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/firewall-rules/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/firewall-rules/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ffirewall-rules%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/firewall-rules/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/firewall-rules/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ffirewall-rules%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

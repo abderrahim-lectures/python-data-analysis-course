@@ -20,7 +20,7 @@ prerequisites:
 
 كل جهاز يمتلئ بصور تطلب جميعها المعاملة نفسها ، تحجيم هنا، علامة مائية هناك، رفع سطوع في كل مكان. يبني هذا المشروع مجموعة أدوات لمعالجة الصور باستخدام Pillow: تحميل الصور وفحصها، وتطبيق فلاتر وتحسينات لونية، والقص والتحجيم دون تشويه، وإضافة علامات مائية شفافة، ومعالجة مجلد كامل من الصور في تمريرة واحدة.
 
-هذا يفترض إنهاء Python 101 وإلمامًا أساسيًا بالملفات والمجلدات ، لا يُشترط أي شيء من تحليل البيانات. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض إنهاء Python 101 وإلمامًا أساسيًا بالملفات والمجلدات ، لا يُشترط أي شيء من تحليل البيانات. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -36,9 +36,9 @@ prerequisites:
 
 **دفاتر Google Colab وBinder** تعمل جيدًا أيضًا: يعكس الدفتر كل خطوة، ويُثبَّت Pillow بأمر `!pip install Pillow` واحد، ويمكنك رفع صورة أو استخدام صور الاختبار الحتمية نفسها التي يولّدها الإعداد. **JupyterLite** هو المسار الوحيد الذي يُفضَّل تجنبه: إذ يشغّل Python في المتصفح دون طبقة حزم أصلية، لذا لا يمكن تثبيت Pillow هناك ، استخدم شارات الدفاتر أدناه أو المسار المحلي بدلًا منه.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/image-editor/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/image-editor/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fimage-editor%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/image-editor/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/image-editor/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fimage-editor%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

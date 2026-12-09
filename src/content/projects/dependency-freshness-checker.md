@@ -9,7 +9,7 @@ author: abderrahim-adrabi
 
 Every real Python project accumulates dependencies, and every dependency eventually falls behind, a security fix ships, a bug gets patched, a new feature lands, and your `pyproject.toml` just... doesn't know. This project builds the tool that tells you: a real CLI that reads a `pyproject.toml`, asks PyPI's public API what the current version of each dependency actually is, and reports which ones you're behind on, the same category of tool as `pip list --outdated`, but one you understand completely because you built it yourself.
 
-This is optional and ungraded, a good fit once you've finished Python 101 (no Data Analysis or API-key experience needed, this project uses no paid or gated service at all). See [Real-World Projects](/projects) for the full, growing list.
+This is optional and ungraded, a good fit once you've finished Python 101 (no Data Analysis or API-key experience needed, this project uses no paid or gated service at all). See [Real-World Projects](/projects/) for the full, growing list.
 
 ## 🎯 What you'll do
 
@@ -26,9 +26,9 @@ This is optional and ungraded, a good fit once you've finished Python 101 (no Da
 
 **Google Colab, Kaggle Notebooks, or Binder** also work, since this project needs no API key or GPU, a real, runnable notebook version lives at [`examples/dependency-freshness-checker/notebook.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/dependency-freshness-checker/notebook.ipynb). Click a badge to launch it directly, no local install at all:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/dependency-freshness-checker/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/dependency-freshness-checker/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fdependency-freshness-checker%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/dependency-freshness-checker/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/dependency-freshness-checker/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fdependency-freshness-checker%2Fnotebook.ipynb)
 
 Be honest with yourself about the tradeoff, though: a notebook can only check whatever sample `pyproject.toml` content you paste into it, not point at a real project folder on disk the way the local CLI can.
 

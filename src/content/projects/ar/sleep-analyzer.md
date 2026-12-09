@@ -16,7 +16,7 @@ prerequisites: ["python-101/file-io", "python-101/strings", "python-101/datetime
 
 كل متتبع نوم في جوهره جدول بيانات صغير مع حكم: سجّل متى ذهبت إلى الفراش ومتى استيقظت، واطرح للحصول على المدة، وقارنها بهدف، ولاحظ ما إذا كان متوسطك يزحف نحو الصحة أو بعيدًا عنها على مدار أسبوع. يبني هذا المشروع ذلك ، واجهة أوامر تسجّل ليلة، وتلتقط المصيدة الكلاسيكية للنوم بعد منتصف الليل، وتقيّم كل ليلة على المدة والاتساق، وتقرأ السجل كاملًا للمقارنة أسبوعًا بأسبوع. لا سوار لياقة و لا EEG: «المستشعر» هو أنت تكتب وقتين، والتحليل هو `datetime` وحسابات بايثون خالصة. إنه أصغر شيء في هذه الدورة ما زال يبدو كأداة حقيقية ستستخدمها فعلًا.
 
-يفترض هذا أساسيات بايثون ، النصوص، datetime، إدخال/إخراج الملفات، الدوال. اختياري وغير مُقيَّم؛ راجع [المشاريع الواقعية](/ar/مشاريع) للقائمة الكاملة.
+يفترض هذا أساسيات بايثون ، النصوص، datetime، إدخال/إخراج الملفات، الدوال. اختياري وغير مُقيَّم؛ راجع [المشاريع الواقعية](/ar/مشاريع/) للقائمة الكاملة.
 
 ## 🎯 ما ستفعله
 
@@ -34,9 +34,9 @@ prerequisites: ["python-101/file-io", "python-101/strings", "python-101/datetime
 
 **تعالج Google Colab ودفاتر Kaggle وBinder *التحليل* بأمانة** ، حسابات المدة وتقييم الجودة ومتوسطات CSV هي بايثون خالصة وتعمل بشكل مماثل في دفتر، حيث يُعرض رسم الاتجاه أو جدول المتوسطات كنتاج خلية. الشيء الوحيد الذي لا يستطيع الدفتر فعله هو *طلب المدخلات تفاعليًا* بالطريقة التي تفعلها المحطة الطرفية ، لذلك في دفتر ستُغذّي قائمة إدخالات مكتوبة أو محمّلة من CSV بدلًا من `input()`. كلاهما نفس المحرك؛ يختلف مصدر الإدخال فقط.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/sleep-analyzer/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/sleep-analyzer/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsleep-analyzer%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/sleep-analyzer/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/sleep-analyzer/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsleep-analyzer%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

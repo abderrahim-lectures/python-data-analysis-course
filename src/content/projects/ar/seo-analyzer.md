@@ -19,7 +19,7 @@ prerequisites:
 
 لكل موقع إشارات SEO خفية ، أوصاف وصفية، وتسلسل عناوين، ووسوم Open Graph ، تحدد ما إذا كانت محركات البحث ترتّبه جيدًا أو تدفنه. يبني هذا المشروع عدة أدوات تجلب أي URL وتستخرج تلك الإشارات وتسجّلها مقابل أفضل الممارسات وتولّد تقريرًا منظمًا يمكنك مقارنته عبر عدة صفحات، كل ذلك بمكتبات بايثون خالصة تعمل في أي مكان.
 
-يفترض هذا أساسيات Python وأساسيات HTML ومكتبة `requests` (المغطاة في الإعداد) ، لا شيء من تحليل البيانات مطلوب. إنه اختياري وغير مصنّف؛ راجع [المشاريع الواقعية](/ar/مشاريع) للقائمة الكاملة والمتنامية.
+يفترض هذا أساسيات Python وأساسيات HTML ومكتبة `requests` (المغطاة في الإعداد) ، لا شيء من تحليل البيانات مطلوب. إنه اختياري وغير مصنّف؛ راجع [المشاريع الواقعية](/ar/مشاريع/) للقائمة الكاملة والمتنامية.
 
 ## 🎯 ما ستفعله
 
@@ -42,9 +42,9 @@ prerequisites:
 **تعمل Binder وKaggle Notebooks** أيضًا، إذ لا حاجة إلى GPU أو اعتماديات أصلية.
 
 - **شغّله في المتصفح.** هناك دفتر ملاحظات تفاعلي جاهز ، افتحه على Colab أو Kaggle أو Binder وتابع خطوة بخطوة.
-  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/seo-analyzer/notebook.ar.ipynb)
-  [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/seo-analyzer/notebook.ar.ipynb)
-  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fseo-analyzer%2Fnotebook.ar.ipynb)
+  [![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/seo-analyzer/notebook.ar.ipynb)
+  [![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/seo-analyzer/notebook.ar.ipynb)
+  [![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fseo-analyzer%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

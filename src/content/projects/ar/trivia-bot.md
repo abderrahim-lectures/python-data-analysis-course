@@ -1,6 +1,7 @@
 ---
 title: "بناء بوت Trivia على Discord"
 description: "ابنِ بوتًا بـ`discord.py` يشغّل جولات Trivia في خادم، ويتتبّع النقاط على لوحة متصدّرين دائمة، ويمكنه توليد أسئلة جديدة حول أي موضوع باستخدام LLM مجاني."
+difficulty: "beginner"
 ---
 
 
@@ -8,9 +9,9 @@ description: "ابنِ بوتًا بـ`discord.py` يشغّل جولات Trivia 
 
 بوت `discord.py` حيّ يشغّل جولات Trivia في خادم: انشر سؤالًا، واجمع الإجابات ضمن مهلة زمنية، واكشف من أجاب إجابة صحيحة، واحتفظ بلوحة متصدّرين دائمة عبر الجولات. تتوقف معظم بوتات Trivia عند بنك أسئلة ثابت ، يضيف هذا البوت لمسة تناسب دورة Python: يمكنه أيضًا توليد سؤال جديد حول أي موضوع في الحال باستخدام LLM مجاني، بدلًا من الاكتفاء دائمًا بالسؤال من قائمة جاهزة.
 
-يفترض هذا Python بمستوى 101. لا يتطلب أي مشروع واقعي آخر قبله، رغم أنه إذا كنت قد بنيت بالفعل [ابنِ تطبيق RAG](/ar/مشاريع/rag-notes)، فسيبدو إعداد LLM المجاني أدناه مألوفًا.
+يفترض هذا Python بمستوى 101. لا يتطلب أي مشروع واقعي آخر قبله، رغم أنه إذا كنت قد بنيت بالفعل [ابنِ تطبيق RAG](/ar/مشاريع/rag-notes/)، فسيبدو إعداد LLM المجاني أدناه مألوفًا.
 
-هذا اختياري وغير مُقيَّم. راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا اختياري وغير مُقيَّم. راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -32,8 +33,8 @@ description: "ابنِ بوتًا بـ`discord.py` يشغّل جولات Trivia 
 
 مع ذلك، فإن توليد الأسئلة والتسجيل *أسفل* البوت هما مجرد دوال عادية تشغّل خلية واحدة في كل مرة، وهو بالضبط ما تجيده دفاتر الملاحظات. تفتح الشارات أدناه دفتر ملاحظات يولّد أسئلة LLM حقيقية حول بضعة مواضيع نموذجية ويشغّل بضعة "لاعبين" وهميين عبر منطق التسجيل، لترى كليهما يعمل دون تثبيت أي شيء محليًا. إنه يتوقف عمدًا قبل طبقة Discord ، من أجل ذلك، عُد إلى هنا وشغّل `bot.py` محليًا أو في Codespaces كما هو موصوف أعلاه.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/trivia-bot/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/trivia-bot/notebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/trivia-bot/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/trivia-bot/notebook.ar.ipynb)
 
 ## الإعداد
 

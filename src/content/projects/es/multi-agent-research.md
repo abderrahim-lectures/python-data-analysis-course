@@ -1,6 +1,7 @@
 ---
 title: "Construye un Asistente de Investigación Multi-Agente"
 description: "Da el salto del playground en el navegador a Python real: construye un pequeño sistema multi-agente, un planificador, un investigador y un escritor, que descompone una pregunta de investigación y sintetiza un informe real, usando los sub-agentes de deepagents de LangChain y un LLM de nivel gratuito."
+difficulty: "advanced"
 ---
 
 
@@ -8,9 +9,9 @@ description: "Da el salto del playground en el navegador a Python real: construy
 
 Un único agente con una pila de herramientas y un largo prompt de sistema funciona bien para tareas pequeñas, pero empieza a flaquear una vez que una tarea tiene *fases* genuinamente distintas que piden instrucciones diferentes, planificar en qué indagar, investigar de verdad cada pieza, y luego escribir todo. Este proyecto divide ese trabajo entre tres agentes pequeños y con instrucciones estrechas en lugar de uno grande: un **planificador** que descompone una pregunta de investigación en un puñado de sub-preguntas, un **investigador** que responde cada sub-pregunta por su cuenta, y un **escritor** que sintetiza todo en un informe final, coordinados con la función de sub-agentes `deepagents` de LangChain.
 
-Esto asume Python 101, y se construye directamente sobre el [proyecto Agente de IA](/es/proyectos/ai-agent), misma librería `deepagents`, misma configuración de API de nivel gratuito, misma idea de un modelo decidiendo qué llamar y cuándo, solo que aplicada a delegar sub-tareas completas en lugar de llamar herramientas individuales. Hacer ese proyecto primero no es estrictamente requerido, pero es una vía de entrada mucho más suave que empezar aquí en frío.
+Esto asume Python 101, y se construye directamente sobre el [proyecto Agente de IA](/es/proyectos/ai-agent/), misma librería `deepagents`, misma configuración de API de nivel gratuito, misma idea de un modelo decidiendo qué llamar y cuándo, solo que aplicada a delegar sub-tareas completas en lugar de llamar herramientas individuales. Hacer ese proyecto primero no es estrictamente requerido, pero es una vía de entrada mucho más suave que empezar aquí en frío.
 
-Esto es opcional y no calificado. Consulta [Proyectos del mundo real](/es/proyectos) para la lista completa y creciente.
+Esto es opcional y no calificado. Consulta [Proyectos del mundo real](/es/proyectos/) para la lista completa y creciente.
 
 ## 🎯 Lo que harás
 
@@ -28,9 +29,9 @@ Esto es opcional y no calificado. Consulta [Proyectos del mundo real](/es/proyec
 
 **Google Colab, Kaggle Notebooks, o Binder** también funcionan, ya que nada aquí necesita GPU, cada paso es solo una llamada API a un LLM de nivel gratuito. Una versión real y ejecutable en notebook de este proyecto vive en el repositorio en [`examples/multi-agent-research/notebook.es.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/multi-agent-research/notebook.es.ipynb), haz clic en una insignia de abajo para lanzarlo con cero configuración local, sin necesidad de archivo `.env` (pide tu clave API interactivamente con `getpass` en su lugar):
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/multi-agent-research/notebook.es.ipynb)
-[![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/multi-agent-research/notebook.es.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fmulti-agent-research%2Fnotebook.es.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/multi-agent-research/notebook.es.ipynb)
+[![Open in Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/multi-agent-research/notebook.es.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fmulti-agent-research%2Fnotebook.es.ipynb)
 
 Es una forma de menor fidelidad de experimentar el proyecto que un proyecto `uv` local real, pero perfectamente funcional para probar la idea rápidamente.
 

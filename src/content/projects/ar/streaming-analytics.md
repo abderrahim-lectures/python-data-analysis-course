@@ -20,7 +20,7 @@ prerequisites:
 
 اللوحات التي تعرض "المستخدمين النشطين الآن" لا إعادة حساب قاعدة البيانات الكاملة في كل نبضة ، بل تستهلك تدفقًا لا نهائيًا من الأحداث وتحتفظ بنافذة صغيرة محدّثة باستمرار لما حدث للتو. يبني هذا المشروع ذلك المحرك بلغة بايثون النقية: مولّد يُصدر تدفق أحداث واقعيًا، ونافذة منزلقة تُحدّث المتوسطات، واكتشاف القمم مقارنةً بخط أساس متحرك، وانضمام يربط عمليات الشراء بالصفحات التي سبقتها، وأخيرًا ذاكرة مؤقتة محدودة تبطئ التدفق عند القمم بدلاً من انفجار الذاكرة.
 
-يُفترض هنا أساسيات بايثون ومعرفة المولّدات ، لا حاجة لحزم خارجية أو أي شيء من تحليل البيانات. هذا اختياري وغير مُقيَّم؛ راجع [المشاريع الواقعية](/ar/مشاريع) للقائمة الكاملة المتنامية.
+يُفترض هنا أساسيات بايثون ومعرفة المولّدات ، لا حاجة لحزم خارجية أو أي شيء من تحليل البيانات. هذا اختياري وغير مُقيَّم؛ راجع [المشاريع الواقعية](/ar/مشاريع/) للقائمة الكاملة المتنامية.
 
 ## 🎯 ما ستفعله
 
@@ -36,9 +36,9 @@ prerequisites:
 
 **Google Colab و Kaggle Notebooks و Binder** تشغّل كل الخطوات بشكل متماثل، لأن لا تبعيّات خارجية للتثبيت ولا ملفات تحتاج أن تبقى بين الخلايا. التنبيه الصادق: خلايا الدفتر تستبدل *مخرجات الطرفية* للمحرك بمخرجات الدفتر، فما تفقده هو إحساس "أعد تشغيل التدفق وشاهد التغيّر". استخدم الشارات لرؤية خط التدفق الكامل بنقرة واحدة، وانتقل إلى `uv` المحلي حين تريد توجيه المولّد إلى ملف أو مأخذ حقيقي.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/streaming-analytics/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/streaming-analytics/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fstreaming-analytics%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/streaming-analytics/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/streaming-analytics/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fstreaming-analytics%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

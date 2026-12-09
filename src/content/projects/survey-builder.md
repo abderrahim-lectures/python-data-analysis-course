@@ -20,7 +20,7 @@ author: abderrahim-adrabi
 
 Surveys are everywhere, feedback forms, market research, course evaluations, and behind every one is a structured engine: question types, validation, conditional branching, and analysis. This project builds that engine from scratch: a set of Python classes that model different question types (multiple choice, rating scales, open text), a runner that sequences questions with branching logic, and a pandas pipeline that converts raw responses into frequency charts and cross-tabulations.
 
-This assumes Python basics including classes, lists, and dicts, and comfort with `input()`, nothing beyond. It's optional and ungraded; see [Real-World Projects](/projects) for the full, growing list.
+This assumes Python basics including classes, lists, and dicts, and comfort with `input()`, nothing beyond. It's optional and ungraded; see [Real-World Projects](/projects/) for the full, growing list.
 
 ## 🎯 What you'll do
 
@@ -41,9 +41,9 @@ This project runs almost anywhere, pandas and matplotlib are pure Python, and th
 **Locally with `uv`** is the recommended path for running the real interactive survey loop (Step 2) where `input()` prompts you question by question, follow the Setup section below.
 
 - **Run it in your browser.** An interactive companion notebook is ready, open it in Colab, Kaggle, or Binder and follow along top-to-bottom.
-  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/survey-builder/notebook.ipynb)
-  [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/survey-builder/notebook.ipynb)
-  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsurvey-builder%2Fnotebook.ipynb)
+  [![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/survey-builder/notebook.ipynb)
+  [![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/survey-builder/notebook.ipynb)
+  [![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsurvey-builder%2Fnotebook.ipynb)
 
 ## Setup
 

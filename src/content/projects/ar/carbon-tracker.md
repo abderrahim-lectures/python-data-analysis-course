@@ -21,7 +21,7 @@ learningObjectives:
 
 خياراتك اليومية تنبعث منها كربون: قيادة 10 كيلومترات ليست كركوب الدراجة 10 كيلومترات ولا كالقطار 10 كيلومترات، وأكل اللحم ليس كأكل النبات. يبني هذا المشروع **متتبّع كربون** صغيرًا نزيهًا في الطرفية ، سكربت Python واحد يعرف كم كيلوغرامًا من مكافئ ثاني أكسيد الكربون يكلف كل نشاط، ويعمل خلال أسبوع نموذجي من مدخلات تنقّل وتحكُّم غذائي وكهرباء، ويجمع كل شيء باليوم وبالفئة، ويرسم مخطط أعمدة ASCII، ويفحص الأسبوع مقابل ميزانية، ويحفظ كل شيء في CSV، ويصبح أخيرًا أمرًا حقيقيًا بأوامر فرعية `add` و`report` و`reset`. يستخدم المكتبة القياسية فقط ، لا تركيبات، لا عشوائية، فالأرقام التي تراها هنا هي الأرقام التي ستراها بالضبط.
 
-هذا يفترض قوائم وقواميس Python وحلقات `for` واستخدامًا أساسيًا للطرفية. إنه مشروع اختياري غير مُقيَّم ، راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية. كل قطعة تعمل على تركيب Python أساسي (3.10+).
+هذا يفترض قوائم وقواميس Python وحلقات `for` واستخدامًا أساسيًا للطرفية. إنه مشروع اختياري غير مُقيَّم ، راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية. كل قطعة تعمل على تركيب Python أساسي (3.10+).
 
 ## 🎯 ما ستفعله
 
@@ -42,9 +42,9 @@ touch carbon_tracker.py
 
 **Google Colab وKaggle Notebooks وBinder** تعمل أيضًا ، كل كتلة Python عادي، لا حزم طرف ثالث. جَرٍّ شبيه بالطرفية (`% python3 carbon_tracker.py …`) غير متاح في الدفاتر؛ هناك تستطيع استدعاء دوال CLI مباشرة. الـCSV والقيم متطابقة في كل مكان.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/carbon-tracker/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/carbon-tracker/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcarbon-tracker%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/carbon-tracker/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/carbon-tracker/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcarbon-tracker%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

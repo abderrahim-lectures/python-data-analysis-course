@@ -22,7 +22,7 @@ author: abderrahim-adrabi
 
 Real code arrives messy: trailing spaces at line ends, `#comment` with no space, two blank lines where one belongs, and indentation that skipped the 4-space rule. This project builds a **code formatter**, a small terminal tool that reads a Python file, applies only *safe* whitespace-and-comment normalizations, collapses blank-line runs, checks indentation, prints a report of exactly what changed, and writes the cleaned copy to `formatted.py`. It deliberately limits itself to whitespace and comment spacing (never renames or reorders code), so running it can't break the program. Pure standard library, deterministic, and it becomes a real command: `python3 code_formatter.py messy.py`.
 
-This assumes file I/O and basic string methods. It is an optional, ungraded project, see [Real-World Projects](/projects) for the full, growing list.
+This assumes file I/O and basic string methods. It is an optional, ungraded project, see [Real-World Projects](/projects/) for the full, growing list.
 
 ## 🎯 What you'll do
 
@@ -43,9 +43,9 @@ touch code_formatter.py
 
 **Google Colab, Kaggle Notebooks, and Binder** also run every block; in a notebook you'd call the functions directly (`format_source(...)`) instead of the sys.argv path. The constants are identical everywhere.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/code-formatter/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/code-formatter/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcode-formatter%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/code-formatter/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/code-formatter/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcode-formatter%2Fnotebook.ipynb)
 
 ## Setup
 

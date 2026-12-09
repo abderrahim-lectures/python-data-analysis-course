@@ -21,7 +21,7 @@ author: abderrahim-adrabi
 
 A task that lives nowhere doesn't get done. This project builds the smallest genuinely useful task manager: a command-line tool that stores tasks in a JSON file, lets you add them with a priority, a project, and a deadline, list and filter them, mark them done, and render the whole backlog as a kanban-style board right in the terminal. It's pure standard library, you'll learn dataclasses, JSON persistence, and a little date math, and end up with a tool you'll actually run daily.
 
-This assumes Python 101 and comfort running scripts from a terminal, nothing beyond that is required. It's optional and ungraded; see [Real-World Projects](/projects) for the full, growing list.
+This assumes Python 101 and comfort running scripts from a terminal, nothing beyond that is required. It's optional and ungraded; see [Real-World Projects](/projects/) for the full, growing list.
 
 ## 🎯 What you'll do
 
@@ -37,9 +37,9 @@ This assumes Python 101 and comfort running scripts from a terminal, nothing bey
 
 **Google Colab, Kaggle Notebooks, and Binder** can each run the code cells perfectly well, they all have Python and the standard library. The honest caveat is that a notebook's filesystem is ephemeral: your `tasks.json` may not survive across sessions, so treat those paths as "see the logic run once" rather than "keep my real tasks". Use the badges to try the code, and switch to local `uv` for the tool you actually rely on.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/task-manager/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/task-manager/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ftask-manager%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/task-manager/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/task-manager/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ftask-manager%2Fnotebook.ipynb)
 
 ## Setup
 

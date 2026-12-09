@@ -21,7 +21,7 @@ learningObjectives:
 
 Toda app real eventualmente se bloquea en un backend que no está listo, un servicio de pagos sin sandbox, un feed de clima caído, una API de una colega aún en diseño. Un *servidor mock* es el sustituto honesto: corre en tu máquina, habla HTTP en localhost y responde las mismas rutas que tu backend real, así tu frontend, tus pruebas y tus demos nunca esperan el deploy de alguien más. Este proyecto construye ese servidor desde cero: plantillas de ruta como `/users/<id>` se vuelven despachadores que extraen parámetros, las cadenas de consulta y los cuerpos JSON se reflejan de vuelta para inspección, una ruta flaky falla según un cronograma, y un grabador integrado reproduce cada llamada para atrapar regresiones antes de que exista producción. Corre en la biblioteca estándar. Cada ejemplo de esta guía es determinista, el mismo despacho devuelve el mismo JSON cada vez, así que puedes verificar cada afirmación mientras construyes.
 
-Esto asume funciones, clases y manejo de JSON. Es un proyecto opcional y no calificado, consulta [Proyectos del mundo real](/es/proyectos) para la lista completa y creciente.
+Esto asume funciones, clases y manejo de JSON. Es un proyecto opcional y no calificado, consulta [Proyectos del mundo real](/es/proyectos/) para la lista completa y creciente.
 
 ## 🎯 Lo que harás
 
@@ -37,9 +37,9 @@ Esto asume funciones, clases y manejo de JSON. Es un proyecto opcional y no cali
 
 **Google Colab, Kaggle Notebooks y Binder** ejecutan cada paso sin modificar. La red de los notebooks es suficientemente permisiva para las partes del despachador en proceso; el bloque final opcional de cableado en vivo también funciona en Binder y localmente, mantenlo efímero (puerto `0`) para que nunca choque con otro proceso.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/api-mock-server/notebook.es.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/api-mock-server/notebook.es.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fapi-mock-server%2Fnotebook.es.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/api-mock-server/notebook.es.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/api-mock-server/notebook.es.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fapi-mock-server%2Fnotebook.es.ipynb)
 
 ## Configuración
 

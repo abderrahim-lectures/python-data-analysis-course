@@ -22,7 +22,7 @@ author: abderrahim-adrabi
 
 "Automated machine learning" in the tutorials lives on a server you rent. This project runs the same idea on your laptop: a small auto-pilot that takes raw rows, cleans them with a chained pipeline, races a handful of models with proper cross-validation, tunes the promising ones with a grid search, and exports a serialized winner you can reload anywhere. Along the way it teaches the discipline real ML libraries encode: **the train/test split is decided before any tuning**, the **imputer and scaler learn from training data only**, and a **grid search tuned on CV can still disagree with the test set**, this project makes all three observable with small, hand-generated data. The dataset is synthetic (network traffic stats that correlate with a healthy/unhealthy status), so every number in this guide is reproducible from a fixed seed.
 
-This assumes pandas, basic sklearn, and some numpy. It is an optional, ungraded project, see [Real-World Projects](/projects) for the full, growing list. Installs two packages (`pandas`, `scikit-learn`), `uv` makes this painless.
+This assumes pandas, basic sklearn, and some numpy. It is an optional, ungraded project, see [Real-World Projects](/projects/) for the full, growing list. Installs two packages (`pandas`, `scikit-learn`), `uv` makes this painless.
 
 ## 🎯 What you'll do
 
@@ -43,9 +43,9 @@ uv add pandas scikit-learn joblib
 
 **Google Colab, Kaggle Notebooks, and Binder** run every step unmodified, both platforms ship pandas and scikit-learn preinstalled. The synthetic data and fixed seeds make the notebook output identical across machines.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/automl-pipeline/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/automl-pipeline/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fautoml-pipeline%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/automl-pipeline/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/automl-pipeline/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fautoml-pipeline%2Fnotebook.ipynb)
 
 ## Setup
 

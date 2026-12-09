@@ -154,18 +154,18 @@ describe('routeSegments', () => {
 
   test('href builders localize nav + interior words with base prefix', () => {
     const dec = (p: string) => decodeURIComponent(p);
-    expect(learnHref('en', '', 'python-101', trackWord('en', 'hard'), 'lessons', '01-x')).toBe('/learn/python-101/hard/lessons/01-x');
-    expect(dec(learnHref('ar', '', 'python-101', trackWord('ar', 'normal'), 'وحدات', 'a'))).toBe('/ar/تعلم/python-101/عادي/وحدات/a');
-    expect(dec(projectsHref('es', '', ...[] as string[]))).toBe('/es/proyectos');
-    expect(progressHref('fr', '')).toBe('/fr/progression');
-    expect(playgroundHref('ar', '')).toBe('/ar/playground');
-    expect(learnHref('en', '/base/', 'python-101', 'normal', 'modules', 'm1')).toBe('/base/learn/python-101/normal/modules/m1');
+    expect(learnHref('en', '', 'python-101', trackWord('en', 'hard'), 'lessons', '01-x')).toBe('/learn/python-101/hard/lessons/01-x/');
+    expect(dec(learnHref('ar', '', 'python-101', trackWord('ar', 'normal'), 'وحدات', 'a'))).toBe('/ar/تعلم/python-101/عادي/وحدات/a/');
+    expect(dec(projectsHref('es', '', ...[] as string[]))).toBe('/es/proyectos/');
+    expect(progressHref('fr', '')).toBe('/fr/progression/');
+    expect(playgroundHref('ar', '')).toBe('/ar/playground/');
+    expect(learnHref('en', '/base/', 'python-101', 'normal', 'modules', 'm1')).toBe('/base/learn/python-101/normal/modules/m1/');
   });
 
   test('module/lesson hrefs compose interior words', () => {
     const dec = (p: string) => decodeURIComponent(p);
-    expect(dec(moduleHref('fr', '', 'data-analysis', 'hard', 'm1'))).toBe('/fr/apprendre/data-analysis/difficile/modules/m1');
-    expect(dec(lessonHref('ar', '', 'data-analysis', 'normal', 'l9'))).toBe('/ar/تعلم/data-analysis/عادي/دروس/l9');
+    expect(dec(moduleHref('fr', '', 'data-analysis', 'hard', 'm1'))).toBe('/fr/apprendre/data-analysis/difficile/modules/m1/');
+    expect(dec(lessonHref('ar', '', 'data-analysis', 'normal', 'l9'))).toBe('/ar/تعلم/data-analysis/عادي/دروس/l9/');
   });
 });
 

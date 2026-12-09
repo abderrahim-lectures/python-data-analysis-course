@@ -20,7 +20,7 @@ author: abderrahim-adrabi
 
 Every real data job looks like this: take orders from a CSV and customers from a JSON, join them, drop the rows that don't belong, sum things up, and write the result somewhere a tool can query. That pattern, **Extract, Transform, Load**, is what this project builds with nothing but the standard library: a CSV extractor, a JSON extractor, a transform that cleans and joins with every skip reported, aggregation that answers "revenue by city", and a SQLite load that is *idempotent*: run it five times, still exactly four rows. The final step hardens the whole thing against its most common production failure, a missing source file, without leaving the warehouse in a half-written state. No pandas. No framework. Just `csv`, `json`, and `sqlite3` doing a real job.
 
-This assumes Python 101, lists, dicts, loops, functions, plus comfortable file reading and a terminal. Nothing here needs numpy or pandas. It's optional and ungraded; see [Real-World Projects](/projects) for the full, growing list.
+This assumes Python 101, lists, dicts, loops, functions, plus comfortable file reading and a terminal. Nothing here needs numpy or pandas. It's optional and ungraded; see [Real-World Projects](/projects/) for the full, growing list.
 
 ## 🎯 What you'll do
 
@@ -38,9 +38,9 @@ This assumes Python 101, lists, dicts, loops, functions, plus comfortable file r
 
 **Google Colab, Kaggle Notebooks, or Binder** work, the notebook at [`examples/etl-pipeline/notebook.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/etl-pipeline/notebook.ipynb) runs the identical ETL on the bundled sample sources in memory.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/etl-pipeline/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/etl-pipeline/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fetl-pipeline%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/etl-pipeline/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/etl-pipeline/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fetl-pipeline%2Fnotebook.ipynb)
 
 ## Setup
 

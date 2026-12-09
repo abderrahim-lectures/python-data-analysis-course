@@ -1,7 +1,7 @@
 ---
 title: "Ajuster pour une seconde variable"
 description: "La régression multiple comme remède au paradoxe de Simpson : ce que signifie un coefficient ajusté, et quand l'ajustement empire les choses."
-module: "applied-statistics"
+module: "inference-and-reporting"
 order: 18
 difficulty: "advanced"
 estimatedMinutes: 35

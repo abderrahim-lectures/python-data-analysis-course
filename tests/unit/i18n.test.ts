@@ -42,16 +42,16 @@ describe('message files stay complete and translated', () => {
   );
   // Keys that intentionally read the same in every locale: brand names
   // (Pyodide, "Python 101", GitHub, "Students Performance in Exams"),
-  // shell/commands, the shared "Changelog"/"Module"/"Site"/"Playground"/
-  // "Normal"/"XP" labels, and the message-format schema field. Reviewed
-  // 2026-09-08: "Changelog"/"Playground" could legitimately be translated
-  // (es "Registro de cambios", fr "Terrain de jeu") — flagged for the
-  // translation backlog rather than force-changed mid-migration.
+  // shell/commands, the shared "Module"/"Site"/"Normal"/"XP" labels, the
+  // "Contact" nav word (same word in French), and the message-format schema
+  // field. "Changelog" and "Playground" were on this list as a migration
+  // concession and are now genuinely translated in es/fr/ar, so they are
+  // enforced by the parity test below.
   const SHARED = new Set([
     '$schema', 'credits_entry_1_name', 'credits_entry_3_name',
-    'footer_changelog', 'footer_github', 'footer_python_101', 'footer_site_col',
+    'footer_github', 'footer_python_101', 'footer_site_col',
     'home_hub_track_1_name', 'home_terminal_line_1',
-    'module_label', 'playground_title',
+    'module_label',
     'track_1_name', 'track_normal_label', 'xp_toast',
     // Progress page: the XP acronym, the K/D/A gaming acronym, the external
     // study citation, and the French rank "Bronze" are universal tokens that
@@ -64,6 +64,8 @@ describe('message files stay complete and translated', () => {
     // Learn hub: "modules" is the same word in French; "lessons" is genuinely
     // translated everywhere (leçons, lecciones, دروس).
     'learn_hub_modules',
+    // Contact page nav word: "Contact" is the same word in French.
+    'nav_contact',
     // Progress guide: "Engagement" is the same word in French, matching the
     // learn-hub "modules" precedent.
     'progress_guide_report_engagement',
@@ -158,20 +160,6 @@ describe('shared layout', () => {
     expect(src).not.toContain('Zero installs, zero boring.</p>');
   });
 
-  test('the onboarding card starts hidden so it cannot flash', () => {
-    expect(src).toMatch(/id="onboarding"[^>]*\shidden/);
-  });
-
-  test('the onboarding card is a non-blocking region, not a modal dialog', () => {
-    // A dismissible corner card, not a full-screen modal: no "dialog" and no
-    // aria-modal, so it never steals focus or blocks the page. role="region"
-    // rather than role="status", because status makes the card one atomic
-    // announcement and flattens the <ol> of steps inside it.
-    expect(src).toContain('role="region"');
-    expect(src).not.toContain('role="dialog"');
-    expect(src).not.toContain('aria-modal');
-    expect(src).toContain('aria-labelledby="onboarding-title"');
-  });
 });
 
 describe('module pages have proper structure', () => {

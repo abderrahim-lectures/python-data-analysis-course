@@ -16,7 +16,7 @@ prerequisites: ["python-101/file-io", "python-101/strings", "python-101/data-str
 
 Le web est construit sur les sites statiques, un dossier d'articles en texte brut, une étape de rendu, et un amoncellement de fichiers HTML qui n'ont besoin ni de serveur, ni de base de données, ni de framework JavaScript pour être servis. Ce projet construit un générateur de site statique miniature : il lit un dossier `posts/` de fichiers Markdown, analyse le frontmatter YAML de chacun pour le titre/date/tags, rend le corps en HTML et produit un `site/` complet avec une page d'index et des listes d'articles filtrés par tag, la même forme que les moteurs derrière mille vrais blogs.
 
-Cela suppose Python 101, entrées-sorties de fichiers, chaînes, dictionnaires et fonctions. Rien de plus : pas de framework, pas de base de données, pas de services externes. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets) pour la liste complète.
+Cela suppose Python 101, entrées-sorties de fichiers, chaînes, dictionnaires et fonctions. Rien de plus : pas de framework, pas de base de données, pas de services externes. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets/) pour la liste complète.
 
 ## 🎯 Ce que tu vas faire
 
@@ -34,9 +34,9 @@ Cela suppose Python 101, entrées-sorties de fichiers, chaînes, dictionnaires e
 
 **Google Colab, Kaggle Notebooks et Binder sont un moyen correct de *voir la mécanique tourner*, mais faibles pour la récompense.** Le notebook ci-dessous génère un faux dossier `posts/` en mémoire et rend le site complet vers un répertoire que tu peux inspecter cellule par cellule, donc l'analyse, le templating et l'assemblage tournent tous honnêtement. Ce qu'il ne fait pas bien, c'est la vraie boucle de *toi qui écris ton propre post.md et qui actualises la page* ; c'est un exercice système-de-fichiers-plus-navigateur, ce que le chemin local ou Codespace te donne. Utilise le notebook pour apprendre les étapes ; passe à `uv` quand tu veux publier.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/markdown-blog-engine/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/markdown-blog-engine/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fmarkdown-blog-engine%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/markdown-blog-engine/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/markdown-blog-engine/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fmarkdown-blog-engine%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

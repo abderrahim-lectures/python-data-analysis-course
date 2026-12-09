@@ -20,7 +20,7 @@ prerequisites:
 
 Chaque lien que tu partages dans un chat est une courte chaîne qui cache une plus longue, et une redirection qui dit à celui qui la possède exactement à quelle fréquence, d'où et quel jour elle est cliquée. Ce projet construit ce service de bout en bout : des codes courts base62 stockés dans SQLite, un clic enregistré à chaque redirection, des analytics que tu peux interroger, et enfin une vraie couche FastAPI pour pouvoir `curl` ton propre raccourcisseur. C'est une petite mais complète API adossée à une base de données, la forme derrière de nombreux services de production.
 
-Cela suppose Python 101 et un peu de familiarité avec les API REST et `curl`, rien d'Analyse de Données n'est requis. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets) pour la liste complète et croissante.
+Cela suppose Python 101 et un peu de familiarité avec les API REST et `curl`, rien d'Analyse de Données n'est requis. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets/) pour la liste complète et croissante.
 
 ## 🎯 Ce que tu vas faire
 
@@ -36,9 +36,9 @@ Cela suppose Python 101 et un peu de familiarité avec les API REST et `curl`, r
 
 **Google Colab, Kaggle Notebooks et Binder** exécutent tout le moteur (SQLite vit heureusement dans un notebook, et le notebook d'exemple exerce même l'API via le `TestClient` de FastAPI sans lier de port). L'honnêteté impose de préciser : un notebook est un chemin d'essai pour la partie *service*, tu n'y laisseras pas un serveur de longue durée tourner, et le fichier SQLite est éphémère. Utilise les badges pour l'expérience moteur + test-client, et exécute `uvicorn` en local quand tu veux la vraie chose.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/url-shortener/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/url-shortener/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Furl-shortener%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/url-shortener/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/url-shortener/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Furl-shortener%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

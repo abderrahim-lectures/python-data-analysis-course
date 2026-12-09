@@ -17,6 +17,8 @@ A free, browser-based Python and data analysis course — no installs required u
 
 Everything is searchable and filterable: the 136 projects by tag and difficulty, and all 272 lessons from a search box on the learn hub that matches titles, descriptions, tags and module names in the reader's own language.
 
+Questions, corrections and feedback go through a [contact page](https://pyda-course.online/contact/) available in all four locales; the page carries no email address, so address scrapers have nothing to harvest.
+
 Run entirely in the browser: every lesson's code is a runnable cell powered by Pyodide (Python compiled to WebAssembly) — hit ▶ Run and it executes right on the page, no install, no account. A dedicated [playground page](https://pyda-course.online/playground) offers a big scratch editor with a ⛶ "open in full-screen editor" button on every lesson cell. Each lesson also ships a generated `.ipynb` companion (see `notebooks/`) with one-click Colab/Kaggle/Binder/nbviewer/Deepnote badges for anyone who wants a real Jupyter environment, and bundled datasets (CSVs under `public/datasets/`, served via a manifest) are mounted into the in-browser filesystem automatically so `open('students-performance.csv')` just works.
 
 The whole site ships in four languages — English, Arabic (right-to-left), Spanish and French — with translated URL segments, so a lesson lives at `/learn/python-101/normal/lessons/01-printing`, `/ar/تعلم/python-101/عادي/دروس/01-printing`, `/es/aprender/...` and `/fr/apprendre/...`.
@@ -25,9 +27,9 @@ See [`plan/`](./plan/README.md) for the full design plan and rationale behind ev
 
 ## Screenshots
 
-| Homepage + onboarding | Lesson + playground | Progress & badges | Mobile |
+| Homepage | Lesson + playground | Progress & badges | Mobile |
 |---|---|---|---|
-| ![Homepage with the onboarding card](./static/img/screenshots/homepage.png) | ![Lesson page with runnable cells](./static/img/screenshots/lesson-page.png) | ![Progress page with badges](./static/img/screenshots/progress-page.png) | ![Mobile lesson view](./static/img/screenshots/mobile-lesson.png) |
+| ![Homepage](./static/img/screenshots/homepage.png) | ![Lesson page with runnable cells](./static/img/screenshots/lesson-page.png) | ![Progress page with badges](./static/img/screenshots/progress-page.png) | ![Mobile lesson view](./static/img/screenshots/mobile-lesson.png) |
 
 ## Learning objectives
 
@@ -51,7 +53,7 @@ By the end of the course, a student can:
 
 ## Architecture
 
-An interactive runtime architecture diagram is in [architecture.html](https://pyda-course.online/architecture.html) (source: `public/architecture.html`) — open it locally in a browser. It shows the three paths that matter: the static Astro build, the browser-side Python runtime (a shared Pyodide Web Worker, terminated by the Stop control, with the `js`-bridge guard), and the Supabase telemetry path (anonymous session reuse, then page views).
+An interactive runtime architecture diagram is in [architecture.html](https://pyda-course.online/architecture.html) (source: `public/architecture.html`) — open it locally in a browser. It maps the three paths that matter: the static Astro build, the browser-side Python runtime (a shared Pyodide Web Worker, terminated by the Stop control, with the `js`-bridge guard), and the consent-gated analytics path. Fonts and the Colab/Kaggle/Binder badges are self-hosted, so a first visit makes no third-party request; when the footer toggle allows analytics, gtm.js loads, the container's enhanced measurement records page views (including soft navigations), and the page itself only pushes client-error/CSP events.
 
 That file is generated, not hand-written: it is an [Archify](https://github.com/tt-a1i/archify) diagram pinned to a commit, and it carries source evidence for each node. Regenerate it with the archify skill (`node .claude/skills/archify/bin/archify.mjs finalize architecture <candidate> public/architecture.html --repo-root . --quality showcase`); `skills-lock.json` records the version the current file was built with. The skill itself is gitignored — reinstall it with `npx skills add https://archify.si --skill archify --agent claude-code --copy`. `scripts/inject-csp.mjs` gives the generated page the same hash-based CSP every Astro page already has.
 

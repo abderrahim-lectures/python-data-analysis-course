@@ -3,6 +3,7 @@
 // through projectsHref() so locale paths are always correct (Bug B fix).
 import {projectArtEmoji, DIFFICULTY_COLORS, type Difficulty} from '../../lib/projectArt';
 import {projectsHref, type Locale} from '../../lib/routeSegments';
+import {tagLabel} from '../../lib/tagLabels';
 import {m} from '../../paraglide/messages.js';
 
 interface Props {
@@ -22,7 +23,7 @@ const diffColor = DIFFICULTY_COLORS[diff];
 const diffLabel = `difficulty_${diff}` as 'difficulty_beginner' | 'difficulty_intermediate' | 'difficulty_advanced';
 const scaffold = diff === 'advanced' ? 'open' : diff === 'intermediate' ? 'partial' : 'full';
 const scaffoldKey = `project_scaffold_${scaffold}` as 'project_scaffold_full' | 'project_scaffold_partial' | 'project_scaffold_open';
-const haystack = `${title} ${description} ${tags.join(' ')}`.toLowerCase();
+const haystack = `${title} ${description} ${tags.map((t) => `${t} ${tagLabel(locale, t)}`).join(' ')}`.toLowerCase();
 const tagIcon = (t: string): string => projectArtEmoji([t]);
 ---
 
@@ -36,7 +37,7 @@ const tagIcon = (t: string): string => projectArtEmoji([t]);
     <h2>{title}</h2>
     <p>{description}</p>
     <div class="card__tags">
-      {tags.slice(0, 3).map((t) => <span class="chip">{tagIcon(t)} {t}</span>)}
+      {tags.slice(0, 3).map((t) => <span class="chip">{tagIcon(t)} {tagLabel(locale, t)}</span>)}
     </div>
   </div>
 </a>

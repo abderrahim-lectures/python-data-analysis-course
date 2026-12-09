@@ -1,28 +1,58 @@
 // Maps raw Pyodide error messages to beginner-friendly hints shown in the
-// cell output. Purely string logic so it's unit-testable without a DOM.
+// cell output. The exception patterns stay English (they match CPython's own
+// messages); the *hint* is resolved per locale by the caller, with the
+// English map below as the fallback.
 
-export const BEGINNER_ERRORS: Record<string, string> = {
-  'SyntaxError: invalid syntax': "Python can't understand that line. Check for missing colons (:), unmatched parentheses, or quotes.",
-  'TypeError: can only concatenate': "You're trying to add text and a number. Use str() to convert the number first.",
-  'NameError: name': "Python doesn't recognize that name. Did you spell it correctly? Names are case-sensitive.",
-  'IndentationError: unexpected indent': "Python uses indentation. Check your spaces vs tabs — be consistent.",
-  'IndentationError: expected an indented block': "After a colon (:), the next line must be indented.",
-  'ZeroDivisionError': "You can't divide by zero. Check your denominator.",
-  'ValueError: invalid literal for int()': "Can't convert that to a number. Make sure it's digits only.",
-  'ModuleNotFoundError': "This package isn't available in the browser. Try importing built-in Python modules only.",
+export type ErrorHintKey =
+  | 'syntax'
+  | 'concat'
+  | 'name'
+  | 'indent'
+  | 'indent_block'
+  | 'zero_division'
+  | 'int_literal'
+  | 'module'
+  | 'eof'
+  | 'file';
+
+const ERROR_PATTERNS: Array<[string, ErrorHintKey]> = [
+  ['SyntaxError: invalid syntax', 'syntax'],
+  ['TypeError: can only concatenate', 'concat'],
+  ['NameError: name', 'name'],
+  ['IndentationError: unexpected indent', 'indent'],
+  ['IndentationError: expected an indented block', 'indent_block'],
+  ['ZeroDivisionError', 'zero_division'],
+  ['ValueError: invalid literal for int()', 'int_literal'],
+  ['ModuleNotFoundError', 'module'],
   // The cell's input fields were used up: the code asked input() for more
   // values than were supplied (typically a loop). Say what to do instead of
   // leaving the beginner with a bare traceback.
-  'EOFError': 'This cell ran out of input values. Add one more value to the fields above the output, then run it again.',
+  ['EOFError', 'eof'],
   // Files are only preloaded when the page names them literally somewhere, so
   // a path built from a variable can 404 inside the virtual filesystem.
-  'FileNotFoundError': "That file isn't loaded in this page. Check the spelling, and open it by its literal name once (e.g. open('data.csv')) so the page knows to load it.",
-  'No such file or directory': "That file isn't loaded in this page. Check the spelling, and open it by its literal name once (e.g. open('data.csv')) so the page knows to load it.",
+  ['FileNotFoundError', 'file'],
+  ['No such file or directory', 'file'],
+];
+
+export const BEGINNER_ERRORS: Record<ErrorHintKey, string> = {
+  syntax: "Python can't understand that line. Check for missing colons (:), unmatched parentheses, or quotes.",
+  concat: "You're trying to add text and a number. Use str() to convert the number first.",
+  name: "Python doesn't recognize that name. Did you spell it correctly? Names are case-sensitive.",
+  indent: 'Python uses indentation. Check your spaces vs tabs — be consistent.',
+  indent_block: 'After a colon (:), the next line must be indented.',
+  zero_division: "You can't divide by zero. Check your denominator.",
+  int_literal: "Can't convert that to a number. Make sure it's digits only.",
+  module: "This package isn't available in the browser. Try importing built-in Python modules only.",
+  eof: 'This cell ran out of input values. Add one more value to the fields above the output, then run it again.',
+  file: "That file isn't loaded in this page. Check the spelling, and open it by its literal name once (e.g. open('data.csv')) so the page knows to load it.",
 };
 
-export function friendlyError(msg: string): string {
-  for (const [pattern, hint] of Object.entries(BEGINNER_ERRORS)) {
-    if (msg.includes(pattern)) return hint;
+export function friendlyError(
+  msg: string,
+  hints?: Partial<Record<ErrorHintKey, string>>,
+): string {
+  for (const [pattern, key] of ERROR_PATTERNS) {
+    if (msg.includes(pattern)) return hints?.[key] ?? BEGINNER_ERRORS[key];
   }
   return msg;
 }
@@ -34,6 +64,8 @@ export interface ExplainContext {
   code: string;
   /** Localized suffix for the "load the dataset first" hint. */
   loadDatasetFirstHint: string;
+  /** Locale-resolved beginner hints; omitted in tests and English contexts. */
+  hints?: Partial<Record<ErrorHintKey, string>>;
 }
 
 export interface ExplainedError {
@@ -47,14 +79,14 @@ export interface ExplainedError {
 /**
  * Turns a raw Pyodide error into the two lines the output panel shows.
  *
- * Beyond the static map above there is one context-dependent case: a name that
- * should exist but hasn't been created yet usually means the page's
+ * Beyond the pattern map above there is one context-dependent case: a name
+ * that should exist but hasn't been created yet usually means the page's
  * dataset-loading cell hasn't been run. That is only worth saying when the
  * missing name is literally assigned by another cell (`df = pd.read_csv(...)`)
  * and this cell does not load data itself.
  */
 export function explainRunError(raw: string, ctx: ExplainContext): ExplainedError {
-  let hint = friendlyError(raw);
+  let hint = friendlyError(raw, ctx.hints);
   const missing = raw.match(/NameError: name '([^']+)' is not defined/)?.[1];
   if (
     missing &&

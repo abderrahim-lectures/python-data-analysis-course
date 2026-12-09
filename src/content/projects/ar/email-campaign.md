@@ -19,7 +19,7 @@ learningObjectives:
 
 إرسال نشرة حقيقية يعني إدارة مجموعة فوضوية من سير العمل الصغيرة: قالب فيه `{{first_name}}` يُملأ فعلًا، وقائمة مشتركين فيها صف تالف يجب ألا يُسقط الإرسال، وسجل صندوق صادر لما صدر *بالضبط*، ومعدلات فتح ونقر محسوبة من سجل تتبع، و، الجزء الذي يسأل عنه كل مسوّق أولًا، أيّ سطرَي الموضوع فتحه الناس فعلًا. يبني هذا المشروع خط الأنابيب كاملًا بلغة Python نقية. لا إرسال، ولا خادم، ولا SMTP: "التسليم" هو كتابة سجل صندوق صادر، والأرقام حقيقية بقدر ما هي عند أي أداة مستضافة.
 
-هذا يفترض إنهاء Python 101 ، القوائم، القواميس، الحلقات، الدوال ، مع إلمام مريح بـ `csv`/`json`. لا يُشترط أي شيء من تحليل البيانات. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض إنهاء Python 101 ، القوائم، القواميس، الحلقات، الدوال ، مع إلمام مريح بـ `csv`/`json`. لا يُشترط أي شيء من تحليل البيانات. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -37,9 +37,9 @@ learningObjectives:
 
 **Google Colab أو Kaggle Notebooks أو Binder** تعمل مع كل خطوة ، الدفتر في [`examples/email-campaign/notebook.ar.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/email-campaign/notebook.ar.ipynb) يشغّل خط الأنابيب نفسه على القائمة النموذجية المرفقة في الذاكرة.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/email-campaign/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/email-campaign/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Femail-campaign%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/email-campaign/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/email-campaign/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Femail-campaign%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

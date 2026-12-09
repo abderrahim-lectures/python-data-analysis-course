@@ -86,9 +86,6 @@ const reset = () => evaluate('(localStorage.clear(), 1)');
 console.log('\nlesson completion');
 await goto('/progress');
 await reset();
-// The onboarding dialog is gated on pda:onboarded — after the reset above it
-// would re-appear on the next navigation and swallow the completion clicks.
-await evaluate('(localStorage.setItem("pda:onboarded", "1"), 1)');
 await goto('/learn/python-101/normal/lessons/02-variables');
 check('a mid-track lesson offers a completion button', await evaluate('!!document.querySelector("[data-mark-complete]")'), true);
 check('it starts enabled', await evaluate('document.querySelector("[data-mark-complete]").disabled'), false);
@@ -130,11 +127,10 @@ await evaluate(`(localStorage.setItem('pda:state', JSON.stringify({
   quizCorrect:0,quizTotal:0,streak:0,bestStreak:0,lastActive:'',quests:{},badges:[]
 })),1)`);
 await goto('/progress');
-// #p-xp is the progress page's XP readout. The old assertion targeted
-// "#xpbar-text", an id that no longer exists anywhere in src/ (the header bar
-// uses #xp-bar/#xp-val, the progress page #p-xp), so this check could only ever
-// throw "Cannot read properties of null" -- it had been failing on main.
-check('earned XP is preserved', await evaluate('document.getElementById("p-xp").textContent'), '175');
+// #p-xp is the progress page's XP readout. 150 seeded XP + 25 repair
+// milestone + the 5 XP daily login = 180: the progress page now pays the
+// login before reading, so its card and the header bar agree.
+check('earned XP is preserved', await evaluate('document.getElementById("p-xp").textContent'), '180');
 check('the dead streak is repaired', await evaluate('document.getElementById("p-streak").textContent'), '1🔥');
 check('missing quests are backfilled', await evaluate('document.getElementById("p-quests").textContent'), '4/' + questsTotal);
 
@@ -181,8 +177,6 @@ await evaluate(`(() => {
 })()`);
 
 console.log('\nquiz XP is real (recordQuiz/recordQuizPerfect wired)');
-await goto('/learn/python-101/hard/lessons/01-csv-loading');
-await evaluate('(localStorage.setItem("pda:onboarded", "1"), 1)');
 await goto('/learn/python-101/hard/lessons/01-csv-loading');
 check('the hard lesson renders the Quiz component', await evaluate('!!document.querySelector("[data-quiz][data-lesson]")'), true);
 // Answer every question correctly (correct indices: q0->1, q1->2, q2->1).
@@ -269,38 +263,6 @@ check('playground section stays hidden', await evaluate('document.getElementById
 console.log('\na malformed /playground/<code> fails closed');
 await goto('/playground/not-valid-base64url!!!');
 check('shows the not-found message, not a broken editor', await evaluate('!document.getElementById("notfound").hidden'), true);
-
-console.log('\nonboarding');
-await goto('/');
-await evaluate('(localStorage.clear(), 1)');
-await goto('/');
-check('shows on a first visit', await evaluate('!document.getElementById("onboarding").hidden'), true);
-// A non-blocking corner card, not a modal dialog (see the comment above its
-// markup in Base.astro): a labelled region with no focus trap is deliberate --
-// it must never steal focus or block a first-time visitor from reaching the
-// lesson they came for. role="region" rather than role="status": status makes
-// the whole card one atomic announcement and flattens the <ol> of steps.
-check('is a labelled region, not a modal dialog', await evaluate('document.getElementById("onboarding").getAttribute("role")'), 'region');
-check('is not a modal', await evaluate('document.getElementById("onboarding").hasAttribute("aria-modal")'), false);
-check('does not steal focus (non-blocking)', await evaluate('document.getElementById("onboarding").contains(document.activeElement)'), false);
-await evaluate('(document.getElementById("onboarding-start").click(), 1)');
-check('dismisses on the CTA', await evaluate('document.getElementById("onboarding").hidden'), true);
-check('remembers the dismissal', await evaluate('localStorage.getItem("pda:onboarded")'), '1');
-
-await goto('/progress');
-check('does not reappear for a returning visitor', await evaluate('document.getElementById("onboarding").hidden'), true);
-
-await evaluate('(localStorage.clear(), 1)');
-await goto('/');
-// No Escape-to-close handler exists (nor should it, for a non-blocking
-// card) -- the close (x) button is the second real dismiss path alongside
-// the CTA tested above.
-await evaluate('(document.getElementById("onboarding-skip").click(), 1)');
-check('dismisses on the close button', await evaluate('document.getElementById("onboarding").hidden'), true);
-
-await evaluate('(localStorage.clear(), 1)');
-await goto('/?onboarded=1');
-check('the ?onboarded= escape hatch suppresses it', await evaluate('document.getElementById("onboarding").hidden'), true);
 
 const failed = results.filter(r => !r.pass).length;
 console.log(`\n${results.length - failed}/${results.length} checks passed`);

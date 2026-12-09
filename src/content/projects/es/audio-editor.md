@@ -17,7 +17,7 @@ prerequisites: ["Conceptos básicos de Python", "E/S de archivos"]
 
 Cada episodio de podcast, tono de llamada y efecto de sonido de videojuego pasó por el mismo pipeline: alguien recortó las partes buenas, fundió los bordes para que nada haga clic, ajustó el volumen y cosió las piezas. Los estudios profesionales hacen esto en apps pesadas; este proyecto construye un pequeño editor de audio de línea de comandos en Python que hace todo eso con archivos de audio reales usando `pydub`, recorte con precisión de milisegundos, fundidos, normalización de volumen, conversión de formato, empalme de clips y una imagen de forma de onda para que puedas *ver* exactamente lo que cambiaste.
 
-Esto asume Python 101 y E/S básica de archivos, nada de Análisis de Datos es requerido. Es opcional y no calificado; consulta [Proyectos del mundo real](/es/proyectos) para la lista completa y creciente.
+Esto asume Python 101 y E/S básica de archivos, nada de Análisis de Datos es requerido. Es opcional y no calificado; consulta [Proyectos del mundo real](/es/proyectos/) para la lista completa y creciente.
 
 ## 🎯 Lo que harás
 
@@ -35,9 +35,9 @@ Esto asume Python 101 y E/S básica de archivos, nada de Análisis de Datos es r
 
 **Google Colab, Kaggle Notebooks y Binder son una forma genuina de ejecutar esto casi de extremo a extremo**, más honesto que la mayoría de los proyectos, porque nada aquí depende de tu historial git local. La salvedad honesta es la entrada de audio: un notebook no tiene ninguno de tus archivos de audio, así que el notebook de abajo *sintetiza el mismo tono de prueba* que construyes en el paso 1 y trabaja con ese. También puede instalar un binario `ffmpeg` para el paso de conversión de formato, así que incluso la conversión a MP3/OGG funciona, solo está convirtiendo un tono que nadie grabó, en lugar de un clip que te importa. Úsalo para ver correr todo el pipeline con cero configuración; cambia a `uv` local o a un Codespace una vez que quieras apuntarlo a tus propias grabaciones.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/audio-editor/notebook.es.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/audio-editor/notebook.es.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Faudio-editor%2Fnotebook.es.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/audio-editor/notebook.es.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/audio-editor/notebook.es.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Faudio-editor%2Fnotebook.es.ipynb)
 
 ## Configuración
 

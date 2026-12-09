@@ -17,7 +17,7 @@ prerequisites: ["Les bases de Python", "Les bases de Pillow"]
 
 La typographie est la décision de design la plus visible de toute page web, et bien apparier deux polices, une pour les titres, une pour le corps du texte, est une compétence soutenue par un petit nombre de règles concrètes : le contraste de catégorie (serif vs. sans-serif) et le contraste de graisse (titre en gras, corps en normal). Ce projet construit un outil qui applique ces règles mécaniquement : il analyse les fichiers de polices réellement installés sur ton système, classe chacune, note chaque paire possible, classe les meilleures, génère une image d'aperçu montrant l'appariement et exporte une pile CSS `font-family` prête pour la production avec des replis multiplateformes.
 
-Ce projet suppose que tu maîtrises Python 101 et que tu as une familiarité de base avec PIL/Pillow, rien de la formation Data Analysis n'est requis. Il est facultatif et non noté ; consulte [Real-World Projects](/fr/projets) pour la liste complète, qui ne cesse de s'allonger.
+Ce projet suppose que tu maîtrises Python 101 et que tu as une familiarité de base avec PIL/Pillow, rien de la formation Data Analysis n'est requis. Il est facultatif et non noté ; consulte [Real-World Projects](/fr/projets/) pour la liste complète, qui ne cesse de s'allonger.
 
 ## 🎯 Ce que tu vas faire
 
@@ -35,9 +35,9 @@ Ce projet suppose que tu maîtrises Python 101 et que tu as une familiarité de 
 
 **Google Colab et Kaggle Notebooks** sont un vrai moyen d'exécuter ceci, un notebook a un petit ensemble de polices fournies avec son image Linux. L'avertissement honnête est que l'analyse de polices renverra moins de résultats qu'un bureau avec un DE complet installé, ce qui est en fait *utile* : cela te permet de voir comment l'outil se comporte quand les polices sont rares, et l'étape d'aperçu/rendu fonctionne toujours avec ce qui est disponible. Le notebook ci-dessous utilise les polices système du notebook lui-même pour que chaque pièce de l'outil s'exécute sur de vrais fichiers. Utilise-le pour voir le pipeline fonctionner de bout en bout ; passe au `uv` local ou à un Codespace une fois que tu veux une analyse plus riche.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/font-scanner/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/font-scanner/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ffont-scanner%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/font-scanner/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/font-scanner/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ffont-scanner%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

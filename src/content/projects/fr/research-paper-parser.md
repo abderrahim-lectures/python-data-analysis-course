@@ -16,7 +16,7 @@ prerequisites: ["python-101/file-io", "python-101/strings", "python-101/function
 
 Lire un article est une chose ; *indexer* un corpus en est une autre. Une revue de littérature, un gestionnaire de références, un outil de génération de revue, tous commencent par le même travail sans glamour : transformer un mur de prose en une structure avec des sections, des citations et une bibliographie qu'une machine peut manipuler. Ce projet construit cet analyseur de zéro en Python pur. Tu prendras le texte brut d'un véritable article académique, tu détecteras ses en-têtes de sections par leur forme, tu diviseras le corps en parties structurées, tu extrairas les citations de style `[1]`, `[2, 3]` et les références qu'elles pointent, puis tu construiras une petite recherche classée sur le contenu parsé. Le décodage PDF est hors de portée et délibérément, l'ingénierie intéressante, c'est le texte à l'instant où il est déjà sur ton disque : reconnaissance de forme, regex et structures de données, dont aucune n'a besoin d'une bibliothèque PDF.
 
-Cela suppose le Python 101, entrées-sorties de fichiers, chaînes, fonctions et dictionnaires. Optionnel et non noté ; vois [Projets du monde réel](/fr/projets) pour la liste complète.
+Cela suppose le Python 101, entrées-sorties de fichiers, chaînes, fonctions et dictionnaires. Optionnel et non noté ; vois [Projets du monde réel](/fr/projets/) pour la liste complète.
 
 ## 🎯 Ce que tu vas faire
 
@@ -34,9 +34,9 @@ Cela suppose le Python 101, entrées-sorties de fichiers, chaînes, fonctions et
 
 **Google Colab, les notebooks Kaggle et Binder gèrent l'analyse honnêtement**, le Python pur tourne n'importe où, et un court article en texte brut collé ou téléversé dans le notebook se parse exactement comme en local. Le notebook peut même générer un *article d'échantillon* à la volée pour que tu aies des données déterministes avant de récupérer un vrai. La seule chose qu'un notebook ne peut pas reproduire, c'est la joie « attrape un vrai `.txt` sur arXiv et parse-le », cette traction est une habitude locale/de terminal.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/research-paper-parser/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/research-paper-parser/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fresearch-paper-parser%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/research-paper-parser/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/research-paper-parser/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fresearch-paper-parser%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

@@ -1,9 +1,9 @@
 ---
 // Base page layout: sticky top nav (locale + theme + progress) + footer.
 import '../styles/global.css';
+import '../styles/fonts.css';
 import {ClientRouter} from 'astro:transitions';
 import Icon from '../components/Icon.astro';
-import PageViews from '../components/PageViews.astro';
 import pkg from '../../package.json';
 import {m} from '../paraglide/messages.js';
 import {NAV_WORDS, localeBase, type Locale as RouteLocale} from '../lib/routeSegments';
@@ -41,7 +41,11 @@ const {
   alternates,
   jsonLd,
 } = Astro.props;
-const canonicalPath = Astro.props.canonicalPath ?? Astro.url.pathname;
+// This site serves every page route from a directory, so the URL of record
+// ends in '/'. Canonicals and hreflang emitted without it point at a URL the
+// host 301s -- search engines read that as a different page.
+const withTrailingSlash = (path: string): string => (path.endsWith('/') ? path : `${path}/`);
+const canonicalPath = withTrailingSlash(Astro.props.canonicalPath ?? Astro.url.pathname);
 const {noindex = false, headExtra} = Astro.props;
 const description = Astro.props.description ?? m.home_description();
 const canonicalURL = new URL(canonicalPath, Astro.site);
@@ -49,6 +53,7 @@ const defaultOgImage = lang === 'en' ? 'og-default.png' : `og-default-${lang}.pn
 const ogImage = image ? new URL(image, Astro.site) : new URL(defaultOgImage, Astro.site);
 const jsonLdBlocks = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 const base = import.meta.env.BASE_URL;
+const alternateURL = (value: string) => new URL(withTrailingSlash(`${base}${value}`), Astro.site);
 const defaultAlternates: Record<RouteLocale, string> = {
   en: '',
   ar: 'ar',
@@ -63,10 +68,10 @@ const OG_LOCALE: Record<string, string> = {
   fr: 'fr_FR',
 };
 const locales = [
-  {code: 'en', label: 'EN', href: () => `${base}${alt.en}`},
-  {code: 'ar', label: 'عربي', href: () => `${base}${alt.ar}`},
-  {code: 'es', label: 'ES', href: () => `${base}${alt.es}`},
-  {code: 'fr', label: 'FR', href: () => `${base}${alt.fr}`},
+  {code: 'en', label: 'EN', href: () => withTrailingSlash(`${base}${alt.en}`)},
+  {code: 'ar', label: 'عربي', href: () => withTrailingSlash(`${base}${alt.ar}`)},
+  {code: 'es', label: 'ES', href: () => withTrailingSlash(`${base}${alt.es}`)},
+  {code: 'fr', label: 'FR', href: () => withTrailingSlash(`${base}${alt.fr}`)},
 ];
 const navLocale = (lang === 'ar' || lang === 'es' || lang === 'fr' ? lang : 'en') as RouteLocale;
 const nav = NAV_WORDS[navLocale];
@@ -79,6 +84,11 @@ const siteJsonLd = {
   url: String(new URL(import.meta.env.BASE_URL, Astro.site)),
 };
 const allJsonLdBlocks = [siteJsonLd, ...jsonLdBlocks];
+// JSON.stringify leaves `</script>` intact, and set:html bypasses Astro's
+// escaping, so a title/description containing that sequence would close the
+// JSON-LD element and inject markup. Escaping `<` as `<` keeps the JSON
+// valid and makes the payload inert inside a script element.
+const jsonForScript = (value: unknown) => JSON.stringify(value).replace(/</g, '\\u003c');
 ---
 
 <!doctype html>
@@ -86,7 +96,7 @@ const allJsonLdBlocks = [siteJsonLd, ...jsonLdBlocks];
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta http-equiv="Content-Security-Policy" content={`default-src 'self'; script-src 'self' 'unsafe-inline' data: https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://*.supabase.co https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'${import.meta.env.PROD ? '; upgrade-insecure-requests' : ''}`} />
+    <meta http-equiv="Content-Security-Policy" content={`default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'${import.meta.env.PROD ? '; upgrade-insecure-requests' : ''}`} />
     <!-- Client-side (soft) navigation: without this, every lesson-to-lesson
          click is a full page reload, tearing down the Pyodide Worker (and
          every package micropip.install'd into it) even though the wasm bytes
@@ -114,62 +124,53 @@ const allJsonLdBlocks = [siteJsonLd, ...jsonLdBlocks];
         sessionStorage.setItem(KEY, '1');
       })();
     </script>
-    {import.meta.env.PUBLIC_GA_ID && (
-      <script is:inline>
-        // Consent-gated GA4, default on. gtag loads unless a visitor opted out
-        // via the footer analytics toggle (localStorage "pda:analytics-consent"
-        // = "0"). The same key gates pageviews, the learner bar, and gtag.
+    <script is:inline>
+        // Google Tag Manager (GTM-WL9WVGRS), gated by the same footer analytics
+        // consent as was in place for GA4: the toggle writes
+        // localStorage "pda:analytics-consent" = "0" to opt out (default on).
+        // The same key gates the gtm.js load and the exception events below.
+        // The GTM container owns which tags fire.
         //
-        // Three details are deliberate:
-        //   1. `send_page_view: false` plus an explicit page_view. GA4's
-        //      automatic page_view only fires on the initial document load, and
-        //      this site is an Astro ClientRouter (soft navigation) app -- every
-        //      navigation after the first was invisible in analytics. Sending
-        //      the event ourselves covers both paths with one code path.
-        //   2. Dedupe on URL, because the router fires `astro:page-load` for
-        //      the initial page as well as for each navigation; without the
-        //      guard the first view would be counted twice.
-        //   3. The loader is idempotent: appending gtag.js twice would
-        //      double-init the library.
+        // The deployed container carries a GA4 tag (G-D4Y9WLV40H) with
+        // enhanced measurement, and GTM's Google tag processes the gtag()
+        // command queue. Enhanced measurement sends the page_view itself --
+        // on the initial load and on every ClientRouter history change -- so
+        // this script must NOT push a second page_view: doing that counted
+        // every view twice against the deployed container. The only events
+        // pushed here are client errors and CSP violations; the Google tag
+        // delivers them as exception events through the same queue.
+        //
+        // gtm.js loads once, as soon as consent resolves (and on later soft
+        // navigations, which is a no-op after the first load).
         (function () {
-          var ID = '{import.meta.env.PUBLIC_GA_ID}';
-          var lastUrl = null;
+          var ID = 'GTM-WL9WVGRS';
           function consented() {
             try { return localStorage.getItem('pda:analytics-consent') !== '0'; }
             catch (e) { return false; } // private mode: stay off
           }
           function load() {
-            if (window.__pydaGtag) return;
-            window.__pydaGtag = true;
+            if (window.__pydaGtm) return;
+            window.__pydaGtm = true;
+            // The snippet from tagmanager.google.com for this container:
+            // dataLayer, the gtag() push stub, and the js bootstrap.
             window.dataLayer = window.dataLayer || [];
             window.gtag = function () { window.dataLayer.push(arguments); };
             window.gtag('js', new Date());
-            window.gtag('config', ID, {send_page_view: false});
             var s = document.createElement('script');
             s.async = true;
-            s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(ID);
+            s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(ID);
             document.head.appendChild(s);
           }
-          function track() {
+          function maybeLoad() {
             if (!consented()) return;
-            var url = location.pathname + location.search;
-            if (url === lastUrl) return;
-            lastUrl = url;
             load();
-            window.gtag('event', 'page_view', {
-              page_location: location.href,
-              page_path: url,
-              page_title: document.title,
-            });
           }
           if (document.readyState === 'loading') {
-            document.addEventListener('DOMContentLoaded', track, {once: true});
+            document.addEventListener('DOMContentLoaded', maybeLoad, {once: true});
           } else {
-            track();
+            maybeLoad();
           }
-          // Soft navigations; the URL guard drops the router's initial-page
-          // event when DOMContentLoaded already handled it.
-          document.addEventListener('astro:page-load', track);
+          document.addEventListener('astro:page-load', maybeLoad);
 
           // Client-side error reporting. Without this a learner's broken page
           // fails silently: the cell shows nothing, the console fills up, and
@@ -178,7 +179,8 @@ const allJsonLdBlocks = [siteJsonLd, ...jsonLdBlocks];
           // when a visitor opts out.
           //
           // Each error is reported once per page view: a render loop can throw
-          // the same message thousands of times, and GA4 bills per event.
+          // the same message thousands of times, and every one would land in
+          // the dataLayer as an event.
           var reported = Object.create(null);
           function report(kind, message, extra) {
             if (!consented() || !window.gtag) return;
@@ -215,8 +217,7 @@ const allJsonLdBlocks = [siteJsonLd, ...jsonLdBlocks];
               String(e.blockedURI || 'inline').slice(0, 120));
           });
         })();
-      </script>
-    )}
+    </script>
     <meta name="generator" content={Astro.generator} />
     <title>{title}</title>
     <meta name="description" content={description} />
@@ -227,11 +228,11 @@ const allJsonLdBlocks = [siteJsonLd, ...jsonLdBlocks];
     <link rel="icon" href={new URL('favicon.ico', Astro.site)} sizes="32x32" />
     <link rel="icon" type="image/svg+xml" href="/icons/icon-192.svg" />
     <link rel="apple-touch-icon" href="/icons/icon-192.png" />
-    <link rel="alternate" hreflang="en" href={new URL(`${base}${alt.en}`, Astro.site)} />
-    <link rel="alternate" hreflang="ar" href={new URL(`${base}${alt.ar}`, Astro.site)} />
-    <link rel="alternate" hreflang="es" href={new URL(`${base}${alt.es}`, Astro.site)} />
-    <link rel="alternate" hreflang="fr" href={new URL(`${base}${alt.fr}`, Astro.site)} />
-    <link rel="alternate" hreflang="x-default" href={new URL(`${base}${alt.en}`, Astro.site)} />
+    <link rel="alternate" hreflang="en" href={alternateURL(alt.en)} />
+    <link rel="alternate" hreflang="ar" href={alternateURL(alt.ar)} />
+    <link rel="alternate" hreflang="es" href={alternateURL(alt.es)} />
+    <link rel="alternate" hreflang="fr" href={alternateURL(alt.fr)} />
+    <link rel="alternate" hreflang="x-default" href={alternateURL(alt.en)} />
     <meta property="og:type" content="website" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
@@ -246,21 +247,13 @@ const allJsonLdBlocks = [siteJsonLd, ...jsonLdBlocks];
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <!-- media="print" fetches at full priority (media queries don't gate the
-         request, only whether it blocks render) without blocking first paint
-         the way a plain rel="stylesheet" link does; the inline script right
-         after flips it to "all" as soon as the link exists in the DOM. A
-         plain onload="" attribute would do this in one line, but that's an
-         inline event handler, a different CSP surface than script element
-         content hashing covers -- a real script element keeps this on the same
-         hashing mechanism as everything else instead of adding a second one
-         to maintain. -->
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" />
-    <link id="font-css" rel="stylesheet" media="print" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" />
-    <script is:inline>document.getElementById('font-css')?.setAttribute('media', 'all');</script>
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" /></noscript>
+    <!-- Inter and Space Grotesk are self-hosted (src/styles/fonts.css,
+         woff2 under public/fonts/) so a first visit makes no request to
+         Google before any consent choice. Preload only the two faces the
+         first paint needs; the other weights arrive through the stylesheet.
+         `crossorigin` is required on font preloads even same-origin. -->
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/inter-400-latin.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/space-grotesk-700-latin.woff2" crossorigin />
     <!-- Pyodide is vendored under /pyodide/ (scripts/vendor-pyodide.mjs) and
          loaded lazily on the first "Run" click -- never on page load. -->
     <link rel="dns-prefetch" href={base} />
@@ -278,9 +271,9 @@ const allJsonLdBlocks = [siteJsonLd, ...jsonLdBlocks];
       .app-busy__label { font-size: .85rem; font-weight: 600; color: var(--ink-soft); min-height: 1.2em; }
     </style>
     {allJsonLdBlocks.map((block) => (
-      <script type="application/ld+json" set:html={JSON.stringify(block)} />
+      <script type="application/ld+json" set:html={jsonForScript(block)} />
     ))}
-    <script type="application/json" id="pyodide-i18n" set:html={JSON.stringify({
+    <script type="application/json" id="pyodide-i18n" set:html={jsonForScript({
       first: m.pyodide_loading_first(),
       indeterminate: m.pyodide_loading_engine_indeterminate(),
       template: m.pyodide_loading_engine({pct: '__PCT__'}),
@@ -349,7 +342,11 @@ const allJsonLdBlocks = [siteJsonLd, ...jsonLdBlocks];
         const focusStop = () => {
           if (stopBtn && !stopBtn.hidden) stopBtn.focus();
         };
-        const i18n = JSON.parse(document.getElementById('pyodide-i18n').textContent);
+        // Parsed per event, not once per session: a soft locale switch swaps
+        // in a new #pyodide-i18n JSON block while this closure (identical
+        // bytes on every locale) runs only once, so a cached parse kept
+        // announcing the entry page's language in the aria-live busy region.
+        const pyodideI18n = () => JSON.parse(document.getElementById('pyodide-i18n')?.textContent ?? '{}');
         const hideFirst = () => {
           busy.classList.remove('app-busy--first');
           // Leave the region exposed if a real run took over in the meantime.
@@ -363,7 +360,7 @@ const allJsonLdBlocks = [siteJsonLd, ...jsonLdBlocks];
           // does not replay it. The visual fade is a CSS transition on the
           // overlay, so it is unaffected by this attribute.
           busy.setAttribute('aria-hidden', 'false');
-          label.textContent = i18n.first;
+          label.textContent = pyodideI18n().first;
           window.addEventListener('load', hideFirst);
           setTimeout(hideFirst, 1200); // safety net for slow third-party fonts
         }
@@ -385,12 +382,13 @@ const allJsonLdBlocks = [siteJsonLd, ...jsonLdBlocks];
           // aria-hidden (which it is until the 200ms timer reveals it) meant a
           // screen-reader user pressing Run heard nothing at all.
           busy.setAttribute('aria-hidden', 'false');
+          const i18n = pyodideI18n();
           label.textContent = phase === 'packages' ? i18n.packages : phase === 'running' ? i18n.running : i18n.indeterminate;
           if (!busyShowTimer) busyShowTimer = setTimeout(() => { busyShowTimer = null; setBusy(true); focusStop(); }, BUSY_SHOW_DELAY_MS);
         });
         window.addEventListener('pyodide:progress', (e) => {
           const pct = e.detail && e.detail.pct;
-          if (typeof pct === 'number') label.textContent = i18n.template.replace('__PCT__', String(pct));
+          if (typeof pct === 'number') label.textContent = pyodideI18n().template.replace('__PCT__', String(pct));
         });
         window.addEventListener('pyodide:ready', () => {
           if (busyShowTimer) { clearTimeout(busyShowTimer); busyShowTimer = null; }
@@ -408,6 +406,11 @@ const allJsonLdBlocks = [siteJsonLd, ...jsonLdBlocks];
         window.addEventListener('pyodide:ready', () => { pyodideSessionActive = true; });
         window.addEventListener('beforeunload', (e) => {
           if (!pyodideSessionActive) return;
+          // A consent change reloads the page to re-gate the tag. That reload
+          // is deliberate, so it must not trip the running-session warning:
+          // a canceled prompt used to leave the page alive with the new
+          // consent value already stored, and the old container still loaded.
+          if (window.__pydaConsentReload) { window.__pydaConsentReload = false; return; }
           e.preventDefault();
           e.returnValue = '';
         });
@@ -446,10 +449,10 @@ const allJsonLdBlocks = [siteJsonLd, ...jsonLdBlocks];
           <span class="topnav__name">PyDA Course</span>
         </a>
         <nav class="topnav__right" aria-label={m.aria_label_primary()}>
-          <a class="topnav__link" data-astro-prefetch href={`${locBase}${nav.learn}`}><Icon name="code" size={15} /> {m.nav_learn()}</a>
-          <a class="topnav__link" data-astro-prefetch href={`${locBase}${nav.projects}`}><Icon name="globe" size={15} /> {m.nav_projects()}</a>
-          <a class="topnav__link" data-astro-prefetch href={`${locBase}${nav.cheatsheets}`}><Icon name="chart" size={15} /> {m.nav_cheatsheets()}</a>
-          <a class="topnav__link" data-astro-prefetch href={`${locBase}${nav.progress}`}><Icon name="trail" size={15} /> {m.nav_progress()}</a>
+          <a class="topnav__link" data-astro-prefetch href={`${locBase}${nav.learn}/`}><Icon name="code" size={15} /> {m.nav_learn()}</a>
+          <a class="topnav__link" data-astro-prefetch href={`${locBase}${nav.projects}/`}><Icon name="globe" size={15} /> {m.nav_projects()}</a>
+          <a class="topnav__link" data-astro-prefetch href={`${locBase}${nav.cheatsheets}/`}><Icon name="chart" size={15} /> {m.nav_cheatsheets()}</a>
+          <a class="topnav__link" data-astro-prefetch href={`${locBase}${nav.progress}/`}><Icon name="trail" size={15} /> {m.nav_progress()}</a>
           <div class="topnav__xp" id="xp-bar"></div>
           <div class="topnav__group" role="group" aria-label={m.switch_locale()}>
             {locales.map((l) => (
@@ -469,27 +472,6 @@ const allJsonLdBlocks = [siteJsonLd, ...jsonLdBlocks];
       <slot />
     </main>
 
-    <!-- A non-blocking corner card, not a modal: it used to be a full-screen
-         dialog that stopped a first-time visitor from reaching the lesson
-         they actually came for. It starts hidden -- it used to render
-         visible and get hidden by JS after load, so every returning visitor
-         saw it flash on every page. role="region" (not "dialog"/status) plus
-         no focus trap means it never steals focus or blocks interaction, and
-         the card's <ol> keeps its list semantics -- role="status" makes the
-         whole card one atomic announcement, which flattens the steps. -->
-    <div class="onboarding" id="onboarding" hidden role="region" aria-labelledby="onboarding-title">
-      <div class="onboarding__card">
-        <button type="button" class="onboarding__close" id="onboarding-skip" aria-label={m.onboarding_skip()}>&times;</button>
-        <p class="onboarding__title" id="onboarding-title"><span aria-hidden="true">🚀</span> {m.onboarding_title()}</p>
-        <ol class="onboarding__steps">
-          {[m.onboarding_step_1(), m.onboarding_step_2(), m.onboarding_step_3()].map((step) => (
-            <li class="onboarding__step">{step}</li>
-          ))}
-        </ol>
-        <button type="button" class="onboarding__cta" id="onboarding-start">{m.onboarding_cta()}</button>
-      </div>
-    </div>
-
     <footer class="footer">
       <div class="container footer__grid">
         <div class="footer__brand">
@@ -501,21 +483,22 @@ const allJsonLdBlocks = [siteJsonLd, ...jsonLdBlocks];
         </div>
         <div class="footer__col">
           <h2><Icon name="code" size={13} /> {m.footer_course_col()}</h2>
-          <a href={`${locBase}${nav.learn}/python-101`}>{m.footer_python_101()}</a>
-          <a href={`${locBase}${nav.learn}/data-analysis`}>{m.footer_data_analysis()}</a>
-          <a href={`${locBase}${nav.projects}`}>{m.footer_projects()}</a>
-          <a href={`${locBase}${nav.cheatsheets}`}>{m.footer_cheatsheets()}</a>
+          <a href={`${locBase}${nav.learn}/python-101/`}>{m.footer_python_101()}</a>
+          <a href={`${locBase}${nav.learn}/data-analysis/`}>{m.footer_data_analysis()}</a>
+          <a href={`${locBase}${nav.projects}/`}>{m.footer_projects()}</a>
+          <a href={`${locBase}${nav.cheatsheets}/`}>{m.footer_cheatsheets()}</a>
         </div>
         <div class="footer__col">
           <h2><Icon name="chart" size={13} /> {m.footer_site_col()}</h2>
-          <a href={`${locBase}${nav.progress}`}>{m.footer_my_progress()}</a>
-          <a href={`${locBase}${nav.progressGuide}`}>{m.progress_guide_heading()}</a>
-          <a href={`${locBase}${nav.pedagogy}`}>{m.pedagogy_nav()}</a>
-          <a href={`${locBase}${nav.contributors}`}>{m.nav_contributors()}</a>
+          <a href={`${locBase}${nav.progress}/`}>{m.footer_my_progress()}</a>
+          <a href={`${locBase}${nav.progressGuide}/`}>{m.progress_guide_heading()}</a>
+          <a href={`${locBase}${nav.pedagogy}/`}>{m.pedagogy_nav()}</a>
+          <a href={`${locBase}${nav.contributors}/`}>{m.nav_contributors()}</a>
         </div>
         <div class="footer__col">
           <h2><Icon name="globe" size={13} /> {m.footer_more_col()}</h2>
-          <a href={`${locBase}${nav.credits}`}>{m.credits_heading()}</a>
+          <a href={`${locBase}${nav.credits}/`}>{m.credits_heading()}</a>
+          <a href={`${locBase}${nav.contact}/`}>{m.nav_contact()}</a>
           <a href="https://github.com/abderrahim-lectures/python-data-analysis-course" target="_blank" rel="noopener noreferrer">{m.footer_github()}</a>
           <a href="https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">{m.footer_changelog()}</a>
           <a href={`${base}architecture.html`} target="_blank" rel="noopener noreferrer">{m.footer_architecture()}</a>
@@ -541,10 +524,10 @@ const allJsonLdBlocks = [siteJsonLd, ...jsonLdBlocks];
 
     <nav class="mobilenav" aria-label={m.aria_label_mobile()}>
       <a class="mobilenav__item" href={locBase}><Icon name="home" size={18} /> <span>{m.mobile_nav_home()}</span></a>
-      <a class="mobilenav__item" href={`${locBase}${nav.learn}`}><Icon name="code" size={18} /> <span>{m.mobile_nav_learn()}</span></a>
-      <a class="mobilenav__item" href={`${locBase}${nav.projects}`}><Icon name="globe" size={18} /> <span>{m.mobile_nav_projects()}</span></a>
-      <a class="mobilenav__item" href={`${locBase}${nav.cheatsheets}`}><Icon name="chart" size={18} /> <span>{m.mobile_nav_cheatsheets()}</span></a>
-      <a class="mobilenav__item" href={`${locBase}${nav.progress}`}><Icon name="trail" size={18} /> <span>{m.mobile_nav_progress()}</span></a>
+      <a class="mobilenav__item" href={`${locBase}${nav.learn}/`}><Icon name="code" size={18} /> <span>{m.mobile_nav_learn()}</span></a>
+      <a class="mobilenav__item" href={`${locBase}${nav.projects}/`}><Icon name="globe" size={18} /> <span>{m.mobile_nav_projects()}</span></a>
+      <a class="mobilenav__item" href={`${locBase}${nav.cheatsheets}/`}><Icon name="chart" size={18} /> <span>{m.mobile_nav_cheatsheets()}</span></a>
+      <a class="mobilenav__item" href={`${locBase}${nav.progress}/`}><Icon name="trail" size={18} /> <span>{m.mobile_nav_progress()}</span></a>
     </nav>
 
     <div class="xp-toast-container" id="xp-toast-container" role="status" aria-live="polite" aria-atomic={false}></div>
@@ -560,9 +543,7 @@ const allJsonLdBlocks = [siteJsonLd, ...jsonLdBlocks];
     </div>
 
     <script>
-      import {initAuth} from '../lib/supabaseAuth.ts';
       import '../lib/gamestrip.client.ts';
-      initAuth(import.meta.env.PUBLIC_SUPABASE_URL || '', import.meta.env.PUBLIC_SUPABASE_KEY || '');
       // Runnable cells and quizzes only exist on lesson/project pages -- load
       // their (Pyodide-adjacent) client bundles only when that markup shows
       // up, instead of shipping them to every page in the site. Both modules
@@ -577,7 +558,6 @@ const allJsonLdBlocks = [siteJsonLd, ...jsonLdBlocks];
       document.addEventListener('astro:page-load', pydaLoadInteractiveModules);
       if (document.readyState === 'complete') pydaLoadInteractiveModules();
     </script>
-    <PageViews locale={lang} supabaseUrl={import.meta.env.PUBLIC_SUPABASE_URL || ''} supabaseKey={import.meta.env.PUBLIC_SUPABASE_KEY || ''} />
     <script is:inline>
       // Astro's View Transitions router only ever runs an identical inline
       // script once per session, so soft-navigating to a new page leaves its
@@ -590,6 +570,10 @@ const allJsonLdBlocks = [siteJsonLd, ...jsonLdBlocks];
         try { t.checked = localStorage.getItem('pda:analytics-consent') !== '0'; } catch (e) {}
         t.addEventListener('change', function () {
           try { localStorage.setItem('pda:analytics-consent', t.checked ? '1' : '0'); } catch (e) {}
+          // Tell the beforeunload handler this reload is intentional; without
+          // the flag a running Pyodide session turns it into a leave-site
+          // prompt, and canceling that leaves the old tag loaded.
+          window.__pydaConsentReload = true;
           location.reload();
         });
       }

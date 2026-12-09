@@ -19,7 +19,7 @@ learningObjectives:
 
 Antes de que cualquiera pueda usar datos, alguien tiene que poder *encontrarlos*, confiar en lo que son y saber de dónde vinieron. Ese es el trabajo de un catálogo de datos, el índice de una organización sobre sus propios conjuntos de datos. Este proyecto construye uno pequeño y real: escanea archivos CSV y registra su esquema (columnas, tipos inferidos, conteos de filas) en un índice JSON persistente, responde búsquedas de texto libre entre nombres de conjuntos de datos y columnas, y rastrea el *linaje*, qué conjunto de datos alimenta qué transformación, para que puedas responder "¿qué se rompe si este CSV cambia?" con un recorrido en lugar de una suposición.
 
-Esto asume Python 101 más una lectura cómoda de `csv`, colecciones, dicts y funciones. No se requiere nada del módulo de Análisis de Datos. Es opcional y no calificado; consulta [Proyectos del mundo real](/es/proyectos) para la lista completa, en crecimiento.
+Esto asume Python 101 más una lectura cómoda de `csv`, colecciones, dicts y funciones. No se requiere nada del módulo de Análisis de Datos. Es opcional y no calificado; consulta [Proyectos del mundo real](/es/proyectos/) para la lista completa, en crecimiento.
 
 ## 🎯 Lo que harás
 
@@ -37,9 +37,9 @@ Esto asume Python 101 más una lectura cómoda de `csv`, colecciones, dicts y fu
 
 **Google Colab, Kaggle Notebooks o Binder** funcionan bien para la mitad de la *lógica de búsqueda* de este proyecto, el notebook en [`examples/data-catalog/notebook.es.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-catalog/notebook.es.ipynb) ejecuta cada paso sobre conjuntos de datos de muestra incluidos. La nota honesta: los CSVs de muestra de un notebook son fijos, así que la magia de "escanear *mi* carpeta" es una experiencia del `uv` local.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-catalog/notebook.es.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-catalog/notebook.es.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fdata-catalog%2Fnotebook.es.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-catalog/notebook.es.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-catalog/notebook.es.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fdata-catalog%2Fnotebook.es.ipynb)
 
 ## Configuración
 

@@ -171,6 +171,9 @@ export function stubDom(): DomStub {
     querySelector: () => null,
     createElement: () => fakeEl(),
     addEventListener: (kind: string, fn: (ev?: any) => void) => { listeners[kind] = fn; },
+    // Real DOM nodes always have this; client modules now dispatch
+    // pda:xp-changed so the header bar refreshes after quiz/project awards.
+    dispatchEvent: vi.fn(),
     removeEventListener: (kind: string, _fn?: (ev?: any) => void) => { delete listeners[kind]; },
     readyState: 'complete',
     body: fakeEl('body'),

@@ -1,6 +1,7 @@
 ---
 title: "بناء مولّد رسائل التزام Git"
 description: "ابنِ أداة CLI تقرأ فرق git diff staged حقيقيًا عبر subprocess، وتصيغ رسالة بأسلوب Conventional Commits بنموذج لغوي من مستوى مجاني، ولا تُثبِّت الالتزام إلا بعد موافقتك الصريحة."
+difficulty: "intermediate"
 ---
 
 
@@ -8,7 +9,7 @@ description: "ابنِ أداة CLI تقرأ فرق git diff staged حقيقيً
 
 "wip"، "fix stuff"، "asdf" ، كل مطوّر كتب رسالة التزام كسولة في السادسة مساء يوم جمعة. يبني هذا المشروع أداة CLI تزيل العذر: تلتقط `git diff` **staged** الفعلي الخاص بك عبر وحدة `subprocess` في Python، وتسلّمه إلى نموذج لغوي من مستوى مجاني مع system prompt مُصمَّم خصيصًا لكتابة رسائل بأسلوب Conventional Commits، وتُظهر لك مسودة يمكنك قبولها، أو تعديلها، أو تجاهلها ، قبل أن يُثبَّت أي شيء. لا تلتزم الأداة أبدًا بنفسها؛ يؤكد إنسان دائمًا الرسالة النهائية أولًا.
 
-هذا يفترض Python 101 وإلمامًا كافيًا بـgit لمعرفة ما يفعله `git add` و`git commit` ، لا يُشترط أي شيء من تحليل البيانات. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض Python 101 وإلمامًا كافيًا بـgit لمعرفة ما يفعله `git add` و`git commit` ، لا يُشترط أي شيء من تحليل البيانات. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -26,8 +27,8 @@ description: "ابنِ أداة CLI تقرأ فرق git diff staged حقيقيً
 
 **Google Colab وKaggle Notebooks طريقة معقولة *لتجربة* منطق الصياغة، لكن ليست لتشغيل الأداة فعليًا.** لا يوفر أي منهما افتراضيًا مستودع git محلي حقيقي بتغييرات staged، وفكرة هذه الأداة بأكملها هي صياغة رسالة لعملك الخاص *الجاري* ، نظام الملفات المؤقت في دفتر الملاحظات لا يملك شيئًا من ذلك، ولا يوجد شيء منطقي لتثبيته فعليًا. يتجاوز دفتر الملاحظات أدناه هذا بصدق، بدلًا من التظاهر بأن الفجوة غير موجودة: فهو يستنسخ (`!git clone`) مستودع هذه الدورة نفسه داخل دفتر الملاحظات ويصيغ رسالة لالتزام تاريخي صغير وحقيقي منه باستخدام `git show`، لذا التقاط الفرق، وsystem prompt، واستدعاء النموذج اللغوي كلها تعمل مقابل مخرجات حقيقية وواقعية المظهر ، الفرق فقط أنه يصيغ لالتزام مثالي ثابت، ويتوقف عند ذلك؛ **لا** يعرض الحلقة التفاعلية للقبول/التعديل/الالتزام، بما أن الالتزام له معنى فقط مقابل مستودع تعمل فيه فعليًا. استخدمه لرؤية منطق الصياغة يعمل من البداية للنهاية دون أي إعداد؛ وانتقل إلى `uv` محليًا أو إلى Codespace عندما تريد الأداة التفاعلية الكاملة موجَّهة إلى تغييراتك الفعلية الخاصة.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/commit-message-agent/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/commit-message-agent/notebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/commit-message-agent/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/commit-message-agent/notebook.ar.ipynb)
 
 ## الإعداد
 

@@ -20,7 +20,7 @@ prerequisites:
 
 Un CRM est la source de vérité partagée d'une équipe commerciale : chaque contact, chaque deal, chaque appel et email vit au même endroit pour que rien ne passe entre les mailles. Ce projet construit un CRM léger de zéro, tu modéliseras contacts, deals et activités comme des dataclasses Python typées, concevras un schéma SQLite avec de vraies clés étrangères, écriras des requêtes paramétrées pour la recherche et le filtrage, pousseras les deals à travers un pipeline validé, reconstruiras la ligne du temps d'un contact, et sortiras le tout en sortie `rich` en tableaux propres.
 
-Ceci suppose Python 101 et assez d'aisance en SQL pour lire un SELECT, rien de l'Analyse de Données n'est nécessaire. C'est facultatif et non noté ; voir [Projets du monde réel](/fr/projets) pour la liste complète et croissante.
+Ceci suppose Python 101 et assez d'aisance en SQL pour lire un SELECT, rien de l'Analyse de Données n'est nécessaire. C'est facultatif et non noté ; voir [Projets du monde réel](/fr/projets/) pour la liste complète et croissante.
 
 ## 🎯 Ce que tu vas faire
 
@@ -39,9 +39,9 @@ Ceci suppose Python 101 et assez d'aisance en SQL pour lire un SELECT, rien de l
 
 **Google Colab et Kaggle Notebooks** sont un moyen authentique d'exécuter ceci, SQLite fonctionne en mémoire (`:memory:`), et le code Python est entièrement compatible. L'avertissement honnête concerne `rich` : les cellules de notebook rendent les tableaux en texte brut (les couleurs disparaissent), et il n'y a pas de données persistantes entre les sessions. Le notebook ci-dessous utilise une base de données en mémoire peuplée de deux contacts d'exemple et leurs deals, donc chaque requête retourne des résultats d'allure réelle même si rien ne persiste après le redémarrage du noyau. Utilise-le pour voir le schéma et les requêtes fonctionner de bout en bout ; passe à `uv` local ou à un Codespace dès que tu veux que tes propres données restent en place.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/crm-system/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/crm-system/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcrm-system%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/crm-system/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/crm-system/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcrm-system%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

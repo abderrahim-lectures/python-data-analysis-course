@@ -29,11 +29,15 @@ export function detectLocale(pathname: string): Locale {
   return 'en';
 }
 
-export const NAV_WORDS: Record<Locale, {learn: string; projects: string; progress: string; credits: string; cheatsheets: string; progressGuide: string; pedagogy: string; contributors: string; contributorsGuide: string; statisticsReferences: string}> = {
-  en: {learn: 'learn', projects: 'projects', progress: 'progress', credits: 'credits', cheatsheets: 'cheatsheets', progressGuide: 'progress-guide', pedagogy: 'teaching-approach', contributors: 'contributors', contributorsGuide: 'contributors-guide', statisticsReferences: 'statistics-references'},
-  ar: {learn: 'تعلم', projects: 'مشاريع', progress: 'تقدم', credits: 'المصادر', cheatsheets: 'ملخصات', progressGuide: 'دليل-التقدم', pedagogy: 'المنهج-التعليمي', contributors: 'المساهمون', contributorsGuide: 'دليل-المساهمة', statisticsReferences: 'مراجع-الإحصاء'},
-  es: {learn: 'aprender', projects: 'proyectos', progress: 'progreso', credits: 'creditos', cheatsheets: 'referencias', progressGuide: 'guia-progreso', pedagogy: 'enfoque-pedagogico', contributors: 'colaboradores', contributorsGuide: 'guia-colaboradores', statisticsReferences: 'bibliografia-estadistica'},
-  fr: {learn: 'apprendre', projects: 'projets', progress: 'progression', credits: 'credits', cheatsheets: 'antiseche', progressGuide: 'guide-progression', pedagogy: 'approche-pedagogique', contributors: 'contributeurs', contributorsGuide: 'guide-contributeurs', statisticsReferences: 'references-statistiques'},
+/** Union of the top-level nav segment keys; NAV_WORDS is keyed by it so the
+ *  type system rejects a locale missing a word. */
+export type NavWord = 'learn' | 'projects' | 'progress' | 'credits' | 'cheatsheets' | 'progressGuide' | 'pedagogy' | 'contributors' | 'contributorsGuide' | 'statisticsReferences' | 'contact';
+
+export const NAV_WORDS: Record<Locale, Record<NavWord, string>> = {
+  en: {learn: 'learn', projects: 'projects', progress: 'progress', credits: 'credits', cheatsheets: 'cheatsheets', progressGuide: 'progress-guide', pedagogy: 'teaching-approach', contributors: 'contributors', contributorsGuide: 'contributors-guide', statisticsReferences: 'statistics-references', contact: 'contact'},
+  ar: {learn: 'تعلم', projects: 'مشاريع', progress: 'تقدم', credits: 'المصادر', cheatsheets: 'ملخصات', progressGuide: 'دليل-التقدم', pedagogy: 'المنهج-التعليمي', contributors: 'المساهمون', contributorsGuide: 'دليل-المساهمة', statisticsReferences: 'مراجع-الإحصاء', contact: 'تواصل'},
+  es: {learn: 'aprender', projects: 'proyectos', progress: 'progreso', credits: 'creditos', cheatsheets: 'referencias', progressGuide: 'guia-progreso', pedagogy: 'enfoque-pedagogico', contributors: 'colaboradores', contributorsGuide: 'guia-colaboradores', statisticsReferences: 'bibliografia-estadistica', contact: 'contacto'},
+  fr: {learn: 'apprendre', projects: 'projets', progress: 'progression', credits: 'credits', cheatsheets: 'antiseche', progressGuide: 'guide-progression', pedagogy: 'approche-pedagogique', contributors: 'contributeurs', contributorsGuide: 'guide-contributeurs', statisticsReferences: 'references-statistiques', contact: 'contact'},
 };
 
 export const TRACK_WORDS: Record<Locale, {normal: string; hard: string}> = {
@@ -78,9 +82,11 @@ export function bareId(id: string): string {
 
 /** Root-absolute path (leading `/`) via localizeHref's prefix swap.
     Interior words come from the slug tables — localizeHref never rewrites
-    slugs, it only adds/replaces the `/locale/` segment (or none for EN). */
+    slugs, it only adds/replaces the `/locale/` segment (or none for EN).
+    The trailing slash matches the URL the static host serves (directory
+    build format); without it every generated internal link hit a 301. */
 function localizedPath(parts: string[], locale: Locale): string {
-  return localizeHref(`/${parts.filter(Boolean).join('/')}`, {locale});
+  return localizeHref(`/${parts.filter(Boolean).join('/')}/`, {locale});
 }
 
 /** localizeHref returns a root-absolute path; re-apply an Astro subpath
@@ -144,6 +150,11 @@ export function pedagogyHref(locale: Locale, base: string): string {
 /** Top-level `/credits`/`/creditos`/… link. */
 export function creditsHref(locale: Locale, base: string): string {
   return withBase(localizedPath([NAV_WORDS[locale].credits], locale), base);
+}
+
+/** Top-level `/contact`/`/contacto`/`/تواصل`/… link. */
+export function contactHref(locale: Locale, base: string): string {
+  return withBase(localizedPath([NAV_WORDS[locale].contact], locale), base);
 }
 
 /** Top-level `/contributors`/`/colaboradores`/… link. */

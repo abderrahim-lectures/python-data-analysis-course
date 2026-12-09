@@ -106,38 +106,6 @@ describe('gamestrip.client.ts', () => {
     expect(container.children.length).toBe(0);
   });
 
-  test('shows onboarding when not yet seen and dismisses it', async () => {
-    const stub = setupDom();
-    const overlay = fakeEl('onboarding');
-    overlay.hidden = true;
-    stub.elements.set('onboarding', overlay);
-    stub.elements.set('onboarding-start', fakeEl('onboarding-start'));
-    stub.elements.set('onboarding-skip', fakeEl('onboarding-skip'));
-
-    vi.resetModules();
-    await import('../../src/lib/gamestrip.client.ts');
-
-    expect(overlay.hidden).toBe(false);
-    const start = stub.elements.get('onboarding-start')!;
-    start.listeners.click?.({});
-    expect(overlay.hidden).toBe(true);
-    expect(String((globalThis as any).localStorage.getItem('pda:onboarded'))).toBe('1');
-  });
-
-  test('skips onboarding when already seen, in private mode, or via ?onboarded', async () => {
-    const stub = setupDom();
-    const overlay = fakeEl('onboarding');
-    overlay.hidden = true;
-    stub.elements.set('onboarding', overlay);
-
-    vi.resetModules();
-    vi.stubGlobal('location', {search: '?onboarded', href: 'http://local.test/?onboarded'});
-    await import('../../src/lib/gamestrip.client.ts');
-
-    expect(overlay.hidden).toBe(true);
-    expect(overlay.listeners.keydown).toBeUndefined();
-  });
-
   test('theme toggle flips the html theme and persists it', async () => {
     const stub = setupDom();
     const btn = fakeEl('theme-toggle');

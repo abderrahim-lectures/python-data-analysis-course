@@ -1,14 +1,15 @@
 ---
 title: "Détecteur d'anomalies"
 description: "Détectez les valeurs aberrantes dans les données en utilisant des méthodes statistiques et des techniques de visualisation."
-difficulty: intermediate
+difficulty: "intermediate"
+estimatedMinutes: 50
 ---
 
 # Détecteur d'anomalies
 
 Des valeurs aberrantes se cachent dans chaque jeu de données, un pic de capteur, une transaction frauduleuse, une erreur de mesure. Les trouver est important car elles peuvent fausser l'analyse ou révéler quelque chose d'important. Ce projet enseigne deux techniques statistiques classiques pour signaler des anomalies (z-score et IQR) et montre comment visualiser les résultats pour que les valeurs aberrantes ressortent sur les graphiques.
 
-Ceci est optionnel et non noté. Voir [Projets concrets](/fr/projets) pour la liste complète.
+Ceci est optionnel et non noté. Voir [Projets concrets](/fr/projets/) pour la liste complète.
 
 ## Ce que tu vas faire
 
@@ -26,9 +27,9 @@ Ceci est optionnel et non noté. Voir [Projets concrets](/fr/projets) pour la li
 - **Google Colab.** Ouvre un nouveau notebook et colle les cellules. Même réserve que pour JupyterLite : les fonctions CLI fonctionnent mieux dans un vrai terminal.
 
 - **Exécutez-le dans le navigateur.** Un compagnon notebook interactif est prêt, ouvrez-le dans Colab, Kaggle ou Binder et suivez les étapes dans l'ordre.
-  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/anomaly-detector/notebook.fr.ipynb)
-  [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/anomaly-detector/notebook.fr.ipynb)
-  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fanomaly-detector%2Fnotebook.fr.ipynb)
+  [![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/anomaly-detector/notebook.fr.ipynb)
+  [![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/anomaly-detector/notebook.fr.ipynb)
+  [![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fanomaly-detector%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

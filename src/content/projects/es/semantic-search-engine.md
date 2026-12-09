@@ -16,7 +16,7 @@ prerequisites: ["python-101/libraries", "numpy-101/arrays", "data-analysis/panda
 
 La búsqueda por palabras clave es literal: escribe "motor de auto" y el sistema busca esos dos tokens exactos. La búsqueda semántica es *perezosa con el lenguaje*: escribe "máquina de vehículo" y debería encontrar igualmente el párrafo sobre motores, porque representa el significado como un vector en un espacio de alta dimensión donde las ideas similares se sientan cerca. En 2026 ese truco corre en modelos transformer pequeños que puedes ejecutar en un notebook, así que todo el pipeline cabe en tus manos: integra una colección de documentos en vectores densos, consérvalos en una matriz NumPy y luego responde una consulta en lenguaje natural calculando qué párrafos integrados están más cerca en distancia coseno. Este proyecto construye ese motor de punta a punta, luego confronta el límite honesto, cuando el brillo semántico falla y una coincidencia de palabras clave simple gana en un nombre propio, y te muestra cómo una sonda híbrida detecta en qué régimen estás.
 
-Esto asume Python 101 más los módulos del curso de NumPy y pandas. Es opcional y no calificado; consulta [Proyectos del mundo real](/es/proyectos) para la lista completa.
+Esto asume Python 101 más los módulos del curso de NumPy y pandas. Es opcional y no calificado; consulta [Proyectos del mundo real](/es/proyectos/) para la lista completa.
 
 ## 🎯 Lo que harás
 
@@ -34,9 +34,9 @@ Esto asume Python 101 más los módulos del curso de NumPy y pandas. Es opcional
 
 **Google Colab, Kaggle Notebooks y Binder manejan este proyecto mejor que cualquier otro del curso**, un transformer pequeño corre feliz en la CPU gratuita de Colab/Kaggle (a veces CUDA), el modelo clase-`all-MiniLM-L6-v2` se descarga automáticamente y el bucle completo integrar→buscar se renderiza en línea con los vectores visibles. La única advertencia honesta: descargas los pesos en la primera ejecución (unos pocos cientos de MB), y si estás sin conexión, el modelo no cargará, así que las partes de *matemática vectorial pura* siguen funcionando con `numpy` que hayas precalculado, pero el paso de integración en vivo necesita un alcance de red hasta Hugging Face.
 
-[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/semantic-search-engine/notebook.es.ipynb)
-[![Abrir en Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/semantic-search-engine/notebook.es.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsemantic-search-engine%2Fnotebook.es.ipynb)
+[![Abrir en Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/semantic-search-engine/notebook.es.ipynb)
+[![Abrir en Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/semantic-search-engine/notebook.es.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsemantic-search-engine%2Fnotebook.es.ipynb)
 
 ## Configuración
 

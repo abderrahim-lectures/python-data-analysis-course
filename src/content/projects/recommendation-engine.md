@@ -17,7 +17,7 @@ author: abderrahim-adrabi
 
 A recommendation engine is the quiet engine of the internet economy: Netflix's "You watched two episodes, here's a series you'll finish this weekend," Amazon's "Customers like you also bought," YouTube's autoplay. Under the hood it's startlingly unglamorous, a matrix of users by items, most cells empty, and the whole trick is to fill the gaps plausibly with a math called *similarity*. The same linear algebra that powers the course's pandas work scales up into the two big families you'll build here: **collaborative filtering** (derive taste from other users' ratings) and **content-based filtering** (match new items against the profiles of things you already rated). By the end you'll have a working hybrid that makes genuinely sensible recommendations on a real 100k-rating dataset.
 
-This assumes Python 101 plus a working knowledge of `pandas` and NumPy array math, the course's data-analysis modules. No deep learning, no industrial-scale systems. It's optional and ungraded; see [Real-World Projects](/projects) for the full list.
+This assumes Python 101 plus a working knowledge of `pandas` and NumPy array math, the course's data-analysis modules. No deep learning, no industrial-scale systems. It's optional and ungraded; see [Real-World Projects](/projects/) for the full list.
 
 ## 🎯 What you'll do
 
@@ -35,9 +35,9 @@ This assumes Python 101 plus a working knowledge of `pandas` and NumPy array mat
 
 **Google Colab, Kaggle Notebooks, and Binder run the compute pipeline honestly**, the ratings matrix is ~100k real ratings that fit comfortably in memory, cosine similarity is linear algebra, and the dataset is the same public MovieLens file students always use, so the numbers in your notebook match the numbers in your head. No API keys, no GPU. The only thing you can't do in a notebook is import your own file layout, and the moment you want a service that serves recommendations over HTTP, that spike is local.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/recommendation-engine/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/recommendation-engine/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Frecommendation-engine%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/recommendation-engine/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/recommendation-engine/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Frecommendation-engine%2Fnotebook.ipynb)
 
 ## Setup
 

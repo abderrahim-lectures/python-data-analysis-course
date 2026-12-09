@@ -1,6 +1,7 @@
 ---
 title: "Couteau Suisse JSON"
 description: "Un outil CLI qui formate, valide, interroge et transforme des fichiers JSON avec la puissance de JQ."
+difficulty: "beginner"
 tags: ["cli", "data-pipeline", "developer-tools"]
 ---
 
@@ -8,7 +9,7 @@ tags: ["cli", "data-pipeline", "developer-tools"]
 
 Tout développeur qui travaille avec du JSON a une douzaine de petites opérations : formater ce fichier, valider celui-là, extraire ce champ, convertir en YAML. Ce projet construit un seul CLI Click qui gère tout cela. C'est le genre d'outil qui fait gagner des minutes chaque jour et qui amortit son coût en une semaine.
 
-Cela suppose Python 101 et l'aisance avec les flux de travail CLI issus de [Outils de développement](/fr/projets). C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets) pour la liste complète.
+Cela suppose Python 101 et l'aisance avec les flux de travail CLI issus de [Outils de développement](/fr/projets/). C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets/) pour la liste complète.
 
 ## 🎯 Ce que tu vas faire
 
@@ -22,9 +23,9 @@ Cela suppose Python 101 et l'aisance avec les flux de travail CLI issus de [Outi
 
 **En local avec `uv`** est le chemin principal, c'est un outil CLI qui lit et écrit des fichiers.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/json-swiss-army-knife/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/json-swiss-army-knife/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fjson-swiss-army-knife%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/json-swiss-army-knife/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/json-swiss-army-knife/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fjson-swiss-army-knife%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

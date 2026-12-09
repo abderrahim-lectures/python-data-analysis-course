@@ -138,7 +138,10 @@ const {title = m.quiz_title(), questions, xp = 5, lessonId = ''} = Astro.props;
           // The .catch is the point: `import()` returns a promise, so the
           // surrounding try/catch this used to have could never see a rejection.
           import('../lib/gameState.ts')
-            .then((gs) => gs.recordQuiz(userCorrect, lessonId || undefined))
+            .then((gs) => {
+              gs.recordQuiz(userCorrect, lessonId || undefined);
+              document.dispatchEvent(new Event('pda:xp-changed'));
+            })
             .catch((e) => console.warn('[quiz] failed to record quiz', e));
         }
         if (userCorrect) correct++;
@@ -168,6 +171,7 @@ const {title = m.quiz_title(), questions, xp = 5, lessonId = ''} = Astro.props;
             const paid = gs.recordQuizPerfect();
             if (paid <= 0) feedback.textContent = m.quiz_perfect_no_xp();
             if (lessonId) gs.recordChallenge(lessonId);
+            document.dispatchEvent(new Event('pda:xp-changed'));
           })
           .catch((e) => console.warn('[quiz] failed to record perfect quiz', e));
       } else if (correct > 0) {

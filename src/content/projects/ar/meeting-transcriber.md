@@ -17,7 +17,7 @@ prerequisites: ["python-101/strings", "python-101/file-io", "python-101/loops", 
 
 ينتهي كل اجتماع بالطريقة نفسها: يتطوع شخص لكتابة الملاحظات، وينسى من يملك ماذا، وتتبخر بنود التنفيذ بحلول الاثنين. يبني هذا المشروع نصف الملخص من خط أنابيب اجتماع حقيقي ، يأخذ نص *اجتماع* (النص الذي تنتجه أداة تحويل صوتك إلى نص) ويحوّله إلى التقرير الذي يريده البشر فعلًا: تفصيل المتحدثين يظهر من هيمن، وكل قرار اتُّخذ، وقائمة لكل شخص من بنود التنفيذ المستخرجة تلقائيًا من الأفعال وأسماء أصحابها في النص.
 
-يفترض هذا إنهاء Python 101 ، السلاسل وإدخال/إخراج الملفات والحلقات والدوال. لا شيء أبعد من ذلك: لا تعلم آلة، ولا معالجة صوت، ولا واجهات API خارجية لخط الأنابيب الأساسي (تحويل الكلام الحقيقي إلى نص يحتاج مفتاحًا، وهناك خطوة اختيارية له). هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة.
+يفترض هذا إنهاء Python 101 ، السلاسل وإدخال/إخراج الملفات والحلقات والدوال. لا شيء أبعد من ذلك: لا تعلم آلة، ولا معالجة صوت، ولا واجهات API خارجية لخط الأنابيب الأساسي (تحويل الكلام الحقيقي إلى نص يحتاج مفتاحًا، وهناك خطوة اختيارية له). هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة.
 
 ## 🎯 ما ستفعله
 
@@ -35,9 +35,9 @@ prerequisites: ["python-101/strings", "python-101/file-io", "python-101/loops", 
 
 **Google Colab وKaggle Notebooks وBinder ملائمة فعلًا لكل خطوة أدناه** ، لا أسرار ولا GPU، وخط الأنابيب كله بضع خلايا تعمل فوق نص الاجتماع العينة المرافق للدورة (وهو اجتماع واقعي مكتوب باليد). التحفظ الصادق: يستخدم الدفتر نص المثال الثابت ذلك بدلًا من صوت تسجله. تحويل الكلام الحقيقي إلى نص سيحتاج مفتاح API مجانيًا، وتُغطّى تلك الخلية بخطوة اختيارية ، أما *الملخص نفسه*، فيشغّله دفتر فعليًا.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meeting-transcriber/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meeting-transcriber/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fmeeting-transcriber%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meeting-transcriber/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meeting-transcriber/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fmeeting-transcriber%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

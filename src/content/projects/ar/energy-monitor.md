@@ -19,7 +19,7 @@ learningObjectives:
 
 فاتورة الكهرباء الخاصة بك صندوق أسود: رقم واحد كل شهر ورفع أكتاف. هذا المشروع يكسرها. ستقرأ أرقام أجهزة حقيقية ، واط، ساعات في اليوم ، من ملف CSV، وتحسب الطاقة بالوحدة التي تُفوَّر بها المرافق فعلًا (كيلوواط-ساعة)، وترتب الأجهزة بحصة كل منها من الإجمالي، وتسعّر تعرفة *متدرجة* (الزيادة على الحد تكلف أكثر)، وتدقق ما تحرقه الأجهزة وهي جالسة في وضع الاستعداد فقط، وتقيّم سيناريو "ماذا لو قلّلت استخدام المدفأة" بالدولار. الرياضيات أربع معادلات حسابية؛ والمهارة تحويل التصنيفات المتناثرة إلى تقرير صادق جاهز للقرار.
 
-هذا يفترض إنهاء Python 101 ، القوائم، القواميس، الحلقات، الدوال ، مع إلمام مريح بقراءة `csv`. لا شيء هنا يحتاج pandas. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض إنهاء Python 101 ، القوائم، القواميس، الحلقات، الدوال ، مع إلمام مريح بقراءة `csv`. لا شيء هنا يحتاج pandas. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -37,9 +37,9 @@ learningObjectives:
 
 **Google Colab أو Kaggle Notebooks أو Binder** تعمل ، الدفتر في [`examples/energy-monitor/notebook.ar.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/energy-monitor/notebook.ar.ipynb) يشغّل التقرير نفسه على أجهزة العينة المرفقة في الذاكرة.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/energy-monitor/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/energy-monitor/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fenergy-monitor%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/energy-monitor/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/energy-monitor/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fenergy-monitor%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

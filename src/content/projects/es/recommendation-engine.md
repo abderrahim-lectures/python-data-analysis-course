@@ -16,7 +16,7 @@ prerequisites: ["python-101/libraries", "data-analysis/pandas", "data-analysis/g
 
 Un motor de recomendaciones es el motor silencioso de la economía de internet: el "Viste dos episodios, aquí tienes una serie que terminarás este fin de semana" de Netflix, el "Los clientes como tú también compraron" de Amazon, el autoplay de YouTube. Por debajo es sorprendentemente poco glamoroso, una matriz de usuarios por elementos, la mayoría de las celdas vacías, y todo el truco es llenar los huecos de manera plausible con una matemática llamada *similitud*. La misma álgebra lineal que impulsa el trabajo de pandas del curso escala hacia las dos grandes familias que construirás aquí: **filtrado colaborativo** (derivar el gusto de las calificaciones de otros usuarios) y **filtrado basado en contenido** (hacer coincidir elementos nuevos contra los perfiles de lo que ya calificaste). Al final tendrás un híbrido funcional que hace recomendaciones genuinamente sensatas sobre un conjunto de datos real de 100k calificaciones.
 
-Esto asume Python 101 más un conocimiento práctico de `pandas` y la matemática de arrays de NumPy, los módulos de análisis de datos del curso. Sin aprendizaje profundo, sin sistemas de escala industrial. Es opcional y no calificado; consulta [Proyectos del mundo real](/es/proyectos) para la lista completa.
+Esto asume Python 101 más un conocimiento práctico de `pandas` y la matemática de arrays de NumPy, los módulos de análisis de datos del curso. Sin aprendizaje profundo, sin sistemas de escala industrial. Es opcional y no calificado; consulta [Proyectos del mundo real](/es/proyectos/) para la lista completa.
 
 ## 🎯 Lo que harás
 
@@ -34,9 +34,9 @@ Esto asume Python 101 más un conocimiento práctico de `pandas` y la matemátic
 
 **Google Colab, Kaggle Notebooks y Binder ejecutan el pipeline de cómputo con honestidad**, la matriz de calificaciones tiene ~100k calificaciones reales que caben cómodamente en memoria, la similitud de coseno es álgebra lineal, y el conjunto de datos es el mismo archivo MovieLens público que los estudiantes siempre usan, así que los números de tu notebook coinciden con los números de tu cabeza. Sin claves de API, sin GPU. Lo único que no puedes hacer en un notebook es importar tu propio diseño de archivo, y en el momento en que quieras un servicio que sirva recomendaciones sobre HTTP, ese pico es local.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/recommendation-engine/notebook.es.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/recommendation-engine/notebook.es.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Frecommendation-engine%2Fnotebook.es.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/recommendation-engine/notebook.es.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/recommendation-engine/notebook.es.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Frecommendation-engine%2Fnotebook.es.ipynb)
 
 ## Configuración
 

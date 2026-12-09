@@ -1,6 +1,7 @@
 ---
 title: "Construye un Revisor de Código Agéntico"
 description: "Gradúate del playground del navegador a Python real: construye una herramienta CLI que lee un git diff real vía subprocess y le pide a un LLM de nivel gratuito que lo revise como lo haría un humano."
+difficulty: "intermediate"
 ---
 
 
@@ -8,7 +9,7 @@ description: "Gradúate del playground del navegador a Python real: construye un
 
 Todo pull request eventualmente es leído por un revisor humano que busca errores, problemas de estilo, tests faltantes y nombres confusos, antes de eso, sin embargo, es solo texto: la salida de `git diff`. Este proyecto construye una herramienta CLI que hace esa primera pasada automáticamente: captura un diff real con el módulo `subprocess` de Python, se lo entrega a un modelo de lenguaje de nivel gratuito con un system prompt de revisor cuidadosamente diseñado, y devuelve retroalimentación estructurada y accionable, no un vago "se ve bien", sino problemas específicos con un archivo, una categoría, una severidad y una corrección sugerida.
 
-Esto asume Python 101 y suficiente comodidad con git para saber qué muestra `git diff`, no se requiere nada de Análisis de Datos. Es opcional y no calificado; consulta [Proyectos del mundo real](/es/proyectos) para la lista completa y creciente.
+Esto asume Python 101 y suficiente comodidad con git para saber qué muestra `git diff`, no se requiere nada de Análisis de Datos. Es opcional y no calificado; consulta [Proyectos del mundo real](/es/proyectos/) para la lista completa y creciente.
 
 ## 🎯 Lo que harás
 
@@ -26,9 +27,9 @@ Esto asume Python 101 y suficiente comodidad con git para saber qué muestra `gi
 
 **Google Colab, Kaggle Notebooks y Binder son una forma razonable de *probar* la herramienta, pero no de ejecutarla de verdad.** Ninguno te da un repositorio git local real con historial de commits por defecto, y la premisa completa de esta herramienta es revisar *tu propio* trabajo en progreso, el sistema de archivos efímero de un notebook no tiene nada de eso. El notebook de abajo sortea esto honestamente, en lugar de fingir que la brecha no existe: hace `!git clone` del propio repositorio de este curso dentro del notebook y revisa un commit histórico real y pequeño de él con `git show`, así que cada pieza de la herramienta (la captura de diff con `subprocess`, el system prompt, la llamada al LLM, la salida estructurada) sigue ejecutándose contra una salida real y con apariencia real, solo que está revisando un commit de ejemplo fijo en lugar de algo que tú escribiste personalmente. Úsalo para ver la herramienta funcionar de principio a fin sin ninguna configuración; cambia a `uv` local o a un Codespace cuando quieras apuntarla a tus propios cambios reales.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/agentic-code-reviewer/notebook.es.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/agentic-code-reviewer/notebook.es.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fagentic-code-reviewer%2Fnotebook.es.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/agentic-code-reviewer/notebook.es.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/agentic-code-reviewer/notebook.es.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fagentic-code-reviewer%2Fnotebook.es.ipynb)
 
 ## Configuración
 

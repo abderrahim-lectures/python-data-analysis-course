@@ -18,7 +18,7 @@ learningObjectives:
 
 الدورة، تحت السطح، مجرد بيانات منظمة: وحدات مكوَّنة من دروس، ودروس بمحتوى، وطلاب بمجموعة نقاط تفتيش مكتملة. يبني هذا المشروع المحرك خلف منصة دورات عبر الإنترنت ، مجموعة فئات ودوال Python تُحمّل دورة من JSON، وتتتبع تقدم طالب حقيقي خلالها، وتصحّح اختباراته مقابل ورقة إجابات، وتطبع لوحة تقدم، وتصدر أخيرًا شهادة إتمام عندما ، و*فقط* عندما ، تكون الدورة منتهية فعلًا. لا متصفح، لا قاعدة بيانات: فقط نموذج البيانات والقواعد التي تعيش فوقه.
 
-هذا يفترض Python 101 ، دوال، قواميس، و`import json` مريح. لا يُشترط شيء من تحليل البيانات. إنه اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض Python 101 ، دوال، قواميس، و`import json` مريح. لا يُشترط شيء من تحليل البيانات. إنه اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -36,9 +36,9 @@ learningObjectives:
 
 **Google Colab أو Kaggle Notebooks أو Binder** تعمل جيدًا لنصف نمذجة البيانات من هذا المشروع ، دفتر الملاحظات في [`examples/course-builder/notebook.ar.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/course-builder/notebook.ar.ipynb) يشغّل كل خطوة على دورة عينات مرفقة. الملاحظة الصادقة: ملفات الشهادات (`certificate.txt`) تُحفظ نظيفة في دفتر الملاحظات، لكن الكود متطابق في الحالتين.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/course-builder/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/course-builder/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcourse-builder%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/course-builder/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/course-builder/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcourse-builder%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

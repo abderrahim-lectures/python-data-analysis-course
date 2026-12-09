@@ -22,7 +22,7 @@ author: abderrahim-adrabi
 
 Review bots read every pull request so humans don't have to, and before any LLM gets involved, a review bot is mostly *rules*. This project builds one: a deterministic **code review agent** that takes a simulated PR diff (`payment.py`), applies a registry of rules (line length, trailing whitespace, bare `except`, debug `print`, unresolved `TODO`, missing docstrings), attaches a per-line comment for each hit, aggregates them by severity, decides `REJECT` when a major issue exists, exports the whole review as a JSON payload, and then re-reviews the *fixed* diff to watch the verdict flip to `APPROVE`. No network, no randomness, the same diff always produces the same review, which is exactly what makes rule bots auditable: every comment is traceable to a test.
 
-This assumes functions, collections, file I/O, and JSON. It is an optional, ungraded project, see [Real-World Projects](/projects) for the full, growing list.
+This assumes functions, collections, file I/O, and JSON. It is an optional, ungraded project, see [Real-World Projects](/projects/) for the full, growing list.
 
 ## 🎯 What you'll do
 
@@ -43,9 +43,9 @@ touch review_bot.py
 
 **Google Colab, Kaggle Notebooks, and Binder** run everything unchanged, every block is plain Python. The JSON export is still a file you can open.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/code-review-bot/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/code-review-bot/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcode-review-bot%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/code-review-bot/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/code-review-bot/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcode-review-bot%2Fnotebook.ipynb)
 
 ## Setup
 

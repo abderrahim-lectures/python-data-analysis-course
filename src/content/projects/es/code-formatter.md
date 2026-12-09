@@ -21,7 +21,7 @@ learningObjectives:
 
 El código real llega desordenado: espacios al final de las líneas, `#comentario` sin espacio, dos líneas en blanco donde solo va una, e indentación que se saltó la regla de 4 espacios. Este proyecto construye un **formateador de código**, una pequeña herramienta de terminal que lee un archivo de Python, aplica solo normalizaciones *seguras* de espacios y comentarios, compacta corridas de líneas en blanco, verifica la indentación, imprime un reporte de exactamente qué cambió y escribe la copia limpia en `formatted.py`. Se limita deliberadamente a espacios y separación de comentarios (nunca renombra ni reordena código), así que ejecutarla no puede romper el programa. Solo librería estándar, determinista, y se convierte en un comando real: `python3 code_formatter.py messy.py`.
 
-Esto asume manejo de archivos y métodos básicos de strings. Es un proyecto opcional y no calificado, consulta [Proyectos del mundo real](/es/proyectos) para la lista completa, en crecimiento.
+Esto asume manejo de archivos y métodos básicos de strings. Es un proyecto opcional y no calificado, consulta [Proyectos del mundo real](/es/proyectos/) para la lista completa, en crecimiento.
 
 ## 🎯 Lo que harás
 
@@ -42,9 +42,9 @@ touch code_formatter.py
 
 **Google Colab, Kaggle Notebooks y Binder** también ejecutan cada bloque; en un notebook llamarías las funciones directamente (`format_source(...)`) en lugar de la ruta de sys.argv. Las constantes son idénticas en todos lados.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/code-formatter/notebook.es.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/code-formatter/notebook.es.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcode-formatter%2Fnotebook.es.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/code-formatter/notebook.es.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/code-formatter/notebook.es.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcode-formatter%2Fnotebook.es.ipynb)
 
 ## Configuración
 

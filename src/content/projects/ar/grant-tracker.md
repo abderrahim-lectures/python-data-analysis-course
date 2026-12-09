@@ -18,7 +18,7 @@ prerequisites:
 
 مكاتب الأبحاث تدير عشرات المقترحات دفعة واحدة، كل منها بجهة ممولة، وموعد نهائي صارم، وميزانية، وفريق، ومسار نفقات. يبني هذا المشروع متتبعًا للمنح عبر سطر الأوامر يُنمذج كل طلب كقاموس متداخل، ويراقب الإنفاق مقابل ميزانيته، ويرتب المواعيد النهائية القادمة، ويحفظ كل شيء على القرص حتى يعيش عملك بين الجلسات.
 
-يفترض هذا معرفة Python للمبتدئين والراحة في التعامل مع القواميس والقوائم ، لا يلزم شيء من تحليل البيانات. إنه اختياري وغير مقيم؛ انظر [مشاريع واقعية](/ar/مشاريع) للقائمة الكاملة المتزايدة.
+يفترض هذا معرفة Python للمبتدئين والراحة في التعامل مع القواميس والقوائم ، لا يلزم شيء من تحليل البيانات. إنه اختياري وغير مقيم؛ انظر [مشاريع واقعية](/ar/مشاريع/) للقائمة الكاملة المتزايدة.
 
 ## 🎯 ما ستفعله
 
@@ -34,9 +34,9 @@ prerequisites:
 
 **Google Colab وBinder وKaggle Notebooks** تشغّله بارتياح أيضًا ، يعكس الدفتر كل خطوة أدناه، ولأنه لا حاجة لتثبيت حزم، فمسار المتصفح بإخلاص كامل لا بمحاكاة مخفضة. **JupyterLite**، الملعب داخل المتصفح، سيشغّل خطوتي نموذج البيانات واللوحة أيضًا، إذ لا شيء هنا يحتاج مكتبات أصلية. تحفظ صريح واحد: ملف JSON الذي تحفظه يعيش على نظام الملفات المؤقت للدفتر في المتصفح، فعامله كمسار تجربة واستخدم مجلدًا محليًا حين تريد أن تدوم البيانات فعلًا عبر الجلسات الحقيقية.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/grant-tracker/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/grant-tracker/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fgrant-tracker%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/grant-tracker/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/grant-tracker/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fgrant-tracker%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

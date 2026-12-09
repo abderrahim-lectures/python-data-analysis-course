@@ -17,7 +17,7 @@ author: abderrahim-adrabi
 
 Every running service produces a log file that grows without mercy, thousands of lines a minute, half of them noise, until one afternoon something breaks and you need to find the three relevant lines in a million. This project builds the first tool a real engineer reaches for: a CLI that parses a log file into structured records, filters by severity and keyword, counts the patterns that repeat, and draws a timeline of events per hour so you can *see* when things went wrong.
 
-This assumes Python 101, file I/O, strings, dictionaries, and functions, plus a little comfort reading DataFrames from Data Analysis. Nothing beyond that: no frameworks, no APIs, no external services. It's optional and ungraded; see [Real-World Projects](/projects) for the full list.
+This assumes Python 101, file I/O, strings, dictionaries, and functions, plus a little comfort reading DataFrames from Data Analysis. Nothing beyond that: no frameworks, no APIs, no external services. It's optional and ungraded; see [Real-World Projects](/projects/) for the full list.
 
 ## 🎯 What you'll do
 
@@ -35,9 +35,9 @@ This assumes Python 101, file I/O, strings, dictionaries, and functions, plus a 
 
 **Google Colab, Kaggle Notebooks, and Binder are a fine way to *try* the parsing and counting machinery, but the file-heavy Step 1 (`pathlib` + real I/O) shines less in an ephemeral notebook.** The notebook below mirrors the steps with a bundled sample log so everything, parse, filter, count, chart, runs end to end with zero setup. Use it to see the pipeline work; switch to local `uv` or a Codespace when you want to point the tool at logs that are actually yours.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/log-analyzer/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/log-analyzer/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Flog-analyzer%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/log-analyzer/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/log-analyzer/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Flog-analyzer%2Fnotebook.ipynb)
 
 ## Setup
 

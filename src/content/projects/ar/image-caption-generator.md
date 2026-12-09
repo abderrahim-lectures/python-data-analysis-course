@@ -17,7 +17,7 @@ prerequisites: ["Python 101"]
 
 كل صورة على الويب تحتاج وصفًا نصيًا ، من أجل إمكانية الوصول، ولمحركات البحث، وللأشخاص الذين لا يستطيعون تحميل الصورة. كتابة التعليقات يدويًا بطيئة؛ والنموذج الرؤية-واللغة يولّدها في ثوانٍ. يبني هذا المشروع أداة CLI تأخذ صورة (من مسار ملف أو رابط URL) وتنتج تعليقًا مقروءًا للإنسان باستخدام واجهة برمجية رؤية مجانية. ستتعامل مع المعالجة المسبقة للصور، واستدعاءات الواجهة البرمجية، والمعالجة الدفعية مع تتبع التقدم، وحتى كتابة التعليقات مجددًا في البيانات الوصفية للصورة.
 
-هذا يفترض إنهاء Python 101 ، لا يُشترط أي شيء من تحليل البيانات. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة.
+هذا يفترض إنهاء Python 101 ، لا يُشترط أي شيء من تحليل البيانات. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة.
 
 ## 🎯 ما ستفعله
 
@@ -34,9 +34,9 @@ prerequisites: ["Python 101"]
 
 **Google Colab وKaggle Notebooks وBinder** تصلح لتجربة الأداة. يستخدم دفتر الملاحظات الكود نفسه ويتضمن صورًا عينات للاختبار. ستحتاج إلى مفتاح API مجاني (GitHub Models أو Gemini أو Groq) مضبوطًا كمتغير بيئة.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/image-caption-generator/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/image-caption-generator/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fimage-caption-generator%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/image-caption-generator/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/image-caption-generator/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fimage-caption-generator%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

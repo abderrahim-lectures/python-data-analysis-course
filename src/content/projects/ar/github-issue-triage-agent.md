@@ -1,6 +1,7 @@
 ---
 title: "بناء وكيل فرز issues في GitHub"
 description: "تخرّج من بيئة البرمجة في المتصفح إلى Python فعلي: اجلب issues مفتوحة من مستودع GitHub عام حقيقي واستخدم نموذجًا لغويًا من مستوى مجاني لصياغة اقتراحات وسوم فرز يراجعها صائن بشري."
+difficulty: "intermediate"
 ---
 
 
@@ -8,7 +9,7 @@ description: "تخرّج من بيئة البرمجة في المتصفح إلى
 
 كل مستودع مفتوح المصدر بأي حركة مرور يتراكم عليه رصيد من issues غير مفروزة ، تقارير أخطاء، طلبات ميزات، أسئلة، وتكرارات، كلها جالسة هناك بلا وسم حتى يجد صائن وقتًا لفرزها يدويًا. يبني هذا المشروع سكربتًا صغيرًا يقوم بالمرور الأول عنهم: يجلب issues **المفتوحة** لمستودع عام حقيقي مباشرة من واجهة GitHub البرمجية نفسها، ويرسل كل واحدة إلى نموذج لغوي من مستوى مجاني، ويطبع تقريرًا يقترح وسم فرز وتبريرًا بجملة واحدة لكل issue ، النوع من الأشياء التي يمكن لصائن تصفحها في دقيقة بدلًا من قراءة كل issue من الصفر.
 
-هذا يفترض Python 101 ، لا يُشترط أي شيء من تحليل البيانات. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض Python 101 ، لا يُشترط أي شيء من تحليل البيانات. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -26,9 +27,9 @@ description: "تخرّج من بيئة البرمجة في المتصفح إلى
 
 **Google Colab أو Kaggle Notebooks** جيدان أيضًا هنا ، هذا سكربت خفيف يستدعي واجهة برمجية بلا خادم ملفات محلي أو عملية طويلة التشغيل لإدارتها، لذا `!pip install requests python-dotenv openai` في خلية متبوعة بلصق الكود كخلايا دفتر ملاحظات يعمل دون تكييف كبير. نسخة دفتر ملاحظات جاهزة موجودة في [`examples/github-issue-triage-agent/notebook.ar.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/github-issue-triage-agent/notebook.ar.ipynb) إن كنت تفضّل عدم لصق الكود بنفسك:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/github-issue-triage-agent/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/github-issue-triage-agent/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fgithub-issue-triage-agent%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/github-issue-triage-agent/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/github-issue-triage-agent/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fgithub-issue-triage-agent%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 
@@ -263,7 +264,7 @@ def suggest_triage(issue: dict) -> dict:
     reply = call_llm(build_triage_prompt(issue))
     return parse_triage_reply(reply)
 ```
-لا تنسَ `from dotenv import load_dotenv` بالإضافة إلى `load_dotenv()` قرب أعلى الملف، لكي يجد `os.environ["GITHUB_TOKEN"]` فعليًا المفتاح من ملف `.env` الخاص بك ، نفس نمط [مشروع وكيل الذكاء الاصطناعي](/ar/مشاريع/ai-agent).
+لا تنسَ `from dotenv import load_dotenv` بالإضافة إلى `load_dotenv()` قرب أعلى الملف، لكي يجد `os.environ["GITHUB_TOKEN"]` فعليًا المفتاح من ملف `.env` الخاص بك ، نفس نمط [مشروع وكيل الذكاء الاصطناعي](/ar/مشاريع/ai-agent/).
 تلجأ `parse_triage_reply` عمدًا إلى `label="other"` والرد الخام كتبرير إن لم يتبع النموذج تنسيق السطرين المطلوب بالضبط ، تُضيف النماذج من مستوى مجاني أحيانًا نصًّا شاردًا أو تتخطى سطرًا، ومسودة فرز مشوَّهة قليلًا لا تزال أكثر فائدة مطبوعة لكي يتصفحها إنسان من إسقاطها بصمت بخطأ تحليل.
 
 **🎯 الناتج المتوقع :**
@@ -375,7 +376,7 @@ uv run python triage.py
 
 - **طبّق الوسوم فعليًا ، بحذر، بمجرد أن تثق بالاقتراحات.** يمكن لـ[CLI الخاص بـ`gh`](https://cli.github.com/) (`gh issue edit 123 --add-label bug`) أو نقطة نهاية تعديل issues الخاصة بواجهة GitHub البرمجية نفسها إضافة وسم فعليًا. لو بنيت هذا، احتفظ بإنسان في الحلقة صراحة ، مثل طباعة الاقتراحات أولًا، طلب تأكيد لكل issue (أو لكل دفعة) قبل استدعاء الواجهة البرمجية، ولا تُطبِّق أبدًا وسمًا تلقائيًا مباشرة من المرور الأول لنموذج. عامِل وصول الكتابة إلى issues مستودع شخص آخر بحذر حقيقي، خصوصًا واحدًا لا تصونه بنفسك.
 - **اجمع عدة issues في استدعاء واحد للنموذج اللغوي** بدلًا من استدعاء واحد لكل issue ، رحلات ذهاب وإياب أقل، لكن prompt أكثر تعقيدًا ومشكلة تحليل أصعب (وضع المخرجات المُهيكَلة/JSON يستحق الاستكشاف هنا).
-- **أضف تحققًا من "تكرار محتمل"** بتضمين عناوين issues (انظر [مشروع RAG](/ar/مشاريع/rag-notes) لنمط التضمينات) ووسم الأزواج المتشابهة بشكل مثير للريبة، بدلًا من الاعتماد على تذكّر النموذج اللغوي لكل issue مفتوح آخر بنفسه.
+- **أضف تحققًا من "تكرار محتمل"** بتضمين عناوين issues (انظر [مشروع RAG](/ar/مشاريع/rag-notes/) لنمط التضمينات) ووسم الأزواج المتشابهة بشكل مثير للريبة، بدلًا من الاعتماد على تذكّر النموذج اللغوي لكل issue مفتوح آخر بنفسه.
 - **خزّن النتائج مؤقتًا** لكي لا يعيد تشغيل السكربت فرز issues راجعتها بالفعل ، ملف JSON بسيط مفهرَس برقم issue، يُتحقَّق منه قبل كل استدعاء للنموذج اللغوي، يكفي لنسخة أولى.
 
 :::tip[شغّل نسخة أكمل دون أي إعداد محلي]

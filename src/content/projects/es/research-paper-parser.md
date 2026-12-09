@@ -16,7 +16,7 @@ prerequisites: ["python-101/file-io", "python-101/strings", "python-101/function
 
 Leer un artículo es una cosa; *indexar* un corpus de ellos es otra. Una revisión de literatura, un gestor de referencias, una herramienta de generación de revisiones, todos empiezan con el mismo trabajo poco glamoroso: convertir un muro de prosa en una estructura con secciones, citas y una bibliografía con la que una máquina pueda trabajar. Este proyecto construye ese analizador desde cero en Python puro. Tomarás el texto plano de un artículo académico real, detectarás sus encabezados de sección por su forma, dividirás el cuerpo en partes estructuradas, extraerás citas estilo `[1]`, `[2, 3]` y las referencias a las que apuntan, y luego construirás una pequeña búsqueda rankeada sobre el contenido analizado. La decodificación de PDF está fuera de alcance y deliberadamente lo está, la ingeniería interesante es el texto en el momento en que ya está en tu disco: reconocimiento de formas, regex y estructuras de datos, ninguna de las cuales necesita una librería de PDF.
 
-Esto asume Python 101, E/S de archivos, strings, funciones y diccionarios. Opcional y no calificado; consulta [Proyectos del mundo real](/es/proyectos) para la lista completa.
+Esto asume Python 101, E/S de archivos, strings, funciones y diccionarios. Opcional y no calificado; consulta [Proyectos del mundo real](/es/proyectos/) para la lista completa.
 
 ## 🎯 Lo que harás
 
@@ -34,9 +34,9 @@ Esto asume Python 101, E/S de archivos, strings, funciones y diccionarios. Opcio
 
 **Google Colab, Kaggle Notebooks y Binder manejan el análisis con honestidad**, Python puro corre en cualquier lugar, y un artículo corto de texto plano pegado o subido al notebook se analiza exactamente como localmente. El notebook puede incluso generar un *artículo de muestra* sobre la marcha para que tengas datos deterministas antes de obtener uno real. Lo único que un notebook no puede reproducir es la alegría de "agarra un `.txt` real de arXiv y analízalo", ese tirón es un hábito local/de terminal.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/research-paper-parser/notebook.es.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/research-paper-parser/notebook.es.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fresearch-paper-parser%2Fnotebook.es.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/research-paper-parser/notebook.es.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/research-paper-parser/notebook.es.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fresearch-paper-parser%2Fnotebook.es.ipynb)
 
 ## Configuración
 

@@ -49,6 +49,7 @@ function initQuiz(quiz: Element) {
         } catch {
           // offline: skip
         }
+        document.dispatchEvent(new Event('pda:xp-changed'));
 
         if (answered === questions.length) {
           const summary = quiz.querySelector('[data-quiz-summary]') as HTMLElement | null;

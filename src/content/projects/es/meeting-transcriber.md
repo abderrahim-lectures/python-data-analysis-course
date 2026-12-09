@@ -16,7 +16,7 @@ prerequisites: ["python-101/strings", "python-101/file-io", "python-101/loops", 
 
 Cada reunión termina igual: alguien se ofrece a escribir las notas, olvida quién era responsable de qué, y los elementos de acción se evaporan para el lunes. Este proyecto construye la mitad resumidora de una canalización real de reuniones, toma una *transcripción* de reunión (el texto que produce tu herramienta de voz a texto) y la convierte en el informe que los humanos realmente quieren: un desglose de hablantes que muestra quién dominó, cada decisión que se tomó, y una lista por persona de elementos de acción extraídos automáticamente de los verbos y nombres de responsables en la transcripción.
 
-Esto asume Python 101, cadenas, I/O de archivos, bucles y funciones. Nada más allá de eso: sin ML, sin procesamiento de audio, sin APIs externas para la canalización central (el reconocimiento de voz real necesita una llave, y hay un paso opcional para eso). Es opcional y no calificado; consulta [Proyectos del mundo real](/es/proyectos) para la lista completa.
+Esto asume Python 101, cadenas, I/O de archivos, bucles y funciones. Nada más allá de eso: sin ML, sin procesamiento de audio, sin APIs externas para la canalización central (el reconocimiento de voz real necesita una llave, y hay un paso opcional para eso). Es opcional y no calificado; consulta [Proyectos del mundo real](/es/proyectos/) para la lista completa.
 
 ## 🎯 Lo que harás
 
@@ -34,9 +34,9 @@ Esto asume Python 101, cadenas, I/O de archivos, bucles y funciones. Nada más a
 
 **Google Colab, Kaggle Notebooks y Binder son una opción genuinamente buena para cada paso de abajo**, no hay secretos, ni GPU, y toda la canalización son unas pocas celdas corriendo sobre la transcripción de muestra incluida en el curso (que es una reunión realista escrita a mano). La salvedad honesta: el notebook usa esa transcripción de ejemplo fija en lugar de audio que grabes. El reconocimiento de voz real necesitaría una llave de API gratuita, y esa parte la cubre un paso opcional, para *el resumidor en sí*, un notebook lo ejecuta de verdad.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meeting-transcriber/notebook.es.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meeting-transcriber/notebook.es.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fmeeting-transcriber%2Fnotebook.es.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meeting-transcriber/notebook.es.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meeting-transcriber/notebook.es.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fmeeting-transcriber%2Fnotebook.es.ipynb)
 
 ## Configuración
 

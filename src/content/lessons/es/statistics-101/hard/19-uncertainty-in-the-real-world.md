@@ -1,7 +1,7 @@
 ---
 title: "La incertidumbre en el mundo real"
 description: "Intervalos por remuestreo, los supuestos detrás de cada prueba y cómo redactar un análisis en el que un revisor pueda confiar."
-module: "applied-statistics"
+module: "inference-and-reporting"
 order: 19
 difficulty: "advanced"
 estimatedMinutes: 35

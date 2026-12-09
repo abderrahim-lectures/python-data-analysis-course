@@ -16,7 +16,7 @@ prerequisites: ["python-101/file-io", "python-101/strings", "python-101/data-str
 
 Chaque service en fonctionnement produit un fichier de log qui grandit sans pitié, des milliers de lignes par minute, la moitié du bruit, jusqu'à ce qu'un après-midi quelque chose casse et que tu aies besoin de trouver les trois lignes pertinentes dans un million. Ce projet construit le premier outil qu'un vrai ingénieur saisit : un CLI qui analyse un fichier de log en enregistrements structurés, filtre par sévérité et mot-clé, compte les schémas qui se répètent et dessine une chronologie des événements par heure pour que tu puisses *voir* quand les choses ont mal tourné.
 
-Cela suppose Python 101, entrées-sorties de fichiers, chaînes, dictionnaires et fonctions, plus un peu d'aisance à lire des DataFrames depuis Analyse de Données. Rien de plus : pas de frameworks, pas d'API, pas de services externes. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets) pour la liste complète.
+Cela suppose Python 101, entrées-sorties de fichiers, chaînes, dictionnaires et fonctions, plus un peu d'aisance à lire des DataFrames depuis Analyse de Données. Rien de plus : pas de frameworks, pas d'API, pas de services externes. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets/) pour la liste complète.
 
 ## 🎯 Ce que tu vas faire
 
@@ -34,9 +34,9 @@ Cela suppose Python 101, entrées-sorties de fichiers, chaînes, dictionnaires e
 
 **Google Colab, Kaggle Notebooks et Binder sont un bon moyen d'*essayer* la mécanique d'analyse et de comptage, mais l'étape 1 riche en fichiers (`pathlib` + vraies entrées-sorties) brille moins dans un notebook éphémère.** Le notebook ci-dessous reflète les étapes avec un log d'exemple intégré pour que tout, analyse, filtre, comptage, graphique, tourne de bout en bout sans aucune configuration. Utilise-le pour voir le pipeline fonctionner ; passe au `uv` local ou à un Codespace quand tu veux pointer l'outil sur des logs qui sont réellement les tiens.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/log-analyzer/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/log-analyzer/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Flog-analyzer%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/log-analyzer/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/log-analyzer/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Flog-analyzer%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

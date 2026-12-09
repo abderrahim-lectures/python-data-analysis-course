@@ -16,7 +16,7 @@ prerequisites: ["أساسيات Python (الدوال، الحلقات، القو
 
 التقارير التجارية حلقة لا تتغير شكلها أبدًا: خذ البيانات الخام، ويلخّصها، واعرضها، وشاركها. يبني هذا المشروع تلك الحلقة بـpandas وmatplotlib ، حمّل CSV مبيعات، واحسب الإجماليات التي يسأل عنها أي مدير فعلًا، وارسم رسمًا شريطيًّا وخطيًّا ودائريًّا وانتشار، ونسّق كل شيء في جدول نظيف، وجمّعه كله في ملف تقرير واحد.
 
-يفترض هذا Python 101 والراحة مع الدوال والقوائم الأساسية ، لا شيء وراء ذلك مطلوب. إنه اختياري وغير مصنّف؛ راجع [المشاريع الواقعية](/ar/مشاريع) للقائمة الكاملة والمتنامية.
+يفترض هذا Python 101 والراحة مع الدوال والقوائم الأساسية ، لا شيء وراء ذلك مطلوب. إنه اختياري وغير مصنّف؛ راجع [المشاريع الواقعية](/ar/مشاريع/) للقائمة الكاملة والمتنامية.
 
 ## 🎯 ما ستفعله
 
@@ -32,9 +32,9 @@ prerequisites: ["أساسيات Python (الدوال، الحلقات، القو
 
 **تشغيلات Google Colab وBinder notebook** تعمل بنفس الطريقة ، ثبّت الزوج مع سطر `!pip install pandas matplotlib` واحد، والدفتر يعكس كل خطوة مع رسوم محفوظة في بيئة الدفتر. **JupyterLite** يمكنه تشغيل أجزاء pandas في المتصفح، لكنه الأضعف بين الثلاثة لهذا المشروع: يعمل فيه matplotlib، مع أن حفظ ملفات رسوم PNG *على قرص حقيقي* أمر محرج، لذا تعامل معه كمسار للتجربة واستخدم شارات الدفتر أو `uv` المحلي عندما تريد بقاء أصول التقرير.
 
-[![فُتح في Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/report-builder/notebook.ar.ipynb)
-[![فُتح في Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/report-builder/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Freport-builder%2Fnotebook.ar.ipynb)
+[![فُتح في Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/report-builder/notebook.ar.ipynb)
+[![فُتح في Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/report-builder/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Freport-builder%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

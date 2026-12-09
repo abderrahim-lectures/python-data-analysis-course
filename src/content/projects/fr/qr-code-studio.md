@@ -16,7 +16,7 @@ prerequisites: ["python-101/file-io", "python-101/strings", "python-101/function
 
 Un code QR est le logiciel le moins glamour que tu feras jamais vivre, et le plus durable : imprimé sur une affiche ou un billet, il doit survivre au flou, à la saleté, et à un téléphone tenu sous un angle peu flatteur. Un vrai outillage QR doit jongler avec trois choses à la fois, la quantité de données qu'il empaquette, les dommages qu'il survit, et s'il ressemble à une marque plutôt qu'à un carré noir. Ce projet construit un petit studio qui fait les trois : générer un code à partir de texte, le recolorer, tamponner un logo en son centre, et produire en lot tout un dossier à partir d'une ligne de feuille de calcul par code, puis valider le lot en relisant chaque matrice depuis le disque et en vérifiant qu'elle correspond à ce que tu as demandé.
 
-Cela suppose le Python 101, entrées-sorties de fichiers, chaînes, et fonctions. Rien au-delà de cela : pas de web, pas de caméra, pas d'API. C'est optionnel et non noté ; vois [Projets du monde réel](/fr/projets) pour la liste complète.
+Cela suppose le Python 101, entrées-sorties de fichiers, chaînes, et fonctions. Rien au-delà de cela : pas de web, pas de caméra, pas d'API. C'est optionnel et non noté ; vois [Projets du monde réel](/fr/projets/) pour la liste complète.
 
 ## 🎯 Ce que tu vas faire
 
@@ -34,9 +34,9 @@ Cela suppose le Python 101, entrées-sorties de fichiers, chaînes, et fonctions
 
 **Google Colab, les notebooks Kaggle et Binder exécutent honnêtement tout le pipeline**, génération de code, recoloration, tampon de logo, et validation de lot sont toutes des mathématiques d'image locales sans clés ni GPU, et le notebook peut même afficher le PNG généré intégré pour que tu *voies* la matrice avant de jamais l'enregistrer. La seule chose qui ne peut pas arriver dans un notebook, c'est toi tenant ton téléphone contre l'écran, ce qui est exactement la vérification de scan que tu voudras faire en local dès que les fichiers atterrissent.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/qr-code-studio/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/qr-code-studio/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fqr-code-studio%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/qr-code-studio/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/qr-code-studio/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fqr-code-studio%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

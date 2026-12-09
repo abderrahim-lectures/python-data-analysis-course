@@ -20,7 +20,7 @@ prerequisites:
 
 Los verificadores de síntomas tienen mala reputación por buenas razones: mezclan reglas de triaje reales con una página de inicio llena de los peores desenlaces. La versión que construyes aquí evita el drama haciendo la parte que un motor puede hacer *honestamente*, emparejar síntomas con condiciones mediante solapamiento ponderado, puntuar una banda de urgencia a partir de la severidad y la duración y convertir esa banda en próximos pasos en lenguaje sencillo. Es un motor de reglas sobre una pequeña base de conocimiento curada, y lo dice: sin IA, sin diagnóstico y con una exención de responsabilidad en cada salida.
 
-Esto asume Python 101 más diccionarios y conjuntos básicos, no se requiere nada más allá de eso, y no hay paquetes externos. Es opcional y no se califica; consulta [Proyectos del Mundo Real](/es/proyectos) para ver la lista completa y en crecimiento.
+Esto asume Python 101 más diccionarios y conjuntos básicos, no se requiere nada más allá de eso, y no hay paquetes externos. Es opcional y no se califica; consulta [Proyectos del Mundo Real](/es/proyectos/) para ver la lista completa y en crecimiento.
 
 > **Solo con fines educativos.** La salida de este proyecto no es asesoramiento médico, no puede diagnosticar y siempre debe apuntar a un clínico real. La construcción enseña modelado de dominio y reglas por niveles, las afirmaciones médicas terminan donde empieza esta exención de responsabilidad.
 
@@ -38,9 +38,9 @@ Esto asume Python 101 más diccionarios y conjuntos básicos, no se requiere nad
 
 **Google Colab, Kaggle Notebooks y Binder** ejecutan el motor de puntuación de forma idéntica, los cuatro pasos de puntuación son funciones simples sobre datos simples. La salvedad honesta: la interacción impulsada por `input()` es incómoda en un notebook, así que esos caminos ejecutan el modo *demo* sembrado (el predeterminado del Paso 5) en lugar de un Q&A en vivo. Usa las insignias para ver el motor funcionar de extremo a extremo, y cambia a `uv` local para la experiencia interactiva completa.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/symptom-checker/notebook.es.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/symptom-checker/notebook.es.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsymptom-checker%2Fnotebook.es.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/symptom-checker/notebook.es.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/symptom-checker/notebook.es.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsymptom-checker%2Fnotebook.es.ipynb)
 
 ## Configuración
 

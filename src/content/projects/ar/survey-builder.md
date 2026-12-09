@@ -19,7 +19,7 @@ prerequisites:
 
 الاستبيانات في كل مكان ، نماذج التغذية الراجعة، أبحاث السوق، تقييمات الدورات ، وخلف كل منها محرك مُنظَّم: أنواع الأسئلة، التحقق، الفروع الشرطية، والتحليل. يبني هذا المشروع ذلك المحرك من الصفر: مجموعة فئات بايثون تمثل أنواع الأسئلة المختلفة (اختيار متعدد، مقاييس تقييم، نص مفتوح)، ومحرك يُرتب الأسئلة بالمنطق التشعبي، وخط pandas يحوّل الاستجابات الخام إلى رسوم تكرارية وتقاطعات.
 
-يُفترض أساسيات بايثون تشمل الفئات والقوائم والقواميس، ومعرفة `input()` ، لا شيءeyond ذلك. هذا اختياري وغير مُقيَّم؛ راجع [المشاريع الواقعية](/ar/مشاريع) للقائمة الكاملة المتنامية.
+يُفترض أساسيات بايثون تشمل الفئات والقوائم والقواميس، ومعرفة `input()` ، لا شيءeyond ذلك. هذا اختياري وغير مُقيَّم؛ راجع [المشاريع الواقعية](/ar/مشاريع/) للقائمة الكاملة المتنامية.
 
 ## 🎯 ما ستفعله
 
@@ -40,9 +40,9 @@ prerequisites:
 **محليًا باستخدام `uv`** هو المسار المُوصى به لتشغيل حلقة التفاعل الحقيقية (الخطوة 2) حيث يسألك `input()` سؤالًا بسؤال ، اتبع قسم الإعداد أدناه.
 
 - **شغّله في المتصفح.** هناك دفتر ملاحظات تفاعلي جاهز ، افتحه على Colab أو Kaggle أو Binder وتابع خطوة بخطوة.
-  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/survey-builder/notebook.ar.ipynb)
-  [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/survey-builder/notebook.ar.ipynb)
-  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsurvey-builder%2Fnotebook.ar.ipynb)
+  [![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/survey-builder/notebook.ar.ipynb)
+  [![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/survey-builder/notebook.ar.ipynb)
+  [![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsurvey-builder%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

@@ -7,7 +7,7 @@ author: abderrahim-adrabi
 
 # 🔌 Build an MCP Server for Your Notes
 
-This assumes Python 101 and comfort writing plain functions -- and it helps a lot to have already built the [Build an MCP Server](/projects/mcp-server) project first, since this one reuses the same `FastMCP` decorator pattern and only adds real content to search over instead of two toy tools. It's optional and ungraded; see [Real-World Projects](/projects) for the full, growing list.
+This assumes Python 101 and comfort writing plain functions -- and it helps a lot to have already built the [Build an MCP Server](/projects/mcp-server/) project first, since this one reuses the same `FastMCP` decorator pattern and only adds real content to search over instead of two toy tools. It's optional and ungraded; see [Real-World Projects](/projects/) for the full, growing list.
 
 If you keep notes in Obsidian, Notion, or just a plain folder of Markdown files, this project turns that folder into something an AI assistant can actually search and read from directly -- not by pasting note contents into a chat window, but by giving Claude Desktop real tools: search your notes by keyword, pull up one note in full by title, or list what you've touched most recently. It's the same Model Context Protocol idea as the earlier MCP project, aimed at something you'll plausibly keep using afterward.
 
@@ -28,8 +28,8 @@ If you keep notes in Obsidian, Notion, or just a plain folder of Markdown files,
 
 That said, if you just want to poke at the search and lookup functions as plain Python -- no MCP protocol, no server process, no Claude Desktop -- a narrower notebook exists for exactly that. It demos the underlying search/lookup functions in isolation, not the live MCP server:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/mcp-notes-server/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/mcp-notes-server/notebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/mcp-notes-server/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/mcp-notes-server/notebook.ipynb)
 
 It calls the same tool logic directly as ordinary functions, with no decorator, no server, and no client connection -- useful for experimenting with the code, not a substitute for the actual project below.
 

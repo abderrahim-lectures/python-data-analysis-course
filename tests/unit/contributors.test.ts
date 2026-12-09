@@ -201,12 +201,12 @@ describe('the contributors page links to pages that exist', () => {
   // the helpers the component now uses.
   test('contributorsGuideHref uses each locale\'s own route word', async () => {
     const {contributorsGuideHref, NAV_WORDS} = await import('../../src/lib/routeSegments.ts');
-    expect(contributorsGuideHref('en', '/')).toBe('/contributors-guide');
-    expect(contributorsGuideHref('es', '/')).toBe('/es/guia-colaboradores');
-    expect(contributorsGuideHref('fr', '/')).toBe('/fr/guide-contributeurs');
+    expect(contributorsGuideHref('en', '/')).toBe('/contributors-guide/');
+    expect(contributorsGuideHref('es', '/')).toBe('/es/guia-colaboradores/');
+    expect(contributorsGuideHref('fr', '/')).toBe('/fr/guide-contributeurs/');
     // Paraglide percent-encodes non-ASCII path segments, which is what an href
     // should carry; compare after decoding so the assertion reads as the word.
-    expect(decodeURIComponent(contributorsGuideHref('ar', '/'))).toBe('/ar/دليل-المساهمة');
+    expect(decodeURIComponent(contributorsGuideHref('ar', '/'))).toBe('/ar/دليل-المساهمة/');
     // The English word must not leak under a locale prefix.
     for (const loc of ['ar', 'es', 'fr'] as const) {
       expect(contributorsGuideHref(loc, '/')).not.toContain('contributors-guide');
@@ -216,15 +216,15 @@ describe('the contributors page links to pages that exist', () => {
 
   test('contributorsHref and projectsHref keep the locale prefix', async () => {
     const {contributorsHref, projectsHref} = await import('../../src/lib/routeSegments.ts');
-    expect(decodeURIComponent(contributorsHref('ar', '/'))).toBe('/ar/المساهمون');
-    expect(contributorsHref('es', '/')).toBe('/es/colaboradores');
-    expect(contributorsHref('fr', '/')).toBe('/fr/contributeurs');
+    expect(decodeURIComponent(contributorsHref('ar', '/'))).toBe('/ar/المساهمون/');
+    expect(contributorsHref('es', '/')).toBe('/es/colaboradores/');
+    expect(contributorsHref('fr', '/')).toBe('/fr/contributeurs/');
     for (const loc of ['ar', 'es', 'fr'] as const) {
       expect(projectsHref(loc, '/')).toMatch(new RegExp(`^/${loc}/`));
     }
-    expect(decodeURIComponent(projectsHref('ar', '/'))).toBe('/ar/مشاريع');
-    expect(projectsHref('es', '/')).toBe('/es/proyectos');
-    expect(projectsHref('fr', '/')).toBe('/fr/projets');
+    expect(decodeURIComponent(projectsHref('ar', '/'))).toBe('/ar/مشاريع/');
+    expect(projectsHref('es', '/')).toBe('/es/proyectos/');
+    expect(projectsHref('fr', '/')).toBe('/fr/projets/');
   });
 
   test('the component builds no top-level href by hand', () => {

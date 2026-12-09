@@ -9,7 +9,7 @@ author: abderrahim-adrabi
 
 Everything in the course so far ran in a sandboxed, in-browser playground, so you could start writing Python on day one with zero setup. This project is the graduation step: install Python for real on your own machine, then use it to build something genuinely useful, a small pipeline that takes a rambling voice memo and turns it into a short, structured task list, without you having to type or organize any of it by hand. This assumes Python 101; nothing from Data Analysis is required.
 
-This is optional and ungraded. See [Real-World Projects](/projects) for the full, growing list.
+This is optional and ungraded. See [Real-World Projects](/projects/) for the full, growing list.
 
 ## 🎯 What you'll do
 
@@ -23,9 +23,9 @@ This is optional and ungraded. See [Real-World Projects](/projects) for the full
 
 **GitHub Codespaces** works too: open [the whole course repo in a free Codespace](https://codespaces.new/abderrahim-lectures/python-data-analysis-course) (Node, Python, and `uv` are already installed) and run the exact same `uv` commands from a terminal in your browser tab. It's a bit slower than a modern laptop for the transcription step, since Codespaces machines are CPU-only, but perfectly workable for the short sample clips here.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/voice-to-task-agent/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/voice-to-task-agent/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fvoice-to-task-agent%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/voice-to-task-agent/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/voice-to-task-agent/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fvoice-to-task-agent%2Fnotebook.ipynb)
 
 **Google Colab is a notably good fit for this one**, better than for most other projects in this series. Whisper's transcription speed scales a lot with hardware, and Colab gives you a free GPU that a local CPU-only laptop doesn't: `!pip install openai-whisper` in a cell, then a GPU runtime, and even the larger Whisper model sizes (more accurate, normally too slow to consider on a CPU) become practical. If you want to experiment with model size vs. accuracy (see the tip in Step 1), Colab is where to do it. The badges above open a ready-made [`notebook.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/voice-to-task-agent/notebook.ipynb) that runs the whole pipeline with zero local setup, same two-step pipeline, same sample audio, just in a hosted notebook instead of a terminal.
 
@@ -92,7 +92,7 @@ Whichever you pick, the process is the same:
 GITHUB_TOKEN=your-key-here
 ```
 
-An API key is a secret, exactly like a password, anyone with it can use your account's quota. Treating it as an environment variable rather than a hardcoded string is the standard practice for exactly this reason, and it's the same habit built in the [AI Agent project](/projects/ai-agent) if you've done that one.
+An API key is a secret, exactly like a password, anyone with it can use your account's quota. Treating it as an environment variable rather than a hardcoded string is the standard practice for exactly this reason, and it's the same habit built in the [AI Agent project](/projects/ai-agent/) if you've done that one.
 
 :::tip[A .env file is often more convenient than export]
 Instead of `export`-ing a key in every new terminal session, a `.env` file in your project folder, loaded automatically with `python-dotenv`, persists across sessions without you having to remember it. See the repo example's `.env.example` for the full list of variable names, one per provider.
@@ -239,12 +239,12 @@ print(extract_action_items(transcript))
 "
 ```
 
-The prompt is doing the real work here: it tells the model exactly what shape to return (a JSON object with a `"tasks"` list, not free-form prose), and gives explicit rules for the tricky parts, don't invent a due date that was never said, don't guess a priority that isn't actually implied. This is the same idea as the [RAG project's](/projects/rag-notes) prompt telling the model to answer *only* from retrieved context: a clear, specific instruction narrows what the model does, instead of hoping it infers the right shape on its own.
+The prompt is doing the real work here: it tells the model exactly what shape to return (a JSON object with a `"tasks"` list, not free-form prose), and gives explicit rules for the tricky parts, don't invent a due date that was never said, don't guess a priority that isn't actually implied. This is the same idea as the [RAG project's](/projects/rag-notes/) prompt telling the model to answer *only* from retrieved context: a clear, specific instruction narrows what the model does, instead of hoping it infers the right shape on its own.
 
 `json.loads(...)["tasks"]` assumes the model actually followed the instruction and returned clean JSON, free-tier models occasionally don't (a stray sentence before the JSON, a markdown fence around it despite being told not to). The fuller version in [`examples/voice-to-task-agent/voice_to_tasks.py`](https://github.com/abderrahim-lectures/python-data-analysis-course/tree/main/examples/voice-to-task-agent) strips a code fence if one shows up and raises a clear error instead of a confusing traceback if the JSON still won't parse, worth copying if you plan to run this on more than a couple of memos.
 
 :::tip[Using a different provider?]
-Everything above already works for all six providers in the table, just set `LLM_PROVIDER` in your `.env` (or pass a provider name straight to `extract_action_items`). This works because GitHub Models, Gemini, Groq, Mistral, Cerebras, and OpenRouter all expose an OpenAI-compatible endpoint; unlike the [AI Agent project](/projects/ai-agent), you don't need a different client library per provider here, since this script isn't using LangChain.
+Everything above already works for all six providers in the table, just set `LLM_PROVIDER` in your `.env` (or pass a provider name straight to `extract_action_items`). This works because GitHub Models, Gemini, Groq, Mistral, Cerebras, and OpenRouter all expose an OpenAI-compatible endpoint; unlike the [AI Agent project](/projects/ai-agent/), you don't need a different client library per provider here, since this script isn't using LangChain.
 :::
 
 ### 2.2 Verify the extracted tasks
@@ -334,7 +334,7 @@ Try all three sample clips, and, if you have a way to record one, your own voice
 - **Confusing open-source Whisper with the paid Whisper API.** `openai-whisper` (this project) runs entirely on your own machine, for free, with no API key, it is not the same thing as `client.audio.transcriptions.create(...)`, OpenAI's *hosted*, paid transcription endpoint. Both are named "Whisper" and both come from OpenAI, which is exactly why it's worth being explicit about which one any given piece of code is using.
 - **A very long first run, mistaken for a hang.** The first call to `whisper.load_model(...)` downloads model weights (see the Setup tip), on a slow connection this can take a while with no progress bar in older versions. Let it finish once; every run after that is fast.
 - **The LLM's JSON reply isn't quite valid JSON.** Free-tier models occasionally wrap their answer in a markdown code fence, or add a stray sentence, despite an explicit instruction not to. Treat `json.loads(...)` failing here as an expected, occasional occurrence, not a sign your prompt is fundamentally broken, and see the fuller example's `_parse_tasks_response` for a fence-stripping fix.
-- **Rate limits on the free LLM tier.** Transcription (Step 1) is local and unlimited; only Step 2's extraction call counts against your provider's free-tier quota. A 429 error there is the provider telling you to slow down, not a bug, see the [AI Agent project](/projects/ai-agent#handling-rate-limits) for the same pattern and a retry approach you can copy.
+- **Rate limits on the free LLM tier.** Transcription (Step 1) is local and unlimited; only Step 2's extraction call counts against your provider's free-tier quota. A 429 error there is the provider telling you to slow down, not a bug, see the [AI Agent project](/projects/ai-agent/#handling-rate-limits) for the same pattern and a retry approach you can copy.
 
 ## What you just built
 

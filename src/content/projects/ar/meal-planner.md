@@ -17,7 +17,7 @@ prerequisites: ["python-101/data-structures", "python-101/reading-files", "pytho
 
 يبدو تخطيط الوجبات بسيطًا على الورق ، قرّر سُعُر العَشاء السبعة، واكتب قائمة مشتريات ، لكن الحساب هو بالضبط حيث يتفكك: ثلاث وصفات تشترك في الأرز، واثنتان في الدجاج، ويبقى عمود السعرات الحرارية دون رقابة بصمت. يبني هذا المشروع واجهة CLI تدير الدفاتر فيه: قاعدة بيانات وصفات، وخطة وجبات أسبوع، وإجماليات سعرات حرارية ومغذيات يومية، وقائمة مشتريات تدمج المكونات المشتركة في ملخص موحّد واحد بدلًا من سبع قوائم متداخلة.
 
-يفترض هذا إنهاء Python 101 ، القوائم والقواميس وقراءة الملفات والدوال. لا شيء أبعد من ذلك: لا قاعدة بيانات، ولا ويب، ولا خدمات خارجية. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة.
+يفترض هذا إنهاء Python 101 ، القوائم والقواميس وقراءة الملفات والدوال. لا شيء أبعد من ذلك: لا قاعدة بيانات، ولا ويب، ولا خدمات خارجية. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة.
 
 ## 🎯 ما ستفعله
 
@@ -35,9 +35,9 @@ prerequisites: ["python-101/data-structures", "python-101/reading-files", "pytho
 
 **Google Colab وKaggle Notebooks وBinder يمكنها *تشغيل* كل دالة، وبالنسبة لمشروع بيانات نقي كهذا فهي جيدة فعلًا** ، لا أسرار ولا GPU ولا ملفات ضخمة. الشيء الوحيد الذي لا ينتقل هو «ملفات جلستك مؤقتة»، وهو ما يهم غالبًا فقط لو أردت لملف وصفاتك الشخصي البقاء. يضمّن الدفتر أدناه قاعدة بيانات مبتدئة بحيث يعمل خط الأنابيب كاملًا من الخطة → الإجماليات → قائمة المشتريات من البداية للنهاية دون أي إعداد. جرّبه هناك أولًا، ثم اذهب محليًا عندما يكون لديك وصفات خاصة بك.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meal-planner/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meal-planner/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fmeal-planner%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meal-planner/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meal-planner/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fmeal-planner%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

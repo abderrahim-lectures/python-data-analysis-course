@@ -26,6 +26,8 @@ export interface Contributor {
   github?: string;
   /** One line on what they did, shown under their name. Optional. */
   role?: string;
+  /** Message key for the role when it is translated; wins over `role`. */
+  roleKey?: 'contributors_role_author';
   /** Personal site or profile, if they have one and want it linked. */
   url?: string;
 }
@@ -35,7 +37,7 @@ export const CONTRIBUTORS: Contributor[] = [
     id: 'abderrahim-adrabi',
     name: 'Abderrahim Adrabi',
     github: 'abderrahim-lectures',
-    role: 'Course author and maintainer',
+    roleKey: 'contributors_role_author' as const,
     url: 'https://pyda-course.online/',
   },
 ];

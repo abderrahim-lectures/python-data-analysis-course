@@ -21,7 +21,7 @@ learningObjectives:
 
 لقِي كل محلّل نفس مجموعة البيانات: صفوف مكررة، وخلايا فارغة، وعمود `price` قيمته في أحد الصفوف `"2.5 USD"` وفي آخر `2.5`، وتاريخ طلب تقول بعض صفوفه `2024-01-05` ويقول بعضها `05/01/2024`. تخفي هذه المشاكل إشارة حقيقية وتُعطّل الأدوات اللاحقة بطرق مُربكة. يبني هذا المشروع منظّف بيانات سطر أوامر يلتقط CSV فوضويًا، يجد تلك المشاكل تلقائيًا، ويطبّق الإصلاح الصحيح لكل عمود، و، الجزء الذي يجعله جديرًا بالثقة، يسجّل كل تغيير يُجريه في سجل تدقيق يمكنك قراءته كأنه إيصال.
 
-هذا يفترض إتمام Python 101 وأساسيات pandas من وحدة تحليل البيانات ، لا شيء أبعد من ذلك. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض إتمام Python 101 وأساسيات pandas من وحدة تحليل البيانات ، لا شيء أبعد من ذلك. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -40,9 +40,9 @@ learningObjectives:
 
 **Google Colab وKaggle Notebooks وBinder طريقة جيدة حقًا لتشغيل هذا** ، على خلاف المشاريع التي تحتاج مستودع git محليًا أو حالة نظام ملفات حقيقية، يحتاج منظّف البيانات إلى CSV في الذاكرة فقط. يبني دفتر الملاحظات أدناه DataFrame فوضويًا عمدًا وصغيرًا حتى يعمل كل اكتشاف وإصلاح فعليًا؛ استخدم دفتر ملاحظات للتجربة السريعة، ثم انتقل إلى `uv` المحلي عندما تريد توجيه الأداة إلى ملفات `.csv` فعلية على جهازك.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-data-cleaner/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-data-cleaner/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-data-cleaner%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-data-cleaner/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-data-cleaner/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-data-cleaner%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 
@@ -590,8 +590,8 @@ if __name__ == "__main__":
 
 - حوّل قائمة `stuck` إلى نقطة قرار: علم `--strict` *يرفض كتابة المخرجات* ما دامت أي قيمة غير قابلة للاسترجاع، فلا يشحن خط الأنابيب ملفًا لم يفهمه كاملًا.
 - أضف معالجة المسافات بالنافذة الكاملة والترميزات المختلطة عبر خيار argparse `--encoding`، وطبّع ملفات UTF-8 BOM التي تقرؤها pandas قراءة خاطئة بصمت.
-- أطعم سجل التدقيق وحدة [تصوير البيانات](/ar/مشاريع) في الدورة: اعرض مخطط أعمدة للمشاكل حسب العمود والاستراتيجية حتى يقرّ إنسان التعبئات في نظرة واحدة.
-- وجّه خط الأنابيب إلى API مشروع [لوحة مراقبة جودة الهواء](/projects/air-quality) ونظّف استجابات `/api` قبل وصولها إلى رسومك البيانية.
+- أطعم سجل التدقيق وحدة [تصوير البيانات](/ar/مشاريع/) في الدورة: اعرض مخطط أعمدة للمشاكل حسب العمود والاستراتيجية حتى يقرّ إنسان التعبئات في نظرة واحدة.
+- وجّه خط الأنابيب إلى API مشروع [لوحة مراقبة جودة الهواء](/projects/air-quality/) ونظّف استجابات `/api` قبل وصولها إلى رسومك البيانية.
 
 ## شارك مشروعك مع الصف
 

@@ -20,7 +20,7 @@ prerequisites:
 
 بيانات درجات الحرارة، حمول الخوادم، حركة مرور الويب ، كل شيء حقيقي يصل كتسلسل عبر الوقت، ويقضي المحللون أيامهم في فصل ما تفعله السلسلة *فعلًا* إلى ثلاثة إشارات: الانحراف البطيء (الاتجاه)، والإيقاع المتكرر (الموسمية)، والضوضاء المتبقية (الباقي). يبني هذا المشروع ذلك التفكيك من الصفر بـ pandas، ثم يستخدم الأجزاء: يتنبأ بال الأسبوع القادم بنموذج اتجاه-زائد-موسمية، ويُقيّم التنبؤ ضد حجز حقيقي، ويُعلّم التواريخ التي لا تتناسب مع النمط، ويربط سلسلتين في رسم يمكنك حفظها فعلًا.
 
-يُفترض أساسيات بايثون ومعرفة pandas Series ، لا شيء من تحليل البيانات beyond ذلك. هذا اختياري وغير مُقيَّم؛ راجع [المشاريع الواقعية](/ar/مشاريع) للقائمة الكاملة المتنامية.
+يُفترض أساسيات بايثون ومعرفة pandas Series ، لا شيء من تحليل البيانات beyond ذلك. هذا اختياري وغير مُقيَّم؛ راجع [المشاريع الواقعية](/ar/مشاريع/) للقائمة الكاملة المتنامية.
 
 ## 🎯 ما ستفعله
 
@@ -36,9 +36,9 @@ prerequisites:
 
 **Google Colab و Kaggle Notebooks و Binder** تشغّل كل الخطوات بشكل متماثل ، المكتبات الثلاث مُثبّتة هناك. التنبيه الصادق كالعادة لمشاريع العرض: نظام ملفات الدفتر مؤقت، فالـ PNG المحفوظ وأي CSV قد لا ي survives إعادة تشغيل الجلسة. تعامل معها كمسارات جرّب وانتقل إلى `uv` المحلي حين تحتاج الملفات أن تبقى.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/time-series-analyzer/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/time-series-analyzer/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ftime-series-analyzer%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/time-series-analyzer/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/time-series-analyzer/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ftime-series-analyzer%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

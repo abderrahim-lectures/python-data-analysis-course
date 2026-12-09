@@ -43,13 +43,6 @@ jobs:
 
       - name: Build site
         run: npm run build
-        env:
-          PUBLIC_SUPABASE_URL: ${{ secrets.PUBLIC_SUPABASE_URL }}
-          PUBLIC_SUPABASE_KEY: ${{ secrets.PUBLIC_SUPABASE_KEY }}
-          # Measurement ID, not a secret: it is visible in the page source.
-          # A repository variable so it survives a secret rotation and can be
-          # read by anyone auditing the build; an empty value ships no gtag.
-          PUBLIC_GA_ID: ${{ vars.PUBLIC_GA_ID }}
 
       # TypeScript, which the unit suite does not cover. `astro check` is
       # deliberately absent: it is worth adding once someone has confirmed it

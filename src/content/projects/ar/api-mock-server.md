@@ -21,7 +21,7 @@ learningObjectives:
 
 يُحجَب كل تطبيق حقيقي في النهاية على الواجهة الخلفية الجاهزة ، خدمة دفع بلا بيئة رمل, أو موجز طقس معطل, أو API لزميل ما زال في التصميم. *الخادم التجريبي* هو البديل الأمين: يعمل على جهازك, وينطق HTTP على localhost, ويجيب على نفس المسارات التي سيجيب بها خادمك الخلفي الحقيقي, فلا تنتظر واجهتك واختباراتك وعروضك نشرَ أي شخص آخر. يبني هذا المشروع ذلك الخادم من الصفر: قوالب مسارات كـ`/users/<id>` تصبح موزِّعات تستخرج المعاملات, وتنعكس سلاسل الاستعلام وأجسام JSON للفحص, وطريق متقلقل يفشل وفق جدول, ومسجِّل مدمج يعيد تشغيل كل استدعاء ليلتقط الانحدارات قبل أن يوجد الإنتاج. يعمل على المكتبة القياسية. كل مثال في هذا الدليل حتمي ، نفس التوزيع يعيد نفس JSON كل مرة ، فتستطيع التحقق من كل ادعاء أثناء البناء.
 
-هذا يفترض دوالاً وصفوفًا ومعالجة JSON. مشروع اختياري وغير مُقيَّم ، راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض دوالاً وصفوفًا ومعالجة JSON. مشروع اختياري وغير مُقيَّم ، راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -37,9 +37,9 @@ learningObjectives:
 
 **Google Colab وKaggle Notebooks وBinder** تشغّل كل خطوة دون تعديل. شبكة الدفاتر متساهلة بما يكفي لأجزاء الموزِّع داخل العملية; كتلة السلك الحي الاختيارية النهائية تعمل أيضًا على Binder ومحليًا ، أبقِها عابرة (منفذ `0`) كي لا تتصادم مع عملية أخرى أبدًا.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/api-mock-server/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/api-mock-server/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fapi-mock-server%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/api-mock-server/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/api-mock-server/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fapi-mock-server%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

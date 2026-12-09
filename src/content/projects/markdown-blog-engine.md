@@ -17,7 +17,7 @@ author: abderrahim-adrabi
 
 The web is built on static sites, a folder of plain-text posts, one render step, and a pile of HTML files that need no server, no database, and no JavaScript framework to serve. This project builds a miniature static site generator: it reads a `posts/` folder of Markdown files, parses each one's YAML frontmatter for title/date/tags, renders the body to HTML, and outputs a complete `site/` with an index page and tag-filtered post listings, the same shape as the engines behind a thousand real blogs.
 
-This assumes Python 101, file I/O, strings, dictionaries, and functions. Nothing beyond that: no framework, no database, no external services. It's optional and ungraded; see [Real-World Projects](/projects) for the full list.
+This assumes Python 101, file I/O, strings, dictionaries, and functions. Nothing beyond that: no framework, no database, no external services. It's optional and ungraded; see [Real-World Projects](/projects/) for the full list.
 
 ## 🎯 What you'll do
 
@@ -35,9 +35,9 @@ This assumes Python 101, file I/O, strings, dictionaries, and functions. Nothing
 
 **Google Colab, Kaggle Notebooks, and Binder are a decent way to *see the machinery run*, but weak for the pay-off.** The notebook below generates a pretend `posts/` folder in memory and renders the full site to a directory you can inspect cell-by-cell, so parsing, templating, and assembly all run honestly. What it can't do well is the real loop of *you writing your own post.md and refreshing the page*; that's a filesystem-plus-browser workout, which is what the local or Codespace path gives you. Use the notebook to learn the steps; switch to `uv` when you want to publish.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/markdown-blog-engine/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/markdown-blog-engine/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fmarkdown-blog-engine%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/markdown-blog-engine/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/markdown-blog-engine/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fmarkdown-blog-engine%2Fnotebook.ipynb)
 
 ## Setup
 

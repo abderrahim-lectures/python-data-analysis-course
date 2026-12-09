@@ -16,7 +16,7 @@ prerequisites: ["أساسيات Python وOOP المتوسط", "ألفة بطرق
 
 معظم واجهات البرمجة الواقعية تتبع النمط نفسه: موارد مع نقاط CRUD، ومصادقة، وتحقق، ووثائق. كتابة كل واحدة يدويًّا سرعان ما تصبح مملة ، يبني هذا المشروع مولد كود يقرأ مخطط YAML وينتج تطبيق FastAPI كاملًا بمصادقة JWT وتحقق Pydantic ووثائق OpenAPI مولدة تلقائيًّا، فتعرّف واجهتك مرة واحدة في YAML وتحصل على خادم يعمل.
 
-يفترض هذا أساسيات Python وOOP متوسطًا ودراية HTTP كافية لمعرفة ما يفعله طلب POST ، لا شيء من تحليل البيانات مطلوب. إنه اختياري وغير مصنّف؛ راجع [المشاريع الواقعية](/ar/مشاريع) للقائمة الكاملة والمتنامية.
+يفترض هذا أساسيات Python وOOP متوسطًا ودراية HTTP كافية لمعرفة ما يفعله طلب POST ، لا شيء من تحليل البيانات مطلوب. إنه اختياري وغير مصنّف؛ راجع [المشاريع الواقعية](/ar/مشاريع/) للقائمة الكاملة والمتنامية.
 
 ## 🎯 ما ستفعله
 
@@ -35,9 +35,9 @@ prerequisites: ["أساسيات Python وOOP المتوسط", "ألفة بطرق
 **يمكن لـGoogle Colab اختبار نقاط نهاية فردية بـ`nest_asyncio`، لكنه عمل حلّ، لا ملاءمة طبيعية ، لا خادم ثابت، ولا نظام ملفات حقيقي لمشروعك. استخدمه للتجربة لا للبناء.**
 
 - **شغّله في المتصفح.** هناك دفتر ملاحظات تفاعلي جاهز ، افتحه على Colab أو Kaggle أو Binder وتابع خطوة بخطوة.
-  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/rest-api-builder/notebook.ar.ipynb)
-  [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/rest-api-builder/notebook.ar.ipynb)
-  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Frest-api-builder%2Fnotebook.ar.ipynb)
+  [![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/rest-api-builder/notebook.ar.ipynb)
+  [![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/rest-api-builder/notebook.ar.ipynb)
+  [![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Frest-api-builder%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

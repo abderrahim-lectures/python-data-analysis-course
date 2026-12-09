@@ -17,7 +17,7 @@ author: abderrahim-adrabi
 
 Meal planning looks simple on paper, decide seven dinners, write a grocery list, but the arithmetic is exactly where it falls apart: three recipes share rice, two share chicken, and the calories column quietly goes unchecked. This project builds a CLI that does the bookkeeping: a recipe database, a week-of-meals plan, per-day calorie and macro totals, and a grocery list that merges the shared ingredients into one consolidated summary instead of seven overlapping lists.
 
-This assumes Python 101, lists, dicts, reading files, and functions. Nothing beyond that: no database, no web, no external services. It's optional and ungraded; see [Real-World Projects](/projects) for the full list.
+This assumes Python 101, lists, dicts, reading files, and functions. Nothing beyond that: no database, no web, no external services. It's optional and ungraded; see [Real-World Projects](/projects/) for the full list.
 
 ## 🎯 What you'll do
 
@@ -35,9 +35,9 @@ This assumes Python 101, lists, dicts, reading files, and functions. Nothing bey
 
 **Google Colab, Kaggle Notebooks, and Binder can *run* every function, and for a pure-data project like this they're genuinely fine**, there are no secrets, no GPU, and no giant files. The only thing that doesn't transfer is "your session's files are ephemeral," which matters mostly if you wanted your personal recipe CSV to survive. The notebook below bundles a starter database so the whole plan → totals → grocery pipeline runs end to end with zero setup. Try it there first, then go local when you have recipes of your own.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meal-planner/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meal-planner/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fmeal-planner%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meal-planner/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meal-planner/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fmeal-planner%2Fnotebook.ipynb)
 
 ## Setup
 

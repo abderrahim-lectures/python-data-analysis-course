@@ -1,6 +1,7 @@
 ---
 title: "Construye un Agente de Voz a Tarea"
 description: "Pasa del playground en el navegador al Python real: transcribe una nota de voz localmente y gratis con el modelo de código abierto Whisper de OpenAI, y luego usa un LLM de nivel gratuito para convertirla en una lista de tareas estructurada."
+difficulty: "intermediate"
 ---
 
 
@@ -8,7 +9,7 @@ description: "Pasa del playground en el navegador al Python real: transcribe una
 
 Todo en el curso hasta ahora corrió en un playground aislado dentro del navegador, así que pudiste empezar a escribir Python desde el día uno con cero configuración. Este proyecto es el paso de graduación: instala Python de verdad en tu propia máquina, y luego úsalo para construir algo genuinamente útil, un pequeño pipeline que toma una nota de voz divagante y la convierte en una lista de tareas corta y estructurada, sin que tengas que escribir u organizar nada de eso a mano. Esto asume Python 101; no se requiere nada de Análisis de Datos.
 
-Esto es opcional y no calificado. Consulta [Proyectos del mundo real](/es/proyectos) para la lista completa y creciente.
+Esto es opcional y no calificado. Consulta [Proyectos del mundo real](/es/proyectos/) para la lista completa y creciente.
 
 ## 🎯 Lo que harás
 
@@ -22,9 +23,9 @@ Esto es opcional y no calificado. Consulta [Proyectos del mundo real](/es/proyec
 
 **GitHub Codespaces** también funciona: abre [todo el repositorio del curso en un Codespace gratuito](https://codespaces.new/abderrahim-lectures/python-data-analysis-course) (Node, Python y `uv` ya están instalados) y ejecuta los mismos comandos `uv` exactos desde una terminal en tu pestaña del navegador. Es un poco más lento que un portátil moderno para el paso de transcripción, ya que las máquinas de Codespaces son solo CPU, pero perfectamente funcional para los clips de muestra cortos de aquí.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/voice-to-task-agent/notebook.es.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/voice-to-task-agent/notebook.es.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fvoice-to-task-agent%2Fnotebook.es.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/voice-to-task-agent/notebook.es.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/voice-to-task-agent/notebook.es.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fvoice-to-task-agent%2Fnotebook.es.ipynb)
 
 **Google Colab es un ajuste notablemente bueno para este**, mejor que para la mayoría de los otros proyectos de esta serie. La velocidad de transcripción de Whisper escala mucho con el hardware, y Colab te da una GPU gratuita que un portátil local solo-CPU no tiene: `!pip install openai-whisper` en una celda, luego un runtime con GPU, y hasta los tamaños de modelo Whisper más grandes (más precisos, normalmente demasiado lentos para considerar en una CPU) se vuelven prácticos. Si quieres experimentar con el tamaño del modelo vs. precisión (ver el tip en el Paso 1), Colab es dónde hacerlo. Las insignias de arriba abren un [`notebook.es.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/voice-to-task-agent/notebook.es.ipynb) listo que ejecuta todo el pipeline con cero configuración local, el mismo pipeline de dos pasos, el mismo audio de muestra, solo que en un notebook alojado en lugar de una terminal.
 
@@ -91,7 +92,7 @@ Elijas el que elijas, el proceso es el mismo:
 GITHUB_TOKEN=your-key-here
 ```
 
-Una clave de API es un secreto, exactamente como una contraseña, cualquiera con ella puede usar la cuota de tu cuenta. Tratarla como una variable de entorno en lugar de una cadena hardcodeada es la práctica estándar por exactamente esta razón, y es el mismo hábito construido en el [proyecto AI Agent](/es/proyectos/ai-agent) si has hecho ese.
+Una clave de API es un secreto, exactamente como una contraseña, cualquiera con ella puede usar la cuota de tu cuenta. Tratarla como una variable de entorno en lugar de una cadena hardcodeada es la práctica estándar por exactamente esta razón, y es el mismo hábito construido en el [proyecto AI Agent](/es/proyectos/ai-agent/) si has hecho ese.
 
 :::tip[Un archivo .env a menudo es más conveniente que export]
 En lugar de `export`-ar una clave en cada sesión de terminal nueva, un archivo `.env` en tu carpeta de proyecto, cargado automáticamente con `python-dotenv`, persiste entre sesiones sin que tengas que recordarlo. Consulta el `.env.example` del ejemplo en el repositorio para la lista completa de nombres de variables, uno por proveedor.
@@ -263,10 +264,10 @@ transcript = transcribe('sample_audio/memo_1_work_followups.wav')
 print(extract_action_items(transcript))
 "
 ```
-El prompt es el que hace el trabajo real aquí: le dice al modelo exactamente qué forma devolver (un objeto JSON con una lista `"tasks"`, no prosa de forma libre), y da reglas explícitas para las partes difíciles, no inventes una fecha límite que nunca se dijo, no adivines una prioridad que no está realmente implicada. Esta es la misma idea que el prompt del [proyecto RAG](/es/proyectos/rag-notes) diciéndole al modelo responder *solo* del contexto recuperado: una instrucción clara y específica estrecha lo que el modelo hace, en lugar de esperar que infiera la forma correcta por su cuenta.
+El prompt es el que hace el trabajo real aquí: le dice al modelo exactamente qué forma devolver (un objeto JSON con una lista `"tasks"`, no prosa de forma libre), y da reglas explícitas para las partes difíciles, no inventes una fecha límite que nunca se dijo, no adivines una prioridad que no está realmente implicada. Esta es la misma idea que el prompt del [proyecto RAG](/es/proyectos/rag-notes/) diciéndole al modelo responder *solo* del contexto recuperado: una instrucción clara y específica estrecha lo que el modelo hace, en lugar de esperar que infiera la forma correcta por su cuenta.
 `json.loads(...)["tasks"]` asume que el modelo siguió la instrucción y devolvió JSON limpio, los modelos de nivel gratuito ocasionalmente no lo hacen (una oración suelta antes del JSON, un fence de markdown alrededor a pesar de que se le dijo que no). La versión más completa en [`examples/voice-to-task-agent/voice_to_tasks.py`](https://github.com/abderrahim-lectures/python-data-analysis-course/tree/main/examples/voice-to-task-agent) elimina un fence de código si aparece y lanza un error claro en lugar de un traceback confuso si el JSON aún no se puede parsear, vale la pena copiarla si planeas ejecutarlo en más de un par de notas.
 :::tip[¿Usando un proveedor diferente?]
-Todo lo de arriba ya funciona para los seis proveedores de la tabla, solo configura `LLM_PROVIDER` en tu `.env` (o pasa un nombre de proveedor directamente a `extract_action_items`). Esto funciona porque GitHub Models, Gemini, Groq, Mistral, Cerebras, y OpenRouter todos exponen un endpoint compatible con OpenAI; a diferencia del [proyecto AI Agent](/es/proyectos/ai-agent), no necesitas una biblioteca de cliente diferente por proveedor aquí, ya que este script no usa LangChain.
+Todo lo de arriba ya funciona para los seis proveedores de la tabla, solo configura `LLM_PROVIDER` en tu `.env` (o pasa un nombre de proveedor directamente a `extract_action_items`). Esto funciona porque GitHub Models, Gemini, Groq, Mistral, Cerebras, y OpenRouter todos exponen un endpoint compatible con OpenAI; a diferencia del [proyecto AI Agent](/es/proyectos/ai-agent/), no necesitas una biblioteca de cliente diferente por proveedor aquí, ya que este script no usa LangChain.
 :::
 
 **🎯 Resultado esperado :**
@@ -376,7 +377,7 @@ Consulta la sección ⚠️ Errores comunes abajo para los problemas habituales.
 - **Confundir Whisper de código abierto con la API de Whisper de pago.** `openai-whisper` (este proyecto) corre completamente en tu propia máquina, gratis, sin clave de API, no es lo mismo que `client.audio.transcriptions.create(...)`, el endpoint de transcripción *alojado* y de pago de OpenAI. Ambos se llaman "Whisper" y ambos vienen de OpenAI, que es exactamente por qué vale la pena ser explícito sobre cuál está usando un código dado.
 - **Una primera ejecución muy larga, confundida con un cuelgue.** La primera llamada a `whisper.load_model(...)` descarga los pesos del modelo (ver el tip de Configuración), en una conexión lenta esto puede tardar un buen rato sin barra de progreso en versiones más antiguas. Déjala terminar una vez; cada ejecución después es rápida.
 - **La respuesta JSON del LLM no es JSON válido.** Los modelos de nivel gratuito ocasionalmente envuelven su respuesta en un fence de código markdown, o añaden una oración suelta, a pesar de una instrucción explícita de no hacerlo. Trata el fallo de `json.loads(...)` aquí como una ocurrencia esperada y ocasional, no una señal de que tu prompt está fundamentalmente roto, y mira el `_parse_tasks_response` del ejemplo más completo para una solución de eliminación de fence.
-- **Límites de tasa en el nivel gratuito del LLM.** La transcripción (Paso 1) es local e ilimitada; solo la llamada de extracción del Paso 2 cuenta contra la cuota de nivel gratuito de tu proveedor. Un error 429 ahí es el proveedor diciéndote que bajes la velocidad, no un bug, ver el [proyecto AI Agent](/es/proyectos/ai-agent#manejar-límites-de-tasa) para el mismo patrón y un enfoque de reintento que puedes copiar.
+- **Límites de tasa en el nivel gratuito del LLM.** La transcripción (Paso 1) es local e ilimitada; solo la llamada de extracción del Paso 2 cuenta contra la cuota de nivel gratuito de tu proveedor. Un error 429 ahí es el proveedor diciéndote que bajes la velocidad, no un bug, ver el [proyecto AI Agent](/es/proyectos/ai-agent/#manejar-límites-de-tasa) para el mismo patrón y un enfoque de reintento que puedes copiar.
 
 ## Lo que acabas de construir
 

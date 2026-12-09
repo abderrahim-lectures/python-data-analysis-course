@@ -20,7 +20,7 @@ prerequisites:
 
 النشر حين يكون جمهورك مستيقظًا فعلًا، بهاشتاغات يبحث عنها الناس فعلًا، هو معظم تسويق المنصات. يبني هذا المشروع مديرًا صغيرًا يدرس بيانات تفاعل سابقة مع pandas، ويتعلم أفضل وقت نشر لكل منصة، ويقترح هاشتاغات لكل موضوع عبر محرك تقييم صغير، ويخطط أسبوعًا من المنشورات في تقويم محتوى، ويختم بتقرير تحليلات matplotlib يمكنك تدويره مباشرة في روتين علامة تجارية حقيقية.
 
-يفترض هذا أساسيات بايثون وارتياحًا مع `groupby` في pandas ، لا شيء أبعد من ذلك من تحليل البيانات مطلوب. المشروع اختياري وغير مُقيَّم؛ راجع [المشاريع الواقعية](/ar/مشاريع) للقائمة الكاملة المتزايدة.
+يفترض هذا أساسيات بايثون وارتياحًا مع `groupby` في pandas ، لا شيء أبعد من ذلك من تحليل البيانات مطلوب. المشروع اختياري وغير مُقيَّم؛ راجع [المشاريع الواقعية](/ar/مشاريع/) للقائمة الكاملة المتزايدة.
 
 ## 🎯 ما ستفعله
 
@@ -36,9 +36,9 @@ prerequisites:
 
 **Google Colab ودفاتر Kaggle وBinder** طرق معقولة *لتجربة* البناء كله ، يعمل pandas وmatplotlib هناك فورًا. التحفظ الصادق أن نظام ملفات الدفتر الزائل لا يُبقي `posts.csv` أو تقريرك المحفوظ عبر الجلسات، فتعامل معها كمسارات تجربة وانتقل إلى `uv` محليًا حين تريد للتقويم ونتاجات التقرير أن يثبتا.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/social-media-manager/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/social-media-manager/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsocial-media-manager%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/social-media-manager/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/social-media-manager/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsocial-media-manager%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

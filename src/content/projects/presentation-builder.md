@@ -18,7 +18,7 @@ author: abderrahim-adrabi
 
 Presentations are edited in one tool and delivered in another, and the round trip is where slides die: fonts change, layouts break, and a bullet-heavy keynote fights you for every pixel. A Markdown-first builder skips all of that, you write slides as plain text with `---` between them, and a command turns that into one self-contained HTML file that opens anywhere, in any browser, with no app required. This project builds that builder: it parses a markdown deck, renders each slide, applies a theme, lifts out your speaker notes, and ships a single `deck.html`.
 
-This assumes Python 101, file I/O, strings, and functions. Nothing beyond that: no JavaScript framework, no database, no build tool. It's optional and ungraded; see [Real-World Projects](/projects) for the full list.
+This assumes Python 101, file I/O, strings, and functions. Nothing beyond that: no JavaScript framework, no database, no build tool. It's optional and ungraded; see [Real-World Projects](/projects/) for the full list.
 
 ## 🎯 What you'll do
 
@@ -36,9 +36,9 @@ This assumes Python 101, file I/O, strings, and functions. Nothing beyond that: 
 
 **Google Colab, Kaggle Notebooks, and Binder run the whole parsing-and-rendering pipeline for real**, nothing here needs a key or a GPU. The honest caveat is the last mile: the notebook prints the generated HTML and can dump it to a file for download, but the *browser tab refresh loop* is where a slides builder earns its keep, and that's a local-file experience. Use the notebook to learn the machinery; build your actual deck locally.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/presentation-builder/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/presentation-builder/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fpresentation-builder%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/presentation-builder/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/presentation-builder/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fpresentation-builder%2Fnotebook.ipynb)
 
 ## Setup
 

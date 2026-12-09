@@ -19,7 +19,7 @@ learningObjectives:
 
 كل مجموعة بيانات تصل من مكان ما وتتدفق إلى مكان آخر ، CSV يُنظَّف، والجدول النظيف يغذي تجميعًا، والتجميع يغذي لوحة معلومات، ولوحة المعلومات تغذي قرارًا. عندما يغيّر أحدهم مخطط المصدر، يصبح سؤال "ما المتأثر؟" عاجلًا ومريعًا دون أدوات. يجيب متتبع الأنساب عنه بجعل خط الأنابيب رسمًا يمكنك *اجتيازه*: العقد مجموعات بيانات، والحواف تحويلات، وتحليل التأثير تفرّع عرضي من أي عقدة في الرسم. يبني هذا المشروع ذلك المتتبع من المبادئ الأولى ، رسم، محمّلات، اجتيازات، مسارات تأثير، وعارضان ، بلا تبعيات صفرية.
 
-هذا يفترض Python 101 مع استيراد `csv` و`json` مريح ، مجموعات وحلقات في مكانها. لا يُشترط شيء من وحدة تحليل البيانات. إنه اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض Python 101 مع استيراد `csv` و`json` مريح ، مجموعات وحلقات في مكانها. لا يُشترط شيء من وحدة تحليل البيانات. إنه اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -37,9 +37,9 @@ learningObjectives:
 
 **Google Colab أو Kaggle Notebooks أو Binder** تعمل جيدًا لنصف اجتياز الرسم ، دفتر الملاحظات في [`examples/data-lineage-tracker/notebook.ar.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-lineage-tracker/notebook.ar.ipynb) يشغّل كل خطوة على خط أنابيب عينات مرفق ويطبع الأشجار نفسها. الملاحظة الصادقة: لا يستطيع مشاهدة ملفات *خطك* الحقيقية كما يفعل الـ CLI المحلي.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-lineage-tracker/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-lineage-tracker/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fdata-lineage-tracker%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-lineage-tracker/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-lineage-tracker/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fdata-lineage-tracker%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

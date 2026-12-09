@@ -17,7 +17,7 @@ author: abderrahim-adrabi
 
 A "secret manager" sounds exotic, vaults, hardware modules, government acronyms. Strip the marketing and it's a boast: encrypt a password or API key so an attacker holding your *entire storage medium* (a breached server, a stolen backup) still can't read the secret; decrypt it only when something legitimately asks; and keep an audit log of every time anything asked. This project builds the honest core of that promise with Python's `cryptography` library, AES-256-GCM, and a JSON vault on disk, a CLI that encrypts a secret, stores it, decrypts it back, logs every access, and *proves* it noticed tampering by refusing to decrypt anything that's been altered. No cloud, no onboarding, no compliance, but every mechanism you touch is the real mechanic used by real secret stores.
 
-This assumes Python 101, file I/O, dictionaries, functions. No prior crypto background needed. It's optional and ungraded; see [Real-World Projects](/projects) for the full list.
+This assumes Python 101, file I/O, dictionaries, functions. No prior crypto background needed. It's optional and ungraded; see [Real-World Projects](/projects/) for the full list.
 
 ## 🎯 What you'll do
 
@@ -35,9 +35,9 @@ This assumes Python 101, file I/O, dictionaries, functions. No prior crypto back
 
 **Google Colab, Kaggle Notebooks, and Binder run the entire pipeline honestly**, AES-256-GCM is local cryptography with no keys or network, so encrypt, store, decrypt, audit, rotate, and tamper-detect all work in a notebook the same way they do in a shell. The one caveat is philosophical: encryption is only as good as key *handling*, and the notebook's honest place is "learn the primitive and the audit discipline", the lesson that key-on-disk-next-to-data is theater, which you should experience by reading the code, not by trusting a badge.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/secret-manager/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/secret-manager/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsecret-manager%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/secret-manager/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/secret-manager/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsecret-manager%2Fnotebook.ipynb)
 
 ## Setup
 

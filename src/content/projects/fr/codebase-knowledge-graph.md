@@ -1,6 +1,7 @@
 ---
 title: "Transforme une Base de Code en Graphe de Connaissances"
 description: "Passe du bac à sable dans le navigateur au vrai Python : analyse les fichiers Python d'une vraie base de code avec le module ast, construis un graphe de sa structure avec networkx, et visualise-le et interroge-le, sans clé API, sans accès réseau."
+difficulty: "intermediate"
 ---
 
 
@@ -8,7 +9,7 @@ description: "Passe du bac à sable dans le navigateur au vrai Python : analyse 
 
 Chaque autre projet de cette section finit par recourir à une clé API, une inscription gratuite, ou un site web en direct. Celui-ci n'a besoin de rien de tout ça. Tu vas écrire un outil qui lit le code source Python de la même façon que l'interpréteur lui-même, en l'analysant en un **AST** (arbre syntaxique abstrait) avec le module `ast` intégré de la bibliothèque standard, puis transforme ce qu'il trouve en un **graphe** : fichiers, fonctions et classes comme nœuds, relations « importe »/« appelle »/« défini dans » comme arêtes. C'est un exemple réel et fonctionnel d'une structure de données vue bien plus tôt dans le cours apparaissant dans un outil authentiquement utile, pas un exercice de classe : un graphe n'est que des nœuds et des arêtes, et la structure propre d'une base de code s'avère déjà en être un.
 
-Cela suppose Python 101 et de l'aisance avec les fonctions et les imports, rien de Analyse de Données n'est requis, et rien ici ne fait appel à un modèle d'IA ou un service web. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets) pour la liste complète et croissante.
+Cela suppose Python 101 et de l'aisance avec les fonctions et les imports, rien de Analyse de Données n'est requis, et rien ici ne fait appel à un modèle d'IA ou un service web. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets/) pour la liste complète et croissante.
 
 ## 🎯 Ce que tu vas faire
 
@@ -27,9 +28,9 @@ Cela suppose Python 101 et de l'aisance avec les fonctions et les imports, rien 
 
 **Google Colab ou Kaggle Notebooks** sont aussi une option authentiquement facile, pas juste un plan de secours, ce projet n'a besoin d'aucun GPU, d'aucun processus serveur de longue durée, et d'aucune clé API, juste des `pip install` et du calcul pur. Fais `!pip install networkx pyvis` dans une cellule, puis soit `!git clone` un dépôt public à analyser soit téléverse un petit dossier de fichiers `.py`, et le reste du code ci-dessous fonctionne essentiellement sans changement (la sortie HTML de pyvis peut même être affichée en ligne dans une cellule de notebook).
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/codebase-knowledge-graph/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/codebase-knowledge-graph/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcodebase-knowledge-graph%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/codebase-knowledge-graph/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/codebase-knowledge-graph/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcodebase-knowledge-graph%2Fnotebook.fr.ipynb)
 
 Un notebook prêt à l'emploi avec tout le code ci-dessous, y compris les fichiers jouets `sample_repo/` écrits en ligne, donc rien à téléverser ou cloner, se trouve dans [`examples/codebase-knowledge-graph/notebook.fr.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/codebase-knowledge-graph/notebook.fr.ipynb). Clique sur un badge ci-dessus pour le lancer directement.
 

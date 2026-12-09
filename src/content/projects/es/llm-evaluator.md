@@ -1,13 +1,14 @@
 ---
 title: "Suite de Evaluación LLM"
 description: "Compara y evalúa el rendimiento de LLMs en precisión, velocidad, costo y métricas de seguridad."
+difficulty: "advanced"
 ---
 
 # ⚖️ Construye una Suite de Evaluación LLM
 
 Todo LLM se ve impresionante en los videos de demostración. Elegir uno para producción necesita números duros: precisión en tu tarea, latencia bajo carga, costo por llamada y si emite salida dañina. Este proyecto construye una suite de evaluación estándar que ejecuta un conjunto de casos de prueba en múltiples modelos y los puntúa en precisión, latencia, costo y seguridad.
 
-Esto asume Python 101 y comodidad con pandas de Análisis de Datos. Es opcional y no calificado; consulta [Proyectos del mundo real](/es/proyectos) para la lista completa.
+Esto asume Python 101 y comodidad con pandas de Análisis de Datos. Es opcional y no calificado; consulta [Proyectos del mundo real](/es/proyectos/) para la lista completa.
 
 ## 🎯 Lo que harás
 
@@ -21,9 +22,9 @@ Esto asume Python 101 y comodidad con pandas de Análisis de Datos. Es opcional 
 
 **Localmente con `uv`** es el camino principal.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/llm-evaluator/notebook.es.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/llm-evaluator/notebook.es.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fllm-evaluator%2Fnotebook.es.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/llm-evaluator/notebook.es.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/llm-evaluator/notebook.es.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fllm-evaluator%2Fnotebook.es.ipynb)
 
 ## Configuración
 

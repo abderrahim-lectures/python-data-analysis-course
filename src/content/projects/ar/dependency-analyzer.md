@@ -19,7 +19,7 @@ learningObjectives:
 
 يقول `requirements.txt` إن الفريق *ينوي* استخدام خمس حزم. والملفات المكتوبة فعلًا تقول أي الحزم *مستوردة فعلًا*. الفرق بين الاثنين هو حيث يسكن الهدر والخطر: تثبيتات خاملة تثقل الترصيبات حتى اليوم، و`numpy==1.26.0` مثبّت يمكن أن يبقى إصدارين ثانويين خلف الحد الأدنى الأمني بلا من يلحظ حتى يفحص بوت البيان. يبني هذا المشروع المحلل الصغير الذي يغلق الفجوة ، حلّل البيان، وافحص الاستيرادات، وبلّغ عما يختلفان فيه، كل ذلك بالمكتبة القياسية.
 
-هذا يفترض Python 101 مع `pathlib` و`re` مريحين. لا يُشترط شيء من وحدة تحليل البيانات. إنه اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض Python 101 مع `pathlib` و`re` مريحين. لا يُشترط شيء من وحدة تحليل البيانات. إنه اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -37,9 +37,9 @@ learningObjectives:
 
 **Google Colab أو Kaggle Notebooks أو Binder** تعمل لكل خطوة ، دفتر الملاحظات في [`examples/dependency-analyzer/notebook.ar.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/dependency-analyzer/notebook.ar.ipynb) يشغّل المحلل نفسه فوق مشروع عينات مرفق. المقايضة الصادقة: الدفاتر لا تستطيع المشي في مستودع عشوائي كما يفعل الـ CLI المحلي.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/dependency-analyzer/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/dependency-analyzer/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fdependency-analyzer%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/dependency-analyzer/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/dependency-analyzer/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fdependency-analyzer%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

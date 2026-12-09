@@ -17,7 +17,7 @@ prerequisites: ["أساسيات Python (الصفوف، القواميس، الق
 
 سجل التمارين هو أبسط مشروع تحليل بيانات يوجد: تجمع أرقامًا كل يوم، والجزء المثير هو مشاهدة تغيرها بمرور الوقت. يبني هذا المشروع تلك الحلقة من الصفر ، ستمثّل التمارين والوجبات كصفوف بيانات مصنَّفة، وتسجّل الجلسات وتحسب حجم التدريب، وتتتبع المغذيات الكبرى ونسب السعرات، وتحوّل كل شيء إلى إطار بيانات pandas، وترسم اتجاهي الوزن والقوة جنبًا إلى جنب بـ matplotlib. لا مفاتيح API ولا بيانات اعتماد ولا خدمات خارجية: فقط بياناتك المنظمة وأنفسك وسلسلة من الأسئلة الذكية بصورة متزايدة عنها.
 
-هذا يفترض أساسيات Python وأنسًا أساسيًا بالقوائم والقواميس ، لا شيء من تحليل البيانات مطلوب. المشروع اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والمتنامية.
+هذا يفترض أساسيات Python وأنسًا أساسيًا بالقوائم والقواميس ، لا شيء من تحليل البيانات مطلوب. المشروع اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والمتنامية.
 
 ## 🎯 ما ستفعله
 
@@ -35,9 +35,9 @@ prerequisites: ["أساسيات Python (الصفوف، القواميس، الق
 
 **Google Colab وKaggle Notebooks وBinder مناسبة فعلًا لهذا المشروع** ، لا شيء هنا يعتمد على خطوط نظام أو ملفات ثنائية خارجية أو نظام ملفات محلي. يستخدم الدفتر أدناه نفس أسبوع البيانات الاصطناعي الذي تبني نحوه الخطوات، فتُعرض إطارات pandas ورسوم matplotlib مضمنةً دون أي إعداد. هذا أحد المشاريع التي تتناسب فعلًا مع نموذج الدفتر بسلاسة، من البداية إلى النهاية.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/fitness-tracker/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/fitness-tracker/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ffitness-tracker%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/fitness-tracker/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/fitness-tracker/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ffitness-tracker%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

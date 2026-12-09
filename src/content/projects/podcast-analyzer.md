@@ -17,7 +17,7 @@ author: abderrahim-adrabi
 
 Podcasts produce hours of audio and almost no structure. Whether you're a fan deciding which episode to skip or a show runner who wants a data read on their own episodes, the useful artifact is the same: an episode *fact sheet*, who the guests were, what topics genuinely dominated the conversation, and what phrases recurred. This project builds a CLI that produces that fact sheet from a transcript: it parses the speaker turns, splits hosts from guests, scores the words against topic keyword sets, and writes a one-file summary plus a machine-readable CSV. No audio, no ML, no API keys.
 
-This assumes Python 101, strings, sets, file I/O, and functions. Nothing beyond that. It's optional and ungraded; see [Real-World Projects](/projects) for the full list.
+This assumes Python 101, strings, sets, file I/O, and functions. Nothing beyond that. It's optional and ungraded; see [Real-World Projects](/projects/) for the full list.
 
 ## 🎯 What you'll do
 
@@ -35,9 +35,9 @@ This assumes Python 101, strings, sets, file I/O, and functions. Nothing beyond 
 
 **Google Colab, Kaggle Notebooks, and Binder run every step honestly**, no GPU, no secrets, no big files, against the course's bundled sample episode transcript (a hand-written, realistic fake conversation). The honest caveat: the notebook analyzes the bundled transcript rather than audio you record. Real speech-to-text for your own recordings needs a separate tool; everything *after* the transcript is exactly what the notebook runs for real.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/podcast-analyzer/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/podcast-analyzer/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fpodcast-analyzer%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/podcast-analyzer/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/podcast-analyzer/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fpodcast-analyzer%2Fnotebook.ipynb)
 
 ## Setup
 

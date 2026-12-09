@@ -22,7 +22,7 @@ author: abderrahim-adrabi
 
 A tutor that only knows the correct answer is just a quiz app. This project builds the other kind: a spaced-repetition tutor that *remembers what you're weak on*, grows the interval between reviews when you're doing well, and shortens it when you're not. The scheduling engine is a clean re-implementation of SM-2, a widely used algorithm that depends only on `interval` (days since last review) and a `quality` score (0–5) you supply after each attempt. A persistence layer saves the full deck state to JSON so progress survives across sessions, and an optional LLM layer drafts a one-sentence "tutor hint" that nudges without revealing the answer. The core is pure Python; the LLM layer is genuine but optional, the tutor is fully functional with no API key at all.
 
-This assumes dict-and-list fluency, basic JSON, and no machine-learning background; nothing here is graded, it's optional and ungraded, see [Real-World Projects](/projects) for the full, growing list.
+This assumes dict-and-list fluency, basic JSON, and no machine-learning background; nothing here is graded, it's optional and ungraded, see [Real-World Projects](/projects/) for the full, growing list.
 
 ## 🎯 What you'll do
 
@@ -38,9 +38,9 @@ This assumes dict-and-list fluency, basic JSON, and no machine-learning backgrou
 
 **Google Colab, Kaggle Notebooks, and Binder** will run every step: the tutor has zero pip dependencies, so every code cell runs unmodified. The one caveat is that `progress.json` lives in the notebook's ephemeral file system, download it between sessions if you want to persist across Colab runs.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-tutor/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-tutor/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-tutor%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-tutor/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-tutor/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-tutor%2Fnotebook.ipynb)
 
 ## Setup
 

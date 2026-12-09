@@ -1,6 +1,7 @@
 ---
 title: "Convierte un Código Base en un Grafo de Conocimiento"
 description: "Gradúate del playground del navegador a Python real: analiza los archivos Python de un código base real con el módulo ast, construye un grafo de su estructura con networkx, y visualízalo y consúltalo, sin clave de API, sin acceso a red."
+difficulty: "intermediate"
 ---
 
 
@@ -8,7 +9,7 @@ description: "Gradúate del playground del navegador a Python real: analiza los 
 
 Cada otro proyecto de esta sección eventualmente recurre a una clave de API, un registro de nivel gratuito, o un sitio web en vivo. Este no necesita nada de eso. Escribirás una herramienta que lee código fuente Python de la misma forma que lo hace el propio intérprete, analizándolo en un **AST** (árbol de sintaxis abstracta) con el módulo `ast` integrado de la biblioteca estándar, luego convierte lo que encuentra en un **grafo**: archivos, funciones y clases como nodos, relaciones "importa"/"llama"/"definido en" como aristas. Ese es un ejemplo real y funcional de una estructura de datos de muy atrás en el curso apareciendo en una herramienta genuinamente útil, no un ejercicio de clase: un grafo es solo nodos y aristas, y resulta que la propia estructura de un código base ya es uno.
 
-Esto asume Python 101 y comodidad con funciones e imports, no se requiere nada de Análisis de Datos, y nada aquí llama a ningún modelo de IA o servicio web. Es opcional y no calificado; consulta [Proyectos del mundo real](/es/proyectos) para la lista completa y creciente.
+Esto asume Python 101 y comodidad con funciones e imports, no se requiere nada de Análisis de Datos, y nada aquí llama a ningún modelo de IA o servicio web. Es opcional y no calificado; consulta [Proyectos del mundo real](/es/proyectos/) para la lista completa y creciente.
 
 ## 🎯 Lo que harás
 
@@ -27,9 +28,9 @@ Esto asume Python 101 y comodidad con funciones e imports, no se requiere nada d
 
 **Google Colab o Kaggle Notebooks** son una opción genuinamente fácil también, no solo un respaldo, este proyecto no necesita GPU, ni un proceso de servidor de larga duración, ni clave de API, solo `pip install`s y computación pura. Haz `!pip install networkx pyvis` en una celda, luego ya sea `!git clone` de un repositorio público para analizar o sube una pequeña carpeta de archivos `.py`, y el resto del código de abajo funciona esencialmente sin cambios (la salida HTML de pyvis incluso puede mostrarse en línea en una celda de notebook).
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/codebase-knowledge-graph/notebook.es.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/codebase-knowledge-graph/notebook.es.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcodebase-knowledge-graph%2Fnotebook.es.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/codebase-knowledge-graph/notebook.es.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/codebase-knowledge-graph/notebook.es.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcodebase-knowledge-graph%2Fnotebook.es.ipynb)
 
 Un notebook listo con todo el código de abajo, incluyendo los archivos de juguete `sample_repo/` escritos en línea, así que no hay nada que subir o clonar, está en [`examples/codebase-knowledge-graph/notebook.es.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/codebase-knowledge-graph/notebook.es.ipynb). Haz clic en una insignia de arriba para lanzarlo directamente.
 

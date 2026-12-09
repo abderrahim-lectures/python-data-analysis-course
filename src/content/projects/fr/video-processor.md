@@ -19,7 +19,7 @@ prerequisites:
 
 Le montage vidéo est traditionnellement point-and-click, mais chaque opération, découper, superposer du texte, extraire l'audio, convertir les formats, est en réalité une fonction déterministe appliquée à des images et des plages horaires. Ce projet construit une boîte à outils qui enveloppe MoviePy (qui enveloppe ffmpeg) dans des fonctions Python propres, pour que tu puisses scriptiser les tâches de traitement vidéo de la même façon que tu scriptiserais n'importe quelle autre transformation de données : charger, opérer, sauvegarder.
 
-Cela suppose les bases de Python et une installation fonctionnelle de ffmpeg (couvert dans Configuration). C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets) pour la liste complète et croissante.
+Cela suppose les bases de Python et une installation fonctionnelle de ffmpeg (couvert dans Configuration). C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets/) pour la liste complète et croissante.
 
 ## 🎯 Ce que tu vas faire
 
@@ -40,9 +40,9 @@ Cela suppose les bases de Python et une installation fonctionnelle de ffmpeg (co
 **Binder** peut fonctionner si ffmpeg est disponible dans l'image de l'environnement d'exécution, mais est lent et peu fiable pour l'entrée/sortie vidéo. Tiens-toi-en à local ou à Colab.
 
 - **Exécutez-le dans le navigateur.** Un compagnon notebook interactif est prêt, ouvrez-le dans Colab, Kaggle ou Binder et suivez les étapes dans l'ordre.
-  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/video-processor/notebook.fr.ipynb)
-  [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/video-processor/notebook.fr.ipynb)
-  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fvideo-processor%2Fnotebook.fr.ipynb)
+  [![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/video-processor/notebook.fr.ipynb)
+  [![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/video-processor/notebook.fr.ipynb)
+  [![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fvideo-processor%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

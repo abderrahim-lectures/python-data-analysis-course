@@ -17,7 +17,7 @@ prerequisites: ["Les bases de Python (classes, dictionnaires, listes)", "pip ins
 
 Un journal d'entraînement est le projet d'analyse de données le plus simple qui soit : tu collectes des nombres chaque jour, et la partie intéressante est de les regarder changer au fil du temps. Ce projet construit cette boucle à partir de zéro, tu modéliseras les exercices et les repas comme des dataclasses typées, tu enregistreras les séances et calculeras le volume d'entraînement, tu suivras les macros et les pourcentages de calories, tu rouleras le tout dans un DataFrame pandas et tu traceras côte à côte les tendances de poids et de force avec matplotlib. Aucune clé API, aucun identifiant, aucun service externe : juste tes propres données structurées et une séquence de questions de plus en plus intelligentes à leur sujet.
 
-Ce projet suppose que tu maîtrises Python 101 et que tu as une familiarité de base avec les listes et les dicts, rien de la formation Data Analysis n'est requis. Il est facultatif et non noté ; consulte [Real-World Projects](/fr/projets) pour la liste complète, qui ne cesse de s'allonger.
+Ce projet suppose que tu maîtrises Python 101 et que tu as une familiarité de base avec les listes et les dicts, rien de la formation Data Analysis n'est requis. Il est facultatif et non noté ; consulte [Real-World Projects](/fr/projets/) pour la liste complète, qui ne cesse de s'allonger.
 
 ## 🎯 Ce que tu vas faire
 
@@ -35,9 +35,9 @@ Ce projet suppose que tu maîtrises Python 101 et que tu as une familiarité de 
 
 **Google Colab, Kaggle Notebooks et Binder sont réellement bien adaptés à ce projet**, rien ici ne dépend de polices système, de binaires externes ou d'un système de fichiers local. Le notebook ci-dessous utilise la même semaine synthétique de données que les étapes construisent, donc les DataFrames `pandas` et les graphiques matplotlib se rendent en ligne avec zéro configuration. C'est l'un des projets qui s'intègrent réellement proprement au modèle notebook, de bout en bout.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/fitness-tracker/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/fitness-tracker/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ffitness-tracker%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/fitness-tracker/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/fitness-tracker/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ffitness-tracker%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

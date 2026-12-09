@@ -22,7 +22,7 @@ author: abderrahim-adrabi
 
 Writing tests by hand feels like re-typing the function you just wrote, only slower. This project builds the inverse: a generator that *reads* a target function, its signature, defaults, and behavior, and produces a pytest suite that exercises real boundaries, real properties (like idempotence), and a swapped-arguments safety net. An optional LLM layer drafts "intent tests" that capture what the function is *supposed* to do, and the whole suite runs as a subprocess so your tool reports the verdict in one line. The target function is a tiny `clamp`, so every generated test is easy to eyeball, the machinery, not the math, is the point.
 
-This assumes solid function defaults and list comprehension fluency; nothing here is graded, it's optional and ungraded, see [Real-World Projects](/projects) for the full, growing list.
+This assumes solid function defaults and list comprehension fluency; nothing here is graded, it's optional and ungraded, see [Real-World Projects](/projects/) for the full, growing list.
 
 ## 🎯 What you'll do
 
@@ -38,9 +38,9 @@ This assumes solid function defaults and list comprehension fluency; nothing her
 
 **Google Colab, Kaggle Notebooks, and Binder** will run every step: `!pip install pytest` then `import pytest`, the generator writes a `test_*.py` file into the notebook's working directory, and `subprocess` runs it against the same environment. Notebooks are a fine venue; the one thing they can't give you is a permanent `test_clamp_simple.py` after the session ends.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-test-generator/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-test-generator/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-test-generator%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-test-generator/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-test-generator/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-test-generator%2Fnotebook.ipynb)
 
 ## Setup
 

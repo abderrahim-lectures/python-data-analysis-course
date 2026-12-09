@@ -21,7 +21,7 @@ learningObjectives:
 
 بوتات المراجعة تقرأ كل طلب دمج حتى لا يضطر البشر لذلك ، وقبل دخول أي نموذج لغوي، بوت المراجعة هو في معظمه *قواعد*. يبني هذا المشروع واحدًا: **عامل مراجعة كود** حتمي يأخذ فرق طلب دمج محاكى (`payment.py`)، ويطبّق سجلّ قواعد (طول السطر، المسافات البالية، `except` العاري، `print` التصحيحي، `TODO` غير المُنجز، docstrings الناقصة)، ويرفق تعليقًا لكل سطر يخترقه، ويجمّعها حسب الخطورة، ويقرر `REJECT` عند وجود مشكلة كبرى، ويصدّر المراجعة كاملة كحمولة JSON، ثم يعيد مراجعة الفرق *المُصحح* ليرى الحُكم ينقلب إلى `APPROVE`. لا شبكة، لا عشوائية ، نفس الفرق يُنتج دائمًا نفس المراجعة، وهذا بالضبط ما يجعل بوتات القواعد قابلة للتدقيق: كل تعليق قابل للتتبع إلى اختبار.
 
-هذا يفترض إلمامًا بالدوال والمجموعات وإدخال/إخراج الملفات وJSON. إنه مشروع اختياري غير مُقيَّم ، راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض إلمامًا بالدوال والمجموعات وإدخال/إخراج الملفات وJSON. إنه مشروع اختياري غير مُقيَّم ، راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -42,9 +42,9 @@ touch review_bot.py
 
 **Google Colab وKaggle Notebooks وBinder** تشغّل كل شيء دون تغيير ، كل كتلة Python نقية. تصدير JSON ما زال ملفًا يمكنك فتحه.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/code-review-bot/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/code-review-bot/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcode-review-bot%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/code-review-bot/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/code-review-bot/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcode-review-bot%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

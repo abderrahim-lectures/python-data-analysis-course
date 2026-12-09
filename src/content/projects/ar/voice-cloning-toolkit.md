@@ -20,7 +20,7 @@ prerequisites:
 
 يخطف استنساخ الصوت عناوين الأخبار، لكن تحت السحر تكمن مشكلة قياس: ما الذي يجعل صوتًا يبدو *بصوت* *ذلك* الشخص بالضبط؟ تبني هذه الأدوات النصف النزيه والقابل للتفسير من تلك المشكلة في numpy ، اقرأ الصوت كأرقام خام، وقِس درجة الصوت والطاقة لكل إطار، واختصر مقطعًا في ملف تعريف متحدث، وقارن ملفّي تعريف، وأخيرًا شكّل مقطعًا باتجاه إحصائيات صوت آخر. لن تُنتج صوتًا اصطناعيًا لمشهور هنا؛ *ستفهم* الأرقام التي يبدأ منها كل نظام استنساخ حقيقي.
 
-هذا يفترض Python 101، وراحة مع numpy، وإلمامًا عابرًا بمعدل العينات والتردد ، لا شيء من تحليل البيانات يتجاوز ذلك مطلوب. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للقائمة الكاملة والنامية.
+هذا يفترض Python 101، وراحة مع numpy، وإلمامًا عابرًا بمعدل العينات والتردد ، لا شيء من تحليل البيانات يتجاوز ذلك مطلوب. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للقائمة الكاملة والنامية.
 
 > **شرط المسؤولية.** استنساخ صوت دون موافقة هو انتحال شخصية، وفي العديد من الدول احتيال ، صُمّمت هذه الأدوات كأداة *قياس* ولا تشحن أي نموذج يعيد إنتاج شخص حقيقي من عينة. استخدمها على تسجيلاتك الخاصة، ومقاطع اصطناعية، ومواد مرجعية مُصنَّفة بوضوح. تذكّر ما يمكن لمستخرج الميزات أن يحمله: إحصائيات، لا هوية.
 
@@ -38,9 +38,9 @@ prerequisites:
 
 **Google Colab وKaggle Notebooks وBinder** تشغّل كل خطوة بشكل متطابق ، numpy مثبّت مسبقًا والحساب بالأعداد العائمة نفسه في كل مكان. التحفظ الصادق: لا يملك دفتر الملاحظات *ملفات المتحدث نفسه* افتراضيًا، لذا يركّب دفتر الملاحظات المثال نغمات جيبية ومقاطع بأسلوب الصيغ لتوضيح استخراج الميزات (كما يفعل هذا الدليل أدناه)، بدلًا من التظاهر باستنساخ تسجيل حقيقي. استخدم الشارات لرؤية الميزات وملفات التعريف محسوبة من البداية للنهاية؛ وانتقل إلى `uv` المحلي عندما تريد توجيه الأدوات إلى صوت حقيقي مملوك أخلاقيًا.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/voice-cloning-toolkit/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/voice-cloning-toolkit/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fvoice-cloning-toolkit%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/voice-cloning-toolkit/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/voice-cloning-toolkit/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fvoice-cloning-toolkit%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

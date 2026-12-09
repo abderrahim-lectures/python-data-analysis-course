@@ -20,7 +20,7 @@ learningObjectives:
 
 تأليف لحن من لا شيء مشكلة صفحة بيضاء؛ تأليف *تنويع* للحن يعجبك بالفعل مشكلة إحصاءات. يبني هذا المشروع النوع الثاني من الملحن: يقرأ لحنًا بذرة قصيرًا، ويتعلم كيف تميل كل نغمة إلى تتبع سابقتها، ثم يولّد ألحانًا جديدة من ذلك النموذج المتعلّم، يكدّس الأكوردات تحتها، ويصدّر النتيجة كملف MIDI حقيقي ، ملف أغنية يمكنك فتحه في أي مشغّل أو محطة عمل صوتية رقمية. «الذكاء الاصطناعي» هنا أنيق وأمين: سلسلة ماركوف (Markov chain)، التي ليست أكثر من «بناءً على ما سمعته حتى الآن، أي نغمة تأتي عادة بعد ذلك؟».
 
-هذا يفترض Python 101 ولا شيء من تحليل البيانات ، ولا يتطلب أي نظرية موسيقية للحصول على نتيجة قابلة للتشغيل، وإن كانت خطوة التناغم ستكون أوضح بكثير إذا ترنّمت معها. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض Python 101 ولا شيء من تحليل البيانات ، ولا يتطلب أي نظرية موسيقية للحصول على نتيجة قابلة للتشغيل، وإن كانت خطوة التناغم ستكون أوضح بكثير إذا ترنّمت معها. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -38,9 +38,9 @@ learningObjectives:
 
 **Google Colab وKaggle Notebooks وBinder طريقة حقيقية لتشغيل كل خطوة**, لأن المولّد نفسه Python خالص زائد مكتبة واحدة قابلة للتثبيت عبر pip (`!pip install midiutil`). التحفظ الصادق: نظام ملفات دفتر الملاحظات مؤقت، فالملف `.mid` الذي تصدّره يعيش هناك ، نزّله قبل إغلاق الجلسة. وليس هناك مخرجات صوتية في دفتر ملاحظات، لذا ستريد مع ذلك سحب الملف محليًا لتسمع النتيجة فعلًا.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-music-composer/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-music-composer/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-music-composer%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-music-composer/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-music-composer/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-music-composer%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

@@ -17,7 +17,7 @@ author: abderrahim-adrabi
 
 Every sleep tracker at its core is a small spreadsheet with judgment: log when you went to bed and when you woke up, subtract to get duration, compare it to a target, and watch whether your average is creeping toward or away from healthy over a week. This project builds that, a CLI that records a night, catches the classic bedtime-past-midnight trap, scores each night on duration and consistency, and reads the whole history back to compare week over week. No wearable, no EEG: the "sensor" is you typing two times, and the analysis is pure Python `datetime` and arithmetic. It's the smallest thing in this course that still feels like a real tool you'd actually use.
 
-This assumes Python 101, strings, datetime, file I/O, functions. Optional and ungraded; see [Real-World Projects](/projects) for the full list.
+This assumes Python 101, strings, datetime, file I/O, functions. Optional and ungraded; see [Real-World Projects](/projects/) for the full list.
 
 ## 🎯 What you'll do
 
@@ -35,9 +35,9 @@ This assumes Python 101, strings, datetime, file I/O, functions. Optional and un
 
 **Google Colab, Kaggle Notebooks, and Binder handle the *analysis* honestly**, duration math, quality scoring, and CSV averaging are pure Python and run identically in a notebook, where the trend chart or average table renders as a cell output. The one thing a notebook can't do is *interactively prompt* the way a terminal does, so in a notebook you'd feed a hard-coded or hard-typed entry list (or load from the CSV) rather than `input()`. Both are the same engine; only the input source differs.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/sleep-analyzer/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/sleep-analyzer/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsleep-analyzer%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/sleep-analyzer/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/sleep-analyzer/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsleep-analyzer%2Fnotebook.ipynb)
 
 ## Setup
 

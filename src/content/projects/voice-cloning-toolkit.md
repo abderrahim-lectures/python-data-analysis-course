@@ -21,7 +21,7 @@ author: abderrahim-adrabi
 
 Voice cloning makes headlines, but underneath the magic is a measurement problem: what, precisely, makes one voice sound like *that* person? This toolkit builds the honest, interpretable half of that problem in numpy, read audio as raw numbers, measure pitch and energy per frame, condense a clip into a speaker profile, compare two profiles, and finally shape a clip toward another voice's statistics. You will not produce a celebrity's synthetic voice here; you *will* understand the numbers every real cloning system starts from.
 
-This assumes Python 101, comfort with numpy, and a passing familiarity with sample rate and frequency, nothing from Data Analysis beyond that is required. It's optional and ungraded; see [Real-World Projects](/projects) for the full, growing list.
+This assumes Python 101, comfort with numpy, and a passing familiarity with sample rate and frequency, nothing from Data Analysis beyond that is required. It's optional and ungraded; see [Real-World Projects](/projects/) for the full, growing list.
 
 > **The responsibility clause.** Cloning a voice without consent is impersonation and, in many jurisdictions, fraud, this toolkit is designed as a *measurement* instrument and ships no model that reproduces a real person from a sample. Use it on your own recordings, synthetic clips, and clearly-labeled reference material. Remember what a feature extractor can hold: statistics, not identity.
 
@@ -39,9 +39,9 @@ This assumes Python 101, comfort with numpy, and a passing familiarity with samp
 
 **Google Colab, Kaggle Notebooks, and Binder** run every step identically, numpy is pre-installed and floating-point math is the same everywhere. The honest caveat: a notebook has no *speaker's own files* by default, so the example notebook synthesizes sine and formant-style clips to demonstrate feature extraction (as this guide does below), rather than pretending to clone a real recording. Use the badges to see the features and profiles computed end to end; switch to local `uv` when you want to point the toolkit at real, ethically-owned audio.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/voice-cloning-toolkit/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/voice-cloning-toolkit/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fvoice-cloning-toolkit%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/voice-cloning-toolkit/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/voice-cloning-toolkit/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fvoice-cloning-toolkit%2Fnotebook.ipynb)
 
 ## Setup
 

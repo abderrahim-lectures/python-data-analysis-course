@@ -16,7 +16,7 @@ prerequisites: ["python-101/file-io", "python-101/strings", "python-101/datetime
 
 Chaque tracker de sommeil est au fond une petite feuille de calcul avec du jugement : journalise quand tu t'es couché et quand tu t'es réveillé, soustrais pour obtenir la durée, compare-la à un objectif, et regarde si ta moyenne rampe vers ou loin du sain sur une semaine. Ce projet construit cela, un CLI qui enregistre une nuit, attrape le piège classique du coucher-après-minuit, note chaque nuit sur la durée et la régularité, et relit tout l'historique pour comparer de semaine en semaine. Pas de wearable, pas d'EEG : le « capteur » c'est toi qui tapes deux heures, et l'analyse est du pur `datetime` Python et de l'arithmétique. C'est la plus petite chose de ce cours qui ressemble encore à un vrai outil que tu utiliserais réellement.
 
-Cela suppose le Python 101, chaînes, datetime, entrées-sorties de fichiers, fonctions. Optionnel et non noté ; vois [Projets du monde réel](/fr/projets) pour la liste complète.
+Cela suppose le Python 101, chaînes, datetime, entrées-sorties de fichiers, fonctions. Optionnel et non noté ; vois [Projets du monde réel](/fr/projets/) pour la liste complète.
 
 ## 🎯 Ce que tu vas faire
 
@@ -34,9 +34,9 @@ Cela suppose le Python 101, chaînes, datetime, entrées-sorties de fichiers, fo
 
 **Google Colab, les Notebooks Kaggle et Binder gèrent l'*analyse* honnêtement**, le calcul de durée, la notation de qualité et la moyenne CSV sont du Python pur et s'exécutent à l'identique dans un notebook, où le graphique de tendance ou le tableau de moyennes se rend comme une sortie de cellule. La seule chose qu'un notebook ne peut pas faire est de *demander en interactif* comme le fait un terminal, donc dans un notebook tu nourrirais une liste d'entrées codées en dur ou saisies durement (ou chargées depuis le CSV) plutôt que `input()`. Les deux sont le même moteur ; seule la source d'entrée diffère.
 
-[![Ouvrir dans Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/sleep-analyzer/notebook.fr.ipynb)
-[![Ouvrir dans Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/sleep-analyzer/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsleep-analyzer%2Fnotebook.fr.ipynb)
+[![Ouvrir dans Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/sleep-analyzer/notebook.fr.ipynb)
+[![Ouvrir dans Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/sleep-analyzer/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsleep-analyzer%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

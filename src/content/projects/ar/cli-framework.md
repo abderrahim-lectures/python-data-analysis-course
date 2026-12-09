@@ -12,7 +12,7 @@ prerequisites: ["أساسيات Python (متغيّرات، حلقات، دوال
 
 كل أداة Python جادّة تعيش على سطر الأوامر. في هذا المشروع ستبني إطار عمل CLI قابلًا لإعادة الاستخدام من الصفر ، مدير مهام بأوامر فرعية للإضافة والعرض والإزالة والبحث. في الطريق ستتعلم كيف يحلّل `argparse` الوسائط، وكيف تُوجَّه الأوامر الفرعية، وكيف تُلوَّن مخرجات الطرفية، وكيف يُتحقق من المدخلات، وكيف تُحمَّل الإعدادات من ملف JSON، وكيف تُعرض أشرطة التقدّم للعمليات البطيئة. لا أطر عمل خارجية مثل Click أو Typer ، فقط مكتبة Python القياسية وبضعة أسطر من التصميم الدقيق.
 
-هذا المشروع يفترض أنك تعرف أساسيات Python: المتغيّرات، الحلقات، الدوال، الفئات، والقواميس. كما يجب أن تكون مرتاحًا في فتح طرفية وتشغيل سكربتات Python من سطر الأوامر. هذا المشروع اختياري وغير مُقيَّم. راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة.
+هذا المشروع يفترض أنك تعرف أساسيات Python: المتغيّرات، الحلقات، الدوال، الفئات، والقواميس. كما يجب أن تكون مرتاحًا في فتح طرفية وتشغيل سكربتات Python من سطر الأوامر. هذا المشروع اختياري وغير مُقيَّم. راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة.
 
 ## 🎯 ما ستفعله
 
@@ -41,9 +41,9 @@ prerequisites: ["أساسيات Python (متغيّرات، حلقات، دوال
 - **JupyterLite.** غير مناسب لتنفيذ CLI.
 
 - **شغّله في المتصفح.** هناك دفتر ملاحظات تفاعلي جاهز ، افتحه على Colab أو Kaggle أو Binder وتابع خطوة بخطوة.
-  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/cli-framework/notebook.ar.ipynb)
-  [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/cli-framework/notebook.ar.ipynb)
-  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcli-framework%2Fnotebook.ar.ipynb)
+  [![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/cli-framework/notebook.ar.ipynb)
+  [![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/cli-framework/notebook.ar.ipynb)
+  [![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcli-framework%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

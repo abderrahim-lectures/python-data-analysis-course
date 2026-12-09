@@ -17,7 +17,7 @@ author: abderrahim-adrabi
 
 A QR code is the least glamorous piece of software you'll ever ship, and the most durable: printed on a poster or a ticket, it must survive blur, dirt, and a phone held at an unflattering angle. Real QR tooling has to juggle three things at once, how much data it packs in, how much damage it survives, and whether it looks like a brand instead of a black square. This project builds a small studio that does all three: generate a code from text, recolor it, stamp a logo into its center, and batch-produce a whole folder from a spreadsheet row per code, then verify the batch by reading every matrix back from disk and checking it matches what you asked for.
 
-This assumes Python 101, file I/O, strings, and functions. Nothing beyond that: no web, no camera, no APIs. It's optional and ungraded; see [Real-World Projects](/projects) for the full list.
+This assumes Python 101, file I/O, strings, and functions. Nothing beyond that: no web, no camera, no APIs. It's optional and ungraded; see [Real-World Projects](/projects/) for the full list.
 
 ## 🎯 What you'll do
 
@@ -35,9 +35,9 @@ This assumes Python 101, file I/O, strings, and functions. Nothing beyond that: 
 
 **Google Colab, Kaggle Notebooks, and Binder run the entire pipeline honestly**, code generation, recoloring, logo stamping, and batch validation are all local image math with no keys or GPU, and the notebook can even display the generated PNG inline so you *see* the matrix before you ever save it. The only thing that can't happen in a notebook is you holding your phone up to the screen, which is exactly the scan check you'll want to do locally the moment the files land.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/qr-code-studio/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/qr-code-studio/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fqr-code-studio%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/qr-code-studio/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/qr-code-studio/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fqr-code-studio%2Fnotebook.ipynb)
 
 ## Setup
 

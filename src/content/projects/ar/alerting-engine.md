@@ -21,7 +21,7 @@ learningObjectives:
 
 لا يفشل نظام المراقبة لأن عتبة موجودة; يفشل لأن ذروة واحدة تصبح 500 تنبيه متطابق. يبني هذا المشروع المحرك الصغير الأمين خلف ذلك الحكم: صف `Rule` يراقب **نافذة متدحرجة** من العينات, ويُطلق تنبيهًا فقط حين تصمد العتبة فعلًا, ثم يصمت خلال **فترة تبريد** حتى تُبلَّغ الحادثة المستمرة مرة واحدة بدل كل ثانية. تُسلسل الحالة إلى JSON فينجو المحرك من إعادة تشغيل في منتصف حادثة, وكل ذلك يعمل على دفق اصطناعي حتمي يمكنك إنجابه بالضبط. ينتج المحرك تنبيهين حقيقيين بالضبط من دفق من ثماني عينات مُقيَّد ، لا أكثر, لا أقل ، وستعرف لماذا.
 
-هذا يفترض صفوفًا وطرائق وتقطيعًا زائد راحة مع JSON كبيانات. لا شيء هنا مُقيَّم؛ هذا المشروع اختياري وغير مُقيَّم ، راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض صفوفًا وطرائق وتقطيعًا زائد راحة مع JSON كبيانات. لا شيء هنا مُقيَّم؛ هذا المشروع اختياري وغير مُقيَّم ، راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -37,9 +37,9 @@ learningObjectives:
 
 **Google Colab وKaggle Notebooks وBinder** تشغّل كل خطوة دون تعديل ، لا تبعيات pip, والدفق الاصطناعي حتمي. لا شيء خاص بالمنصة يقف بين دفتر والمحرك الكامل.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/alerting-engine/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/alerting-engine/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Falerting-engine%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/alerting-engine/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/alerting-engine/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Falerting-engine%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

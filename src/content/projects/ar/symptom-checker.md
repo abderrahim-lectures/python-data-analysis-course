@@ -20,7 +20,7 @@ prerequisites:
 
 فحوصات الأعراض لها سمعة سيئة لأسباب حقيقية: تمزج قواعد تصفية حقيقية بصفحة رئيسية مليئة بالنتائج الأسوأ. الإصدار الذي تبنيه هنا يتجنّب الدراما بالقيام بالجزء الذي يمكن لمحرك أن يفعله *بصدق* ، مطابقة الأعراض بالأمراض بتراكب مرجّح، وتحديد نطاق استعجال من الشدة والمدة، وتحويل ذلك النطاق إلى خطوات تالية بسيطة اللغة. إنه محرك قواعد فوق قاعدة معرفية صغيرة ومُختارة، ويقول ذلك بوضوح: لا ذكاء اصطناعي، لا تشخيص، وتنبيه يقف عند كل مخرج.
 
-يُفترض أساسيات بايثون مع قواميس ومجموعات أساسية ، لا شيء يتجاوز ذلك، ولا حزم خارجية. هذا اختياري وغير مُقيَّم؛ راجع [المشاريع الواقعية](/ar/مشاريع) للقائمة الكاملة المتنامية.
+يُفترض أساسيات بايثون مع قواميس ومجموعات أساسية ، لا شيء يتجاوز ذلك، ولا حزم خارجية. هذا اختياري وغير مُقيَّم؛ راجع [المشاريع الواقعية](/ar/مشاريع/) للقائمة الكاملة المتنامية.
 
 > **للأغراض التعليمية فقط.** مخرجات هذا المشروع ليست نصيحة طبية، ولا يمكنها التشخيص، ويجب دائمًا أن تشير إلى طبيب حقيقي. يُعلّم البناء نمذجة المجال والقواعد المرقّمة ، الادعاءات الطبية تتوقف عند هذا التنبيه.
 
@@ -38,9 +38,9 @@ prerequisites:
 
 **Google Colab و Kaggle Notebooks و Binder** تشغّل محرك التقييم بشكل متماثل ، خطوات التقييم كلها دوال بسيطة على بيانات بسيطة. التنبيه الصادق: التفاعلية المدفوعة بـ `input()` غير مريحة في الدفتر، فيشغّل تلك المسارات وضع العرض المُخمّل (الافتراضي في الخطوة 5) بدلاً من الأسئلة والأجوبة المباشرة. استخدم الشارات لرؤية المحرك من البداية إلى النهاية، وانتقل إلى `uv` المحلي للتجربة التفاعلية الكاملة.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/symptom-checker/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/symptom-checker/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsymptom-checker%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/symptom-checker/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/symptom-checker/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsymptom-checker%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

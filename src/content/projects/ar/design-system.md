@@ -20,7 +20,7 @@ prerequisites:
 
 كل نظام تصميم يبدأ من النقطة نفسها: يختار شخصٌ ما لون علامة تجارية واحدة ثم يسأل: «كيف ستبدو اللوحة كاملة؟». هذا المشروع يبني الإجابة في بايثون ، ستشتقّ لوحة ألوان كاملة في عائلة لونية واحدة، وتتحقق من كل زوج سترغب فعلًا في استخدامه وفق قواعد التباين في WCAG، وتبني مقياسًا للطباعة والمسافات يبقى متسقًا رياضيًا، وتُصدّر كل شيء كمتغيرات CSS جاهزة لإسقاطها في ورقة أنماط حقيقية.
 
-يفترض هذا ما يعادل بايثون 101 وفهمًا تقريبيًا لشكل سلسلة ألوان hex ، لا شيء من مقرر تحليل البيانات مطلوب. هذا المشروع اختياري وغير مقيَّم؛ راجع [المشاريع الواقعية](/ar/مشاريع) للقائمة الكاملة المتزايدة.
+يفترض هذا ما يعادل بايثون 101 وفهمًا تقريبيًا لشكل سلسلة ألوان hex ، لا شيء من مقرر تحليل البيانات مطلوب. هذا المشروع اختياري وغير مقيَّم؛ راجع [المشاريع الواقعية](/ar/مشاريع/) للقائمة الكاملة المتزايدة.
 
 ## 🎯 ما ستفعله
 
@@ -39,9 +39,9 @@ prerequisites:
 
 **Google Colab وKaggle Notebooks** مناسبان جدًا لهذا المشروع ، لا تبعيات نظام، ولا ملفات على القرص، وكل شيء يظهر ضمنيًا. إذا كنت تتابع المقرر من دون إعداد محلي، فهذا أحد المشاريع الملائمة لنموذج الدفتر بنظافة.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/design-system/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/design-system/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fdesign-system%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/design-system/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/design-system/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fdesign-system%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

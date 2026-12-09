@@ -21,7 +21,7 @@ learningObjectives:
 
 مدرِّس يعرف الإجابة الصحيحة فقط هو تطبيق اختبارات. يبني هذا المشروع النوع الآخر: مدرِّس تكرار متباعد *يتذكر ما تضعف فيه*, يزيد الفاصل بين المراجعات حين تؤدي جيدًا ويقصّره حين لا تؤدي. محرك الجدولة إعادة تنفيذ نظيفة لخوارزمية SM-2 ، خوارزمية مستخدمة على نطاق واسع لا تعتمد إلا على `interval` (أيام منذ آخر مراجعة) وعلى درجة `quality` (0–5) توفرها أنت بعد كل محاولة. طبقة استمرار تحفظ حالة المجموعة الكاملة إلى JSON حتى يصمد التقدم عبر الجلسات, وطبقة LLM اختيارية تصوغ «تلميحًا مدرسيًا» من جملة واحدة يدفعك دون أن يكشف الإجابة. الجوهر Python نقي; طبقة LLM حقيقية لكنها اختيارية ، المدرِّس يعمل بكامل وظائفه دون أي مفتاح API على الإطلاق.
 
-هذا يفترض إتقان القواميس والقوائم, وJSON أساسيًا, ولا خلفية في تعلّم الآلة; لا شيء هنا مُقيَّم؛ هذا المشروع اختياري وغير مُقيَّم ، راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض إتقان القواميس والقوائم, وJSON أساسيًا, ولا خلفية في تعلّم الآلة; لا شيء هنا مُقيَّم؛ هذا المشروع اختياري وغير مُقيَّم ، راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -37,9 +37,9 @@ learningObjectives:
 
 **Google Colab وKaggle Notebooks وBinder** ستشغّل كل خطوة: لا تبعيات pip للمدرِّس إطلاقًا, فكل خلية كود تعمل دون تعديل. التحفظ الوحيد: `progress.json` يعيش في نظام ملفات الدفتر المؤقت ، نزّله بين الجلسات إن أردت الاستمرار عبر تشغيلات Colab.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-tutor/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-tutor/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-tutor%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-tutor/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-tutor/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-tutor%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

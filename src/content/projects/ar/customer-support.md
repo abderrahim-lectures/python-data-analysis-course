@@ -18,7 +18,7 @@ learningObjectives:
 
 حقيقة فريق الدعم تصل كتيار من أحداث *غير مرتبة* ، شكوى فواتير ملتهبة، "كيف أعيد تعيين كلمة المرور" الخاملة، أمنية ميزة ، وكل حِرفة أدوات الدعم هي فرض النظام على ذلك التيار: أي تذكرة تحصل على عميل دعم أولًا، وأي عميل دعم قادر أصلًا *على* معالجتها، وما إذا كان الفريق يجيب ضمن وعد زمن استجابته، وما إذا كان العملاء راضين فعلًا. يبني هذا المشروع المحرك خلف لوحة دعم ، طابور أولويات للتذاكر، وتوجيهًا قائمًا على المهارة والحمل، وكشف مخالفات SLA مقيسًا بالساعات من ملف سجل حقيقي، وملخص رضا ، كل ذلك مُخرَجًا في تقرير طرفية واحد.
 
-هذا يفترض Python 101 ، دوال وقواميس وقوائم واستيراد وحدة `csv` القياسية. لا يُشترط شيء من تحليل البيانات. إنه اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض Python 101 ، دوال وقواميس وقوائم واستيراد وحدة `csv` القياسية. لا يُشترط شيء من تحليل البيانات. إنه اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -36,9 +36,9 @@ learningObjectives:
 
 **Google Colab أو Kaggle Notebooks أو Binder** تعمل جيدًا لمنطق الطابور والتوجيه ، دفتر الملاحظات في [`examples/customer-support/notebook.ar.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/customer-support/notebook.ar.ipynb) يشغّل كل دالة على ملفات CSV عينات مرفقة. القيد الصادق: ملفات CSV في دفتر الملاحظات عينات ثابتة، بينما النسخة المحلية تتيح لك تغذيتها *بسجلات دعمك*.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/customer-support/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/customer-support/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcustomer-support%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/customer-support/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/customer-support/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcustomer-support%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

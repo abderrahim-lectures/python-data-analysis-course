@@ -1,6 +1,7 @@
 ---
 title: "دفتر المختبر الرقمي"
 description: "سجّل التجارب مع بيانات منظمة وحسابات وخطوط تحليل قابلة للتكرار."
+difficulty: "intermediate"
 ---
 
 
@@ -8,7 +9,7 @@ description: "سجّل التجارب مع بيانات منظمة وحسابا�
 
 يتتبع العلماء التجارب والفرضيات والنتائج بنسخ. يفعل دفتر المختبر الرقمي الشيء نفسه لكن ببنية: كل تجربة تحصل على قالب، وتتغذى القياسات في الحسابات، وتُصدَّر النتائج كتقارير قابلة للتكرار. يبني هذا المشروع ذلك تحديدًا.
 
-يفترض هذا إنهاء Python 101 وارتياحًا مع pandas من تحليل البيانات. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة.
+يفترض هذا إنهاء Python 101 وارتياحًا مع pandas من تحليل البيانات. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة.
 
 ## 🎯 ما ستفعله
 
@@ -22,9 +23,9 @@ description: "سجّل التجارب مع بيانات منظمة وحسابا�
 
 **محليًا باستخدام `uv`** هو المسار الأساسي ، هذه أداة CLI تكتب ملفات تجارب وملفات PDF.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/lab-notebook/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/lab-notebook/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Flab-notebook%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/lab-notebook/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/lab-notebook/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Flab-notebook%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

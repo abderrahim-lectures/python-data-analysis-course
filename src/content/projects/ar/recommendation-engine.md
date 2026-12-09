@@ -16,7 +16,7 @@ prerequisites: ["python-101/libraries", "data-analysis/pandas", "data-analysis/g
 
 محرك التوصيات هو المحرك الصامت لاقتصاد الإنترنت: "شاهدت حلقتين، هاك مسلسل ستنهيه هذا الأسبوع" في Netflix، و"عملاء مثلك اشتروا أيضًا" في Amazon، والتشغيل التلقائي في YouTube. تحت الغطاء الأمر بسيط بشكل مفاجئ ، مصفوفة من المستخدمين بعناصر، أغلب خلاياها فارغة، والحيلة كلها أن تملأ الفجوات بشكل مقنع برياضيات اسمها *التشابه*. نفس الجبر الخطي الذي يدعم عمل pandas في المساق يتوسع ليشمل العائلتين الكبيرتين اللتين ستبنيهما هنا: **الترشيح التعاوني** (استمد الذوق من تقييمات المستخدمين الآخرين) و**الترشيح القائم على المحتوى** (طابق عناصر جديدة مع ملفات تعريف الأشياء التي قيّمتها بالفعل). بحلول النهاية سيكون لديك نظام هجين يقدم توصيات منطقية فعلًا على مجموعة بيانات حقيقية من 100 ألف تقييم.
 
-يفترض هذا Python 101 بالإضافة إلى معرفة عملية بـ`pandas` ورياضيات مصفوفات NumPy ، وحدات تحليل البيانات في المساق. لا تعلم عميق، ولا أنظمة بمستوى صناعي. إنه اختياري وغير مصنّف؛ راجع [المشاريع الواقعية](/ar/مشاريع) للقائمة الكاملة.
+يفترض هذا Python 101 بالإضافة إلى معرفة عملية بـ`pandas` ورياضيات مصفوفات NumPy ، وحدات تحليل البيانات في المساق. لا تعلم عميق، ولا أنظمة بمستوى صناعي. إنه اختياري وغير مصنّف؛ راجع [المشاريع الواقعية](/ar/مشاريع/) للقائمة الكاملة.
 
 ## 🎯 ما ستفعله
 
@@ -34,9 +34,9 @@ prerequisites: ["python-101/libraries", "data-analysis/pandas", "data-analysis/g
 
 **Google Colab وKaggle Notebooks وBinder تشغّل خط أنابيب الحوسبة بأمانة** ، مصفوفة التقييمات هي ~100 ألف تقييم حقيقي تناسب الذاكرة براحة، وتشابه جيب التمام جبر خطي، ومجموعة البيانات هي نفس ملف MovieLens العام الذي يستخدمه الطلاب دائمًا، لذا تطابق الأرقام في دفترك الأرقام في رأسك. لا مفاتيح API، لا GPU. الشيء الوحيد الذي لا يمكنك فعله في دفتر هو استيراد تخطيط ملفاتك الخاص ، ولحظة رغبتك في خدمة تقدم توصيات عبر HTTP، تكون تلك القمة محلية.
 
-[![فُتح في Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/recommendation-engine/notebook.ar.ipynb)
-[![فُتح في Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/recommendation-engine/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Frecommendation-engine%2Fnotebook.ar.ipynb)
+[![فُتح في Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/recommendation-engine/notebook.ar.ipynb)
+[![فُتح في Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/recommendation-engine/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Frecommendation-engine%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

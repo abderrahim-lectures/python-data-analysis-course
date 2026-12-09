@@ -1,6 +1,7 @@
 ---
 title: "Construis un Service d'API à Débit Limité"
 description: "Passe du terrain de jeu dans le navigateur à du vrai Python : construis un service FastAPI qui enveloppe ton propre jeu de données, avec une authentification par clé API authentique et un limiteur de débit que tu construis de zéro."
+difficulty: "intermediate"
 ---
 
 
@@ -8,7 +9,7 @@ description: "Passe du terrain de jeu dans le navigateur à du vrai Python : con
 
 Chaque autre projet de cette section construit un *client* d'une sorte ou d'une autre, un script ou un agent qui appelle l'API de quelqu'un d'autre. Celui-ci inverse ça : c'est toi qui construis l'API. Ce projet met en place un vrai service [FastAPI](https://fastapi.tiangolo.com/) qui enveloppe un jeu de données de quelques centaines de citations et de blagues livré avec le projet, avec les deux choses dont toute vraie API publique a besoin et que les exemples jouets ignorent habituellement, l'authentification par clé API et la limitation de débit, construites à la main, pas importées d'une bibliothèque. Cela suppose du Python de niveau Python 101 ; rien de l'Analyse de Données n'est requis.
 
-C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets) pour la liste complète et croissante.
+C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets/) pour la liste complète et croissante.
 
 ## 🎯 Ce que tu vas faire
 
@@ -26,9 +27,9 @@ C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets) pour l
 
 **Les notebooks sont un ajustement authentiquement bon ici, contrairement à la plupart des autres projets de serveur de longue durée de cette série**, avec une réserve. Une cellule de notebook ne peut pas maintenir ouvert un vrai port d'écoute comme Colab, Kaggle et Binder isolent les réseaux, donc c'est un mauvais choix pour *faire tourner réellement* `uvicorn` et le frapper en vrai HTTP. Mais FastAPI fournit un `TestClient` qui parle à ton objet `app` directement, dans le processus, sans socket ni port du tout, exactement les mêmes routes, codes de statut et en-têtes, juste invoqués comme des appels de fonctions Python plutôt que des requêtes réseau. C'est une démonstration légitimement bonne de la logique de pagination, de filtrage, d'authentification et de limitation de débit, et [`examples/rate-limited-api/notebook.fr.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/rate-limited-api/notebook.fr.ipynb) fait exactement cela :
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/rate-limited-api/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/rate-limited-api/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Frate-limited-api%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/rate-limited-api/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/rate-limited-api/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Frate-limited-api%2Fnotebook.fr.ipynb)
 
 Considère le notebook comme un moyen de *voir* rapidement le comportement de l'API, pas comme un remplaçant pour faire tourner réellement `uvicorn` en local et envoyer de vraies requêtes dessus, les étapes ci-dessous font la vraie chose.
 

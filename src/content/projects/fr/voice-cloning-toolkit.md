@@ -20,7 +20,7 @@ prerequisites:
 
 Le clonage vocal fait les gros titres, mais sous la magie se cache un problème de mesure : qu'est-ce qui, précisément, fait qu'une voix sonne comme *cette* personne ? Cette boîte à outils construit la moitié honnête et interprétable de ce problème en numpy, lis l'audio comme des nombres bruts, mesure le pitch et l'énergie par cadre, condense un clip en profil de locuteur, compare deux profils, et enfin façonne un clip vers les statistiques d'une autre voix. Tu ne produiras pas ici la voix synthétique d'une célébrité ; tu *comprendras* les nombres à partir desquels tout vrai système de clonage démarre.
 
-Cela suppose Python 101, l'aisance avec numpy et une familiarité passagère avec le taux d'échantillonnage et la fréquence, rien d'Analyse de Données au-delà n'est requis. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets) pour la liste complète et croissante.
+Cela suppose Python 101, l'aisance avec numpy et une familiarité passagère avec le taux d'échantillonnage et la fréquence, rien d'Analyse de Données au-delà n'est requis. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets/) pour la liste complète et croissante.
 
 > **La clause de responsabilité.** Cloner une voix sans consentement est de l'usurpation d'identité et, dans de nombreuses juridictions, une fraude, cette boîte à outils est conçue comme un instrument de *mesure* et ne livre aucun modèle qui reproduit une personne réelle à partir d'un échantillon. Utilise-la sur tes propres enregistrements, des clips synthétiques et du matériel de référence clairement étiqueté. N'oublie pas ce qu'un extracteur de caractéristiques peut contenir : des statistiques, pas une identité.
 
@@ -38,9 +38,9 @@ Cela suppose Python 101, l'aisance avec numpy et une familiarité passagère ave
 
 **Google Colab, Kaggle Notebooks et Binder** exécutent chaque étape de manière identique, numpy est pré-installé et les calculs en virgule flottante sont les mêmes partout. L'honnêteté impose de préciser : un notebook n'a par défaut aucun *fichier du locuteur*, donc le notebook d'exemple synthétise des clips de style sinusoïdal et formantique pour démontrer l'extraction de caractéristiques (comme ce guide le fait ci-dessous), plutôt que de prétendre cloner un vrai enregistrement. Utilise les badges pour voir les caractéristiques et les profils calculés de bout en bout ; passe au `uv` local quand tu veux pointer la boîte à outils sur un vrai audio, possédé éthiquement.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/voice-cloning-toolkit/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/voice-cloning-toolkit/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fvoice-cloning-toolkit%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/voice-cloning-toolkit/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/voice-cloning-toolkit/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fvoice-cloning-toolkit%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

@@ -19,7 +19,7 @@ learningObjectives:
 
 «أي نموذج فاز؟» هو السؤال المتكرر في أي مشروع يدرب النماذج ، وملف `results.txt` عادٍ لا يستطيع الإجابة عنه: نفس اسم التجربة، أعد تشغيلها مرتين، أعمدة معدّلة، فتدور الإجابة مع ما كتبه أحدهم آخر مرة. يبني هذا المشروع البديل الأمين: سجل `runs.jsonl` حيث كل تجربة صف بيانات (نموذج، مقياس، قيمة، مسار مخرجات)، ومعرفات التكرار تُرفض عند الباب، وأفضل تجربة لكل مقياس تأتي من جدول اتجاهات («رمسه أقل أفضل، الدقة أعلى أفضل»)، والمخرجات تحصل على بصمة SHA-256 يمكنك التحقق منها لاحقًا، وواجهة سطر أوامر بخمسة أوامر (`add`، `list`، `best`) تجعل كل ذلك يبدو أداة حقيقية. كل شيء مكتبة قياسية وقائم على الملفات ، لا قاعدة بيانات ولا مكتبة تعلم آلي مطلوبة.
 
-هذا يفترض أساسيات Python ، القوائم والقواميس والدوال ، إضافة إلى صفوف البيانات (`from dataclasses import dataclass`) وارتياحًا في التعامل مع الملفات. المشروع اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والمتنامية.
+هذا يفترض أساسيات Python ، القوائم والقواميس والدوال ، إضافة إلى صفوف البيانات (`from dataclasses import dataclass`) وارتياحًا في التعامل مع الملفات. المشروع اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والمتنامية.
 
 ## 🎯 ما ستفعله
 
@@ -37,9 +37,9 @@ learningObjectives:
 
 **Google Colab أو Kaggle Notebooks أو Binder** كلها تعمل ، دفتر [`examples/experiment-tracker/notebook.ar.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/experiment-tracker/notebook.ar.ipynb) يشغّل المتتبع على سجلات بنمط `runs.jsonl` في الذاكرة وبالشكل نفسه.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/experiment-tracker/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/experiment-tracker/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fexperiment-tracker%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/experiment-tracker/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/experiment-tracker/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fexperiment-tracker%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

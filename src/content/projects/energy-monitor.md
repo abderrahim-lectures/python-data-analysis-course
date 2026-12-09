@@ -20,7 +20,7 @@ author: abderrahim-adrabi
 
 Your electricity bill is a black box: a single number each month and a shrug. This project breaks it open. You'll read real appliance numbers, watts, hours per day, from a CSV, compute energy in the unit utilities actually bill (kWh), rank devices by their share of the total, price a *tiered* tariff (overage costs more), audit what devices burn while just sitting in standby, and score a "what if I use the heater less" scenario in dollars. The math is four arithmetic formulas; the skill is turning scattered ratings into an honest, decision-ready report.
 
-This assumes Python 101, lists, dictionaries, loops, functions, plus comfortable `csv` reading. Nothing here needs pandas. It's optional and ungraded; see [Real-World Projects](/projects) for the full, growing list.
+This assumes Python 101, lists, dictionaries, loops, functions, plus comfortable `csv` reading. Nothing here needs pandas. It's optional and ungraded; see [Real-World Projects](/projects/) for the full, growing list.
 
 ## 🎯 What you'll do
 
@@ -38,9 +38,9 @@ This assumes Python 101, lists, dictionaries, loops, functions, plus comfortable
 
 **Google Colab, Kaggle Notebooks, or Binder** work, the notebook at [`examples/energy-monitor/notebook.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/energy-monitor/notebook.ipynb) runs the same report on the bundled sample appliances in memory.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/energy-monitor/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/energy-monitor/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fenergy-monitor%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/energy-monitor/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/energy-monitor/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fenergy-monitor%2Fnotebook.ipynb)
 
 ## Setup
 

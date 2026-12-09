@@ -1,14 +1,15 @@
 ---
 title: "Construire un Agent de Finances Personnelles"
 description: "Catégorise un export CSV bancaire et signale les anomalies de dépenses, en combinant la manipulation de données avec pandas et un agent LLM à appel d'outils pour une catégorisation intelligente."
+difficulty: "intermediate"
 ---
 
 
 # 🐼 Construire un Agent de Finances Personnelles
 
-Ce projet suppose que tu es à l'aise avec Python 101, et s'appuie sur des idées de deux autres Projets du Monde Réel sans strictement exiger l'un ou l'autre : le nettoyage de données avec pandas à peu près au niveau de [Entraîne ton Premier Modèle de Machine Learning](/fr/projets/ml-classifier) (charger un CSV, gérer des colonnes en désordre), et le pattern d'agent à appel d'outils de [Construire un Agent IA](/fr/projets/ai-agent) (un modèle de langage qui décide d'appeler tes fonctions Python plutôt que de simplement répondre par du texte). Avoir vu l'un ou l'autre aide, mais les étapes ci-dessous réexpliquent ce dont elles ont besoin au fur et à mesure.
+Ce projet suppose que tu es à l'aise avec Python 101, et s'appuie sur des idées de deux autres Projets du Monde Réel sans strictement exiger l'un ou l'autre : le nettoyage de données avec pandas à peu près au niveau de [Entraîne ton Premier Modèle de Machine Learning](/fr/projets/ml-classifier/) (charger un CSV, gérer des colonnes en désordre), et le pattern d'agent à appel d'outils de [Construire un Agent IA](/fr/projets/ai-agent/) (un modèle de langage qui décide d'appeler tes fonctions Python plutôt que de simplement répondre par du texte). Avoir vu l'un ou l'autre aide, mais les étapes ci-dessous réexpliquent ce dont elles ont besoin au fur et à mesure.
 
-C'est optionnel et non noté, un bon choix une fois que tu as terminé Python 101. Voir [Projets du monde réel](/fr/projets) pour la liste complète et croissante.
+C'est optionnel et non noté, un bon choix une fois que tu as terminé Python 101. Voir [Projets du monde réel](/fr/projets/) pour la liste complète et croissante.
 
 ## 🎯 Ce que tu vas faire
 
@@ -25,9 +26,9 @@ C'est optionnel et non noté, un bon choix une fois que tu as terminé Python 10
 
 **Google Colab, Kaggle Notebooks, ou Binder** fonctionnent aussi, ce projet n'a besoin d'aucun GPU, juste de pandas et d'un appel API LLM par transaction ambiguë. Une version notebook réelle et exécutable (le même pipeline que les étapes ci-dessous, travaillant sur le même CSV d'exemple synthétique) vit dans [`examples/finance-agent/notebook.fr.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/finance-agent/notebook.fr.ipynb). Clique sur un badge pour le lancer directement, sans aucune installation locale :
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/finance-agent/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/finance-agent/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ffinance-agent%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/finance-agent/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/finance-agent/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ffinance-agent%2Fnotebook.fr.ipynb)
 
 Sois honnête avec toi-même sur le compromis, cependant : c'est une façon de moindre fidélité de vivre le projet qu'un vrai projet `uv` local, pas de fichiers séparés, pas de vraie structure de projet, juste des cellules dans un notebook. Traite-le comme une façon rapide d'expérimenter, pas le chemin principal.
 
@@ -179,11 +180,11 @@ Consultez la section ⚠️ Pièges courants pour les problèmes habituels.
 Si tu continuais à ajouter des mots-clés pour toujours, pourrais-tu éventuellement couvrir chaque description bancaire possible qu'une personne pourrait jamais voir ? Qu'est-ce que ta réponse implique sur le moment où une approche purement basée sur des règles cesse de valoir la peine d'être maintenue ?
 
 ## Étape 3 : Construis un outil d'agent LLM qui catégorise les transactions ambiguës
-### 3.1 C'est la même forme d'appel d'outils que [Construire un Agent IA](/fr/projets/ai-agent) :...
+### 3.1 C'est la même forme d'appel d'outils que [Construire un Agent IA](/fr/projets/ai-agent/) :...
 
 **👟 Indice de départ :**
 
-C'est la même forme d'appel d'outils que [Construire un Agent IA](/fr/projets/ai-agent) : une fonction Python avec une docstring, remise à `create_deep_agent`, que le modèle décide d'appeler lui-même.
+C'est la même forme d'appel d'outils que [Construire un Agent IA](/fr/projets/ai-agent/) : une fonction Python avec une docstring, remise à `create_deep_agent`, que le modèle décide d'appeler lui-même.
 
 ```python
 import os

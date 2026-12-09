@@ -17,7 +17,7 @@ prerequisites: ["python-101/file-io", "python-101/strings", "python-101/data-str
 
 كل خدمة قيد التشغيل تنتج ملف سجل ينمو بلا رحمة ، آلاف الأسطر في الدقيقة، نصفها ضجيج، حتى ينكسر شيء في أحد الأيام وتحتاج إلى إيجاد الأسطر الثلاثة ذات الصلة بين مليون سطر. يبني هذا المشروع أول أداة يمدّ إليها مهندس حقيقي يده: واجهة CLI تحلل ملف سجل إلى سجلات منظمة، وتصفّي حسب الخطورة والكلمة المفتاحية، وتحسب الأنماط المتكررة، وترسم خطًا زمنيًا للأحداث لكل ساعة بحيث تتمكن من *رؤية* متى حدث الخطأ.
 
-يفترض هذا إنهاء Python 101 ، إدخال/إخراج الملفات، والسلاسل، والقواميس، والدوال ، زائد ارتياح طفيف مع قراءة إطارات DataFrame من تحليل البيانات. لا شيء أبعد من ذلك: لا أطر عمل، ولا واجهات API، ولا خدمات خارجية. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة.
+يفترض هذا إنهاء Python 101 ، إدخال/إخراج الملفات، والسلاسل، والقواميس، والدوال ، زائد ارتياح طفيف مع قراءة إطارات DataFrame من تحليل البيانات. لا شيء أبعد من ذلك: لا أطر عمل، ولا واجهات API، ولا خدمات خارجية. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة.
 
 ## 🎯 ما ستفعله
 
@@ -35,9 +35,9 @@ prerequisites: ["python-101/file-io", "python-101/strings", "python-101/data-str
 
 **Google Colab وKaggle Notebooks وBinder طريقة جيدة *لتجربة* آليات التحليل والعدّ، لكن الخطوة 1 المعتمدة على الملفات (`pathlib` + إدخال/إخراج حقيقي) تتألق أقل في دفتر مؤقت.** يعكس الدفتر أدناه الخطوات مع سجل عينات مضمّن، بحيث يعمل كل شيء ، التحليل والتصفية والعدّ والمخطط ، من البداية للنهاية دون أي إعداد. استخدمه لرؤية خط الأنابيب يعمل؛ وانتقل إلى `uv` محلي أو Codespace عندما تريد توجيه الأداة إلى سجلات تخصّك فعلًا.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/log-analyzer/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/log-analyzer/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Flog-analyzer%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/log-analyzer/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/log-analyzer/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Flog-analyzer%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

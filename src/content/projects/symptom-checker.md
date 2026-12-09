@@ -21,7 +21,7 @@ author: abderrahim-adrabi
 
 Symptom checkers have a bad reputation for good reasons: they mix real triage rules with a homepage full of worst-case outcomes. The version you build here sidesteps the drama by doing the part an engine can do *honestly*, matching symptoms to conditions with weighted overlap, scoring an urgency band from severity and duration, and turning that band into plain-language next steps. It is a rule engine over a small, curated knowledge base, and it says so: no AI, no diagnosis, and a disclaimer standing at every exit.
 
-This assumes Python 101 plus basic dictionaries and sets, nothing beyond that is required, and no external packages. It's optional and ungraded; see [Real-World Projects](/projects) for the full, growing list.
+This assumes Python 101 plus basic dictionaries and sets, nothing beyond that is required, and no external packages. It's optional and ungraded; see [Real-World Projects](/projects/) for the full, growing list.
 
 > **Educational purposes only.** This project's output is not medical advice, cannot diagnose, and must always point at a real clinician. The build teaches domain modeling and tiered rules, the medical claims stop where this disclaimer starts.
 
@@ -39,9 +39,9 @@ This assumes Python 101 plus basic dictionaries and sets, nothing beyond that is
 
 **Google Colab, Kaggle Notebooks, and Binder** run the scoring engine identically, all four scoring steps are plain functions on plain data. The honest caveat: `input()`-driven interaction is awkward in a notebook, so those paths run the seeded *demo* mode (Step 5's default) rather than a live Q&A. Use the badges to see the engine work end to end, and switch to local `uv` for the full interactive experience.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/symptom-checker/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/symptom-checker/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsymptom-checker%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/symptom-checker/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/symptom-checker/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsymptom-checker%2Fnotebook.ipynb)
 
 ## Setup
 

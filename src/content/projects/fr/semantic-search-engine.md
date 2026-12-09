@@ -16,7 +16,7 @@ prerequisites: ["python-101/libraries", "numpy-101/arrays", "data-analysis/panda
 
 La recherche par mots-clés est littérale : tape « moteur de voiture » et le système cherche ces deux jetons exacts. La recherche sémantique est *paresseuse avec le langage* : tape « moteur de véhicule » et elle devrait quand même trouver le paragraphe sur les moteurs, parce qu'elle représente le sens comme un vecteur dans un espace de haute dimension où les idées similaires se tiennent proches. En 2026, ce truc tourne sur de petits modèles transformers que tu peux exécuter dans un notebook, donc tout le pipeline tient dans tes mains : intègre une collection de documents en vecteurs denses, garde-les dans une matrice NumPy, puis réponds à une requête en langage naturel en calculant quels paragraphes intégrés sont les plus proches en distance cosinus. Ce projet construit ce moteur de bout en bout, puis confronte la limite honnête, quand l'éclat sémantique échoue et qu'une simple correspondance de mots-clés gagne sur un nom propre, et te montre comment un hybride sonde dans quel régime tu te trouves.
 
-Cela suppose le Python 101 plus les modules NumPy et pandas du cours. C'est optionnel et non noté ; vois [Projets du monde réel](/fr/projets) pour la liste complète.
+Cela suppose le Python 101 plus les modules NumPy et pandas du cours. C'est optionnel et non noté ; vois [Projets du monde réel](/fr/projets/) pour la liste complète.
 
 ## 🎯 Ce que tu vas faire
 
@@ -34,9 +34,9 @@ Cela suppose le Python 101 plus les modules NumPy et pandas du cours. C'est opti
 
 **Google Colab, les Notebooks Kaggle et Binder gèrent ce projet mieux que tout autre dans le cours**, un petit transformer tourne à l'aise sur le CPU gratuit de Colab/Kaggle (parfois CUDA), le modèle de la classe `all-MiniLM-L6-v2` se télécharge automatiquement, et toute la boucle intègre→cherche s'affiche en ligne avec les vecteurs visibles. La seule réserve honnête : tu télécharges les poids à la première exécution (quelques centaines de Mo), et si tu es hors ligne, le modèle ne se chargera pas, donc les parties de *pur calcul vectoriel* fonctionnent toujours avec `numpy` que tu as précalculé, mais l'étape d'intégration en direct a besoin d'un accès réseau vers Hugging Face.
 
-[![Ouvrir dans Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/semantic-search-engine/notebook.fr.ipynb)
-[![Ouvrir dans Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/semantic-search-engine/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsemantic-search-engine%2Fnotebook.fr.ipynb)
+[![Ouvrir dans Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/semantic-search-engine/notebook.fr.ipynb)
+[![Ouvrir dans Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/semantic-search-engine/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsemantic-search-engine%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

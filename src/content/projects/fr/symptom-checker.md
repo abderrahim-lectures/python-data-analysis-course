@@ -20,7 +20,7 @@ prerequisites:
 
 Les vérificateurs de symptômes ont une mauvaise réputation pour de bonnes raisons : ils mélangent les vraies règles de triage avec une page d'accueil pleine d'issues les pires possibles. La version que tu construis ici contourne le drame en faisant la partie qu'un moteur peut faire *honnêtement*, faire correspondre les symptômes aux conditions avec un chevauchement pondéré, noter une bande d'urgence à partir de la sévérité et de la durée, et transformer cette bande en prochaines étapes en langage courant. C'est un moteur de règles sur une petite base de connaissances organisée, et il le dit : pas d'IA, pas de diagnostic, et un avertissement présent à chaque sortie.
 
-Cela suppose Python 101 plus les dictionnaires et ensembles de base, rien au-delà n'est requis, et aucun paquet externe. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets) pour la liste complète et croissante.
+Cela suppose Python 101 plus les dictionnaires et ensembles de base, rien au-delà n'est requis, et aucun paquet externe. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets/) pour la liste complète et croissante.
 
 > **À des fins éducatives uniquement.** Le résultat de ce projet n'est pas un avis médical, ne peut pas diagnostiquer, et doit toujours pointer vers un vrai clinicien. La construction enseigne la modélisation de domaine et les règles à plusieurs niveaux, les affirmations médicales s'arrêtent là où commence cet avertissement.
 
@@ -38,9 +38,9 @@ Cela suppose Python 101 plus les dictionnaires et ensembles de base, rien au-del
 
 **Google Colab, Kaggle Notebooks et Binder** exécutent le moteur de notation à l'identique, les quatre étapes de notation sont de simples fonctions sur des données simples. L'honnêteté impose de préciser : l'interaction pilotée par `input()` est maladroite dans un notebook, donc ces chemins exécutent le mode *démo* seedé (la valeur par défaut de l'Étape 5) plutôt qu'un Q&R en direct. Utilise les badges pour voir le moteur fonctionner de bout en bout, et passe au `uv` local pour l'expérience interactive complète.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/symptom-checker/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/symptom-checker/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsymptom-checker%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/symptom-checker/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/symptom-checker/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsymptom-checker%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

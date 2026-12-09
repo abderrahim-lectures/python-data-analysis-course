@@ -9,10 +9,10 @@ import Base from '../layouts/Base.astro';
 import {m} from '../paraglide/messages.js';
 import Icon from './Icon.astro';
 import SceneBg from './SceneBg.astro';
-import LearnerActivity from './LearnerActivity.astro';
 
 import {getCollection} from 'astro:content';
 import {PROJECT_TAGS, projectArtEmoji} from '../lib/projectArt.ts';
+import {tagLabel} from '../lib/tagLabels.ts';
 import {idInLocale} from '../lib/routeSegments';
 import {learnHref, progressHref, playgroundHref, projectsHref, type Locale} from '../lib/routeSegments';
 
@@ -231,14 +231,13 @@ const jsonLd = {
           <h2>{m.home_hub_projects_name()}</h2>
           <p>{m.home_hub_projects_desc({n: count})}</p>
           <div class="hub__tags">
-            {sampleTags.map((t) => <span class="chip">{tagEmoji[t] ?? ''} {t}</span>)}
+            {sampleTags.map((t) => <span class="chip">{tagEmoji[t] ?? ''} {tagLabel(locale, t)}</span>)}
           </div>
           <span class="btn btn-xp hub__cta">{m.home_hub_projects_cta({n: count})}</span>
         </div>
       </a>
     </div>
   </section>
-  <LearnerActivity locale={locale} supabaseUrl={import.meta.env.PUBLIC_SUPABASE_URL || ''} supabaseKey={import.meta.env.PUBLIC_SUPABASE_KEY || ''} />
 </Base>
 
 <script>

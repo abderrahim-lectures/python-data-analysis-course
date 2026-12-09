@@ -1,6 +1,7 @@
 ---
 title: "بناء وكيل مخطط للوصفات"
 description: "انتقل من الملعب داخل المتصفح إلى Python فعلي: ابنِ وكيل ذكاء اصطناعي يستخدم الأدوات مع deepagents من LangChain، يقترح وجبات من المكونات المتوفرة لديك، مرتكزًا على قاعدة بيانات وصفات محلية حقيقية."
+difficulty: "intermediate"
 ---
 
 
@@ -8,7 +9,7 @@ description: "انتقل من الملعب داخل المتصفح إلى Python
 
 تكتب قائمة بمكونات لديك فعليًا ، لنقل، بيضًا وطماطمًا وثومًا وخبزًا ، فيقترح وكيل 2-3 وجبات حقيقية يمكنك إعدادها بها، ثم يبني قائمة تسوق لما ينقص لأفضل خيار. ما يجعل هذا وكيلًا مفيدًا فعليًا لا مجرد روبوت محادثة: إنه لا يخترع وصفة أبدًا. يستدعي أداة تبحث في قاعدة بيانات وصفات محلية حقيقية ولا يمكنه اقتراح سوى ما تعيده تلك الأداة فعلًا ، نفس فكرة الارتكاز وراء أنظمة أكثر جدية بكثير من "لا تدع النموذج يختلق الأمور"، مصغَّرة إلى شيء يمكنك بناؤه في ظهيرة واحدة.
 
-يفترض هذا Python بمستوى 101. إن إنجاز [مشروع وكيل الذكاء الاصطناعي](/ar/مشاريع/ai-agent) أولًا مساعدة حقيقية، لا شرطًا صارمًا ، يعيد هذا المشروع استخدام نفس إطار عمل `deepagents` ونفس نمط استدعاء الأدوات، فقط بأداة أكثر تنظيماً وأقرب لشكل العالم الحقيقي. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+يفترض هذا Python بمستوى 101. إن إنجاز [مشروع وكيل الذكاء الاصطناعي](/ar/مشاريع/ai-agent/) أولًا مساعدة حقيقية، لا شرطًا صارمًا ، يعيد هذا المشروع استخدام نفس إطار عمل `deepagents` ونفس نمط استدعاء الأدوات، فقط بأداة أكثر تنظيماً وأقرب لشكل العالم الحقيقي. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -26,9 +27,9 @@ description: "انتقل من الملعب داخل المتصفح إلى Python
 
 **Google Colab وKaggle Notebooks أو Binder** جيدة أيضًا ، هذا سكربت خفيف يستدعي API فقط، بلا GPU أو تثبيت ثقيل. نسخة دفتر ملاحظات جاهزة للتشغيل من هذا المشروع ([`examples/recipe-planner-agent/notebook.ar.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/recipe-planner-agent/notebook.ar.ipynb)) على بُعد نقرة واحدة:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/recipe-planner-agent/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/recipe-planner-agent/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Frecipe-planner-agent%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/recipe-planner-agent/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/recipe-planner-agent/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Frecipe-planner-agent%2Fnotebook.ar.ipynb)
 
 إنها طريقة أقل دقة لتجربة المشروع من مشروع `uv` محلي فعلي ، بلا ملفات منفصلة، بلا بنية مشروع حقيقية ، لكنها قابلة للعمل تمامًا لتجربة الفكرة. اضبط مفتاح API خاصتك بـ`os.environ["GITHUB_TOKEN"] = "..."` في خلية getpass (أو استخدم لوحة Secrets في Colab).
 
@@ -87,7 +88,7 @@ cd recipe-planner-agent
 uv add deepagents langchain-openai python-dotenv
 ```
 
-ينشئ `uv init` مشروعًا صغيرًا (ملف `pyproject.toml` يتتبع اعتمادياتك)، ويثبّت `uv add` الحزم في بيئة معزولة لذلك المشروع تلقائيًا، دون إعداد بيئة افتراضية يدويًا. `deepagents` هو إطار عمل LangChain لبناء وكلاء مزوّدين باستخدام أدوات مدمج ، نفس الإطار المستخدم في [مشروع وكيل الذكاء الاصطناعي](/ar/مشاريع/ai-agent)؛ `langchain-openai` هي حزمة التكامل التي يستخدمها هذا المثال للتحدث مع GitHub Models (واجهته البرمجية متوافقة مع OpenAI، لذا تعمل حزمة تكامل OpenAI معه أيضًا ، انظر التلميح أدناه إن اخترت مزوّدًا مختلفًا)؛ `python-dotenv` تتيح لك إبقاء مفتاح API في ملف `.env` محلي.
+ينشئ `uv init` مشروعًا صغيرًا (ملف `pyproject.toml` يتتبع اعتمادياتك)، ويثبّت `uv add` الحزم في بيئة معزولة لذلك المشروع تلقائيًا، دون إعداد بيئة افتراضية يدويًا. `deepagents` هو إطار عمل LangChain لبناء وكلاء مزوّدين باستخدام أدوات مدمج ، نفس الإطار المستخدم في [مشروع وكيل الذكاء الاصطناعي](/ar/مشاريع/ai-agent/)؛ `langchain-openai` هي حزمة التكامل التي يستخدمها هذا المثال للتحدث مع GitHub Models (واجهته البرمجية متوافقة مع OpenAI، لذا تعمل حزمة تكامل OpenAI معه أيضًا ، انظر التلميح أدناه إن اخترت مزوّدًا مختلفًا)؛ `python-dotenv` تتيح لك إبقاء مفتاح API في ملف `.env` محلي.
 
 إن اخترت مزوّدًا مختلفًا أعلاه، فاستبدل `langchain-openai` بحزمة ذلك المزوّد ، `langchain-google-genai` (Gemini)، أو `langchain-groq` (Groq)، أو `langchain-mistralai` (Mistral). كل من Cerebras وOpenRouter متوافقان أيضًا مع OpenAI، لذا يستخدمان `langchain-openai` كذلك، فقط مع `base_url` مختلف.
 

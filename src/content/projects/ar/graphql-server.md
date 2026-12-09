@@ -16,7 +16,7 @@ prerequisites: ["Python 101", "تحليل البيانات"]
 
 واجهات REST تجبرك على تصميم نقطة نهاية واحدة لكل مورد، لكن العملاء الحقيقيين يحتاجون غالبًا بيانات من خمسة موارد مختلفة في تحميلة شاشة واحدة. تحل GraphQL هذا بأن تجعل العميل يطلب بالضبط ما يحتاجه في طلب واحد. يبني هذا المشروع خادم GraphQL API من الصفر: تعرّف مخططًا بأنواع واستعلامات، وتكتب محللات تجلب بيانات حقيقية، وتستخدم DataLoader لدمج عمليات البحث في قاعدة البيانات ومنع مشكلة استعلام N+1، وتضيف اشتراكات لتحديثات لحظية. يعمل الخادم على Strawberry (مكتبة GraphQL لـPython) مع مخزن بيانات في الذاكرة.
 
-يفترض هذا معرفة Python 101 والراحة مع pandas من تحليل البيانات ، لا شيء بعدها. اختياري وغير مُقيَّم؛ انظر [مشاريع واقعية](/ar/مشاريع) للقائمة الكاملة.
+يفترض هذا معرفة Python 101 والراحة مع pandas من تحليل البيانات ، لا شيء بعدها. اختياري وغير مُقيَّم؛ انظر [مشاريع واقعية](/ar/مشاريع/) للقائمة الكاملة.
 
 ## 🎯 ما ستفعله
 
@@ -35,9 +35,9 @@ prerequisites: ["Python 101", "تحليل البيانات"]
 
 **Google Colab وKaggle Notebooks وBinder** تستطيع تشغيل الخادم لاختبار سريع، لكن قد لا يتردد GraphQL Playground في لوحة مخرجات الدفتر. يبدأ الدفتر الخادم على منفذ ويختبره بـ`curl` بدلًا من ذلك.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/graphql-server/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/graphql-server/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fgraphql-server%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/graphql-server/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/graphql-server/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fgraphql-server%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

@@ -20,7 +20,7 @@ prerequisites:
 
 Personne ne sait où va une journée de travail tant qu'on ne l'a pas notée. Ce projet construit un minuscule suivi du temps : démarre une session, travaille, arrête-la, et les minutes atterrissent dans un CSV ; ajoute une entrée manquée à la main, puis tire des rapports quotidiens et hebdomadaires et un résumé des « 3 tâches principales ». C'est uniquement de la bibliothèque standard, dataclasses, `csv` et `datetime`, donc tu apprendras le rythme charger/ajouter/sauvegarder et le vrai calcul d'horodatages, et tu finiras avec un outil pour une réponse à « où va réellement mon temps ? ».
 
-Cela suppose Python 101 et une aisance avec les bases de `datetime`, rien au-delà n'est requis. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets) pour la liste complète et croissante.
+Cela suppose Python 101 et une aisance avec les bases de `datetime`, rien au-delà n'est requis. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets/) pour la liste complète et croissante.
 
 ## 🎯 Ce que tu vas faire
 
@@ -36,9 +36,9 @@ Cela suppose Python 101 et une aisance avec les bases de `datetime`, rien au-del
 
 **Google Colab, Kaggle Notebooks et Binder** exécutent chaque cellule de code parfaitement (bibliothèque standard pure), et le notebook reflète chaque étape avec un exemple seedé. L'honnêteté impose de préciser : le système de fichiers éphémère d'un notebook et son horloge en bac à sable en font un chemin d'essai, le `.csv` de *tes sessions* ne survivra pas, et `datetime.now()` dans un notebook reste une vraie horloge si tu le veux. Utilise les badges pour voir la logique, et passe au `uv` local pour l'outil auquel tu confies ta semaine.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/time-tracker/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/time-tracker/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ftime-tracker%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/time-tracker/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/time-tracker/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ftime-tracker%2Fnotebook.fr.ipynb)
 
 ## Configuration
 
