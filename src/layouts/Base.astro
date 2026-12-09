@@ -225,7 +225,7 @@ const jsonForScript = (value: unknown) => JSON.stringify(value).replace(/</g, '\
     {noindex && <meta name="robots" content="noindex,follow" />}
     {headExtra && <Fragment set:html={headExtra} />}
     <link rel="canonical" href={canonicalURL} />
-    <link rel="icon" href={new URL('favicon.ico', Astro.site)} sizes="32x32" />
+    <link rel="icon" href={`${base}favicon.ico`} sizes="32x32" />
     <link rel="icon" type="image/svg+xml" href="/icons/icon-192.svg" />
     <link rel="apple-touch-icon" href="/icons/icon-192.png" />
     <link rel="alternate" hreflang="en" href={alternateURL(alt.en)} />
