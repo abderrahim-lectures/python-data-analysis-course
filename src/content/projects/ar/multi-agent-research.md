@@ -1,6 +1,7 @@
 ---
 title: "بناء مساعد بحث متعدد الوكلاء"
 description: "تخرّج من بيئة اللعب داخل المتصفح إلى Python حقيقية: ابنِ نظامًا صغيرًا متعدد الوكلاء ، مُخطِّطًا وباحثًا وكاتبًا ، يقسّم سؤال بحث ويركّب تقريرًا حقيقيًا، باستخدام وكلاء deepagents الفرعيين من LangChain ونموذجًا لغويًا من المستوى المجاني."
+difficulty: "advanced"
 ---
 
 
@@ -8,9 +9,9 @@ description: "تخرّج من بيئة اللعب داخل المتصفح إلى
 
 وكيل واحد بمجموعة أدوات وتعليمات نظام واحدة طويلة يعمل جيدًا للمهام الصغيرة، لكنه يبدأ بالضغط بمجرد أن تكتسب مهمة *مراحل* مختلفة فعلًا تستدعي تعليمات مختلفة ، تخطيط ما ستبحث عنه، ثم البحث الفعلي في كل جزء، ثم كتابة كل ذلك. يقسّم هذا المشروع ذلك العمل عبر ثلاثة وكلاء صغار ضيّقي التعليمات بدلًا من وكيل كبير واحد: **مُخطِّط** يحوّل سؤال بحث إلى حفنة من الأسئلة الفرعية، و**باحث** يجيب عن كل سؤال فرعي بمفرده، و**كاتب** يركّب كل شيء في تقرير نهائي واحد ، منسّقين عبر خاصية الوكلاء الفرعيين `deepagents` من LangChain.
 
-يفترض هذا Python بمستوى 101، ويبني مباشرةً على [مشروع وكيل الذكاء الاصطناعي](/ar/مشاريع/ai-agent) ، نفس مكتبة `deepagents`، نفس إعداد API من المستوى المجاني، نفس فكرة نموذج يقرر ماذا يستدعي ومتى، فقط مطبّقة على تفويض مهام فرعية كاملة بدلًا من استدعاء أدوات فردية. إنجاز ذلك المشروع أولًا ليس شرطًا صارمًا، لكنه مسار دخول أكثر سلاسة بكثير من البدء هنا بلا مقدمات.
+يفترض هذا Python بمستوى 101، ويبني مباشرةً على [مشروع وكيل الذكاء الاصطناعي](/ar/مشاريع/ai-agent/) ، نفس مكتبة `deepagents`، نفس إعداد API من المستوى المجاني، نفس فكرة نموذج يقرر ماذا يستدعي ومتى، فقط مطبّقة على تفويض مهام فرعية كاملة بدلًا من استدعاء أدوات فردية. إنجاز ذلك المشروع أولًا ليس شرطًا صارمًا، لكنه مسار دخول أكثر سلاسة بكثير من البدء هنا بلا مقدمات.
 
-هذا اختياري وغير مُقيَّم. راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا اختياري وغير مُقيَّم. راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -28,9 +29,9 @@ description: "تخرّج من بيئة اللعب داخل المتصفح إلى
 
 **Google Colab أو Kaggle Notebooks أو Binder** تعمل أيضًا، لأن لا شيء هنا يحتاج GPU ، كل خطوة مجرد استدعاء API لنموذج لغوي من المستوى المجاني. نسخة دفتر ملاحظات حقيقية وقابلة للتشغيل من هذا المشروع موجودة في المستودع في [`examples/multi-agent-research/notebook.ar.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/multi-agent-research/notebook.ar.ipynb) ، انقر على شارة أدناه لتشغيلها بلا أي إعداد محلي، وبلا حاجة لملف `.env` (يطلب مفتاح API الخاص بك تفاعليًا بـ`getpass` بدلًا من ذلك):
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/multi-agent-research/notebook.ar.ipynb)
-[![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/multi-agent-research/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fmulti-agent-research%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/multi-agent-research/notebook.ar.ipynb)
+[![Open in Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/multi-agent-research/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fmulti-agent-research%2Fnotebook.ar.ipynb)
 
 إنها طريقة أقل دقة لتجربة المشروع مقارنة بمشروع `uv` محلي حقيقي، لكنها قابلة للتشغيل تمامًا لتجربة الفكرة بسرعة.
 

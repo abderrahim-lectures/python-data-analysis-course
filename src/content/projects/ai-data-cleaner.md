@@ -22,7 +22,7 @@ author: abderrahim-adrabi
 
 Every analyst has met the same dataset: duplicate rows, blank cells, a `price` column where one value is `"2.5 USD"` and another is `2.5`, and an order date where some rows say `2024-01-05` and some say `05/01/2024`. These problems hide real signal and crash downstream tools in confusing ways. This project builds a command-line data cleaner that takes a messy CSV, finds those problems automatically, applies the right fix per column, and, the part that makes it trustworthy, records every change it makes into an audit trail you can read like a receipt.
 
-This assumes Python 101 and the Data Analysis module's pandas basics, nothing beyond. It's optional and ungraded; see [Real-World Projects](/projects) for the full, growing list.
+This assumes Python 101 and the Data Analysis module's pandas basics, nothing beyond. It's optional and ungraded; see [Real-World Projects](/projects/) for the full, growing list.
 
 ## 🎯 What you'll do
 
@@ -41,9 +41,9 @@ This assumes Python 101 and the Data Analysis module's pandas basics, nothing be
 
 **Google Colab, Kaggle Notebooks, and Binder are a genuinely good way to run this**, unlike projects that need a local git repo or real filesystem state, a data cleaner only needs a CSV in memory. The notebook below builds a small intentionally-messy DataFrame so every detection and fix runs for real; use a notebook to experiment quickly, then switch to local `uv` when you want to point the tool at actual `.csv` files on your machine.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-data-cleaner/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-data-cleaner/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-data-cleaner%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-data-cleaner/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-data-cleaner/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-data-cleaner%2Fnotebook.ipynb)
 
 ## Setup
 
@@ -525,8 +525,8 @@ A working data-cleaner CLI: it loads a genuinely messy CSV, reports what's wrong
 
 - Turn the `stuck` list into a decision point: a `--strict` flag that *refuses to write output* while any value is unrecoverable, so the pipeline can't ship a file it didn't fully understand.
 - Add full-window whitespace and mixed-encoding handling with the argparse `--encoding` option, and normalize UTF-8 BOM files that pandas silently misreads.
-- Feed the audit trail into the course's [Data Visualization](/projects) module: render a bar chart of issues by column and strategy so a human can approve fills at a glance.
-- Point the pipeline at the API from the [Air Quality Dashboard](/projects/air-quality) project and clean `/api` responses before they hit your charts.
+- Feed the audit trail into the course's [Data Visualization](/projects/) module: render a bar chart of issues by column and strategy so a human can approve fills at a glance.
+- Point the pipeline at the API from the [Air Quality Dashboard](/projects/air-quality/) project and clean `/api` responses before they hit your charts.
 
 ## Share your project with the class
 

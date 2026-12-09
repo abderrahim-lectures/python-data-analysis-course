@@ -19,7 +19,7 @@ learningObjectives:
 
 أسطول من الأجهزة المتصلة كومة متزايدة من المشاكل الصغيرة ما لم يتتبّعها أحد: أجهزة الاستشعار ترسل نبضًا ثم تصمت، و`cam-01` صامت منذ ستة أيام، واثنان من أجهزة `temp-hum` الثلاثة متأخران بإصدار برنامج ثابت، ويجب أن ينبّه مستشعر المرآب عند −5 °C بينما ينبّه البقية عند 28. مدير الأجهزة يحول تلك الحقائق المبعثرة إلى سجل يمكنك فرزه، وحكم صحة لكل جهاز، وقائمة تحديث، وإعداد فعلي لكل جهاز، وتقرير أسطول في شاشة واحدة ، كل ذلك من JSON وقليل من حساب `datetime`، دون أي شبكة.
 
-يفترض هذا ما يعادل بايثون 101 ، قوائم وقواميس وحلقات ودوال ، إضافةً إلى الراحة في فتح الملفات. لا شيء من وحدة تحليل البيانات مطلوب. هذا المشروع اختياري وغير مقيَّم؛ راجع [المشاريع الواقعية](/ar/مشاريع) للقائمة الكاملة المتزايدة.
+يفترض هذا ما يعادل بايثون 101 ، قوائم وقواميس وحلقات ودوال ، إضافةً إلى الراحة في فتح الملفات. لا شيء من وحدة تحليل البيانات مطلوب. هذا المشروع اختياري وغير مقيَّم؛ راجع [المشاريع الواقعية](/ar/مشاريع/) للقائمة الكاملة المتزايدة.
 
 ## 🎯 ما ستفعله
 
@@ -37,9 +37,9 @@ learningObjectives:
 
 **Google Colab وKaggle Notebooks أو Binder** تعمل مع كل خطوة ، يشغّل الدفتر في [`examples/device-manager/notebook.ar.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/device-manager/notebook.ar.ipynb) منطق الأسطول نفسه على سجل الأجهزة الأربعة المرفق في الذاكرة. المفاضلة الصريحة: لا يستطيع الدفتر إبقاء ملف مُحدَّث كما تفعل CLI.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/device-manager/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/device-manager/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fdevice-manager%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/device-manager/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/device-manager/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fdevice-manager%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

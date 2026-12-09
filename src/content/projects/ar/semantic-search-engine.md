@@ -16,7 +16,7 @@ prerequisites: ["python-101/libraries", "numpy-101/arrays", "data-analysis/panda
 
 البحث بالكلمات المفتاحية حرفي: اكتب «محرك سيارة» فيبحث النظام عن هذين الرمزين بالضبط. البحث الدلالي *كسول مع اللغة*: اكتب «مركبة موتور» فيجب أن يجد ما يزال فقرة عن المحركات، لأنه يمثل المعنى بوصفه متجهًا في فضاء عالي الأبعاد تحل فيه الأفكار المتشابهة قريبًا من بعضها. في 2026 تعمل تلك الحيلة على نماذج تحويل صغيرة يمكنك تشغيلها في دفتر ملاحظات، فيتناسب خط الأنابيب كله في يديك: ضمِّن مجموعة مستندات في متجهات كثيفة، واحفظها في مصفوفة NumPy، ثم أجب عن استعلام بلغة طبيعية بحساب أي الفقرات المضمّنة أقرب في مسافة جيب التمام. يبني هذا المشروع ذلك المحرك من النهاية إلى النهاية، ثم يواجه الحد الصادق ، عندما تفشل اللمعة الدلالية ويفوز تطابق كلمة مفتاحية عادي على اسم علم ، ويريك كيف يجرّب هجينٌ أيَّ الأنظمة أنت فيه.
 
-يفترض هذا أساسيات بايثون 101 بالإضافة إلى وحدتي NumPy وpandas في المساق. إنه اختياري وغير مصنّف؛ راجع [المشاريع الواقعية](/ar/مشاريع) للقائمة الكاملة.
+يفترض هذا أساسيات بايثون 101 بالإضافة إلى وحدتي NumPy وpandas في المساق. إنه اختياري وغير مصنّف؛ راجع [المشاريع الواقعية](/ar/مشاريع/) للقائمة الكاملة.
 
 ## 🎯 ما ستفعله
 
@@ -34,9 +34,9 @@ prerequisites: ["python-101/libraries", "numpy-101/arrays", "data-analysis/panda
 
 **يتولى Google Colab وKaggle Notebooks وBinder هذا المشروع أفضل من أي مشروع آخر في المساق** ، يعمل تحويل صغير بسعادة على CPU المجاني في Colab/Kaggle (وأحيانًا CUDA)، والنموذج من صنف `all-MiniLM-L6-v2` ينزّل تلقائيًّا، وحلقة التضمين→البحث كلها تظهر داخليًّا مع المتجهات مرئية. التحفظ الصادق الوحيد: تنزّل الأوزان عند أول تشغيل (بضع مئات ميغابايت)، وإذا كنت دون اتصال فلن يُحمَّل النموذج ، لذا أجزاء *حساب المتجهات الخالص* ما تزال تعمل بـ`numpy` الذي حسبته مسبقًا، لكن خطوة التضمين الحية تحتاج وصولًا شبكيًّا إلى Hugging Face.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/semantic-search-engine/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/semantic-search-engine/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsemantic-search-engine%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/semantic-search-engine/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/semantic-search-engine/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsemantic-search-engine%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

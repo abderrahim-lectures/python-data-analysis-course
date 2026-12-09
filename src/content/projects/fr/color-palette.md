@@ -18,7 +18,7 @@ learningObjectives:
 
 Choisir des couleurs qui vont réellement ensemble fait la différence entre une application à l'allure professionnelle et un cirque à roulettes, et pourtant « harmonieux » est d'habitude un ressenti, pas une formule. Il se trouve que la **roue chromatique** vous donne des règles précises : les couleurs complémentaires sont à 180° l'une de l'autre, les triadiques à 120°, les voisines analogues à 30°. Ce projet construit un outil qui applique ces règles à *n'importe quelle* couleur de base, puis vérifie chaque candidat selon les directives de contraste WCAG pour que vous ne donniez jamais à personne une palette où le texte disparaît dans l'arrière-plan.
 
-Ceci suppose Python 101, variables, boucles, fonctions et `print` de base, rien de l'Analyse de Données n'est nécessaire. C'est facultatif et non noté ; voir [Projets du monde réel](/fr/projets) pour la liste complète et croissante.
+Ceci suppose Python 101, variables, boucles, fonctions et `print` de base, rien de l'Analyse de Données n'est nécessaire. C'est facultatif et non noté ; voir [Projets du monde réel](/fr/projets/) pour la liste complète et croissante.
 
 ## 🎯 Ce que tu vas faire
 
@@ -36,9 +36,9 @@ Ceci suppose Python 101, variables, boucles, fonctions et `print` de base, rien 
 
 **Google Colab, Kaggle Notebooks ou Binder** sont un bon moyen de *jouer* avec les calculs colorimétriques, car ils ne requièrent ni clés API ni GPU, un notebook exécutable se trouve dans [`examples/color-palette/notebook.fr.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/color-palette/notebook.fr.ipynb). Clique sur un badge pour le lancer sans aucune configuration locale :
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/color-palette/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/color-palette/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcolor-palette%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/color-palette/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/color-palette/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcolor-palette%2Fnotebook.fr.ipynb)
 
 Sois honnête sur le compromis, cependant : un notebook exécute la *même* palette d'exemple à chaque fois. La CLI locale est là où tu tapes ta propre couleur de marque et obtiens un vrai rapport en retour.
 

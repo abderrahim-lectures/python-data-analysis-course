@@ -1,14 +1,15 @@
 ---
 title: "Discute avec tes PDF"
 description: "Construis une appli RAG multi-documents sur un dossier de PDF, avec des embeddings locaux, un LLM gratuit, et des citations de numéro de page dans chaque réponse."
+difficulty: "intermediate"
 ---
 
 
 # 📚 Discute avec tes PDF
 
-Le [projet Appli RAG](/fr/projets/rag-notes) discute avec un dossier de notes en texte brut. Ce projet emmène la même idée quelque part de plus utile : un dossier de vrais PDF, rapports, guides, manuels, articles, avec des réponses qui citent exactement de quel document et de quelle page vient un fait, comme le ferait un assistant de recherche. Cela suppose Python 101 ; il aide aussi beaucoup d'avoir déjà construit le projet Appli RAG, puisque celui-ci réutilise toute son architecture et ne change que la façon dont les documents source sont lus et cités, mais ce n'est pas une exigence stricte si tu es à l'aise avec les concepts.
+Le [projet Appli RAG](/fr/projets/rag-notes/) discute avec un dossier de notes en texte brut. Ce projet emmène la même idée quelque part de plus utile : un dossier de vrais PDF, rapports, guides, manuels, articles, avec des réponses qui citent exactement de quel document et de quelle page vient un fait, comme le ferait un assistant de recherche. Cela suppose Python 101 ; il aide aussi beaucoup d'avoir déjà construit le projet Appli RAG, puisque celui-ci réutilise toute son architecture et ne change que la façon dont les documents source sont lus et cités, mais ce n'est pas une exigence stricte si tu es à l'aise avec les concepts.
 
-C'est optionnel et non noté. Voir [Projets du monde réel](/fr/projets) pour la liste complète et croissante.
+C'est optionnel et non noté. Voir [Projets du monde réel](/fr/projets/) pour la liste complète et croissante.
 
 ## 🎯 Ce que tu vas faire
 
@@ -25,9 +26,9 @@ C'est optionnel et non noté. Voir [Projets du monde réel](/fr/projets) pour la
 
 **Google Colab, Kaggle Notebooks, ou Binder** fonctionnent aussi, puisque ce projet n'a pas besoin de GPU, une version notebook réelle et exécutable du pipeline de ce projet (le même découpage de PDF, embedding local, et génération de réponses citées que les étapes ci-dessous) vit dans [`examples/chat-with-pdfs/notebook.fr.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/chat-with-pdfs/notebook.fr.ipynb). Clique sur un badge pour le lancer directement, sans aucune installation locale :
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/chat-with-pdfs/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/chat-with-pdfs/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fchat-with-pdfs%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/chat-with-pdfs/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/chat-with-pdfs/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fchat-with-pdfs%2Fnotebook.fr.ipynb)
 
 Sois honnête avec toi-même sur le compromis, cependant : c'est une façon de moindre fidélité de vivre le projet qu'un vrai projet `uv` local, pas de fichiers séparés, pas de vraie structure de projet, juste des cellules dans un notebook. Traite-le comme une façon rapide d'expérimenter, pas le chemin principal.
 
@@ -90,7 +91,7 @@ Quel que soit celui que tu choisis, le processus est le même :
 GITHUB_TOKEN=ta-clé-ici
 ```
 
-`python-dotenv` (installé ci-dessus) lit ce fichier vers `os.environ` automatiquement, le même pattern utilisé dans le [projet Appli RAG](/fr/projets/rag-notes) et le [projet Agent IA](/fr/projets/ai-agent) si tu as fait l'un ou l'autre, GitHub Models expose justement une API compatible OpenAI, donc la simple bibliothèque cliente `openai` fonctionne pour cela sans paquet supplémentaire :
+`python-dotenv` (installé ci-dessus) lit ce fichier vers `os.environ` automatiquement, le même pattern utilisé dans le [projet Appli RAG](/fr/projets/rag-notes/) et le [projet Agent IA](/fr/projets/ai-agent/) si tu as fait l'un ou l'autre, GitHub Models expose justement une API compatible OpenAI, donc la simple bibliothèque cliente `openai` fonctionne pour cela sans paquet supplémentaire :
 
 ```bash
 uv add openai
@@ -484,7 +485,7 @@ Exécutez le code ci-dessous et confirmez qu'il fonctionne.
 uv run python ask.py "How many days of paid time off do employees get?"
 ```
 :::tip[Tu utilises un fournisseur différent ?]
-Remplace le bloc `OpenAI(...)` par le client propre de ton fournisseur, en suivant le même pattern que le [projet Appli RAG](/fr/projets/rag-notes) et le [projet Agent IA](/fr/projets/ai-agent), par ex. le paquet `google-genai` de Google pour Gemini, ou le client propre de `groq` pour Groq. Cerebras et OpenRouter sont aussi compatibles OpenAI, donc le paquet `openai` fonctionne pour eux aussi, juste avec une `base_url` différente.
+Remplace le bloc `OpenAI(...)` par le client propre de ton fournisseur, en suivant le même pattern que le [projet Appli RAG](/fr/projets/rag-notes/) et le [projet Agent IA](/fr/projets/ai-agent/), par ex. le paquet `google-genai` de Google pour Gemini, ou le client propre de `groq` pour Groq. Cerebras et OpenRouter sont aussi compatibles OpenAI, donc le paquet `openai` fonctionne pour eux aussi, juste avec une `base_url` différente.
 :::
 
 **🎯 Résultat attendu :**
@@ -589,7 +590,7 @@ Consultez la section ⚠️ Pièges courants pour les problèmes habituels.
 - **Fragments trop grands ou trop petits.** Même compromis que le projet Appli RAG : trop grand et la récupération devient floue, trop petit et un fragment perd le contexte environnant dont le modèle a besoin pour bien répondre. Si les réponses semblent bizarres, essaie un `TARGET_CHUNK_SIZE` différent et relance `build_index.py`.
 - **Oublier de reconstruire l'index après avoir modifié `pdfs/`.** `build_index.py` ne tourne que quand tu l'exécutes, ajoute, supprime, ou édite un PDF, et `retrieve()` ne reflétera pas le changement avant que tu relances `uv run python build_index.py`.
 - **Faire confiance à une citation sans la vérifier.** Le prompt *demande* au modèle de ne citer que ce qui est réellement dans le contexte récupéré, et en pratique il le fait de manière fiable, mais rien ici ne le garantit mathématiquement. Vérifie quelques citations par échantillonnage contre les vraies pages du PDF, surtout avant de compter dessus pour quelque chose qui importe.
-- **Limites de débit sur le niveau LLM gratuit.** L'extraction, le découpage, l'embedding et la récupération sont tous locaux et illimités ; seul l'appel LLM de `ask()` compte contre le quota de niveau gratuit de ton fournisseur. Une erreur 429 là-bas est le fournisseur qui te dit de ralentir, pas un bug, voir le [projet Agent IA](/fr/projets/ai-agent) pour le même pattern et une approche de nouvelle tentative que tu peux copier.
+- **Limites de débit sur le niveau LLM gratuit.** L'extraction, le découpage, l'embedding et la récupération sont tous locaux et illimités ; seul l'appel LLM de `ask()` compte contre le quota de niveau gratuit de ton fournisseur. Une erreur 429 là-bas est le fournisseur qui te dit de ralentir, pas un bug, voir le [projet Agent IA](/fr/projets/ai-agent/) pour le même pattern et une approche de nouvelle tentative que tu peux copier.
 
 ## Ce que tu viens de construire
 

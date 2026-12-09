@@ -21,7 +21,7 @@ learningObjectives:
 
 تبدو الحركة سحرًا لأن كل إطار بسيط; السحر هو *الرياضيات الكواليسية* التي تصل إطارًا بإطار. يبني هذا المشروع تلك الكواليس في Python نقي: تخفيف `smoothstep` بين رقمين, وكائنات تحمل سرعة وترتد عن جدران لوحة 30×10, ومحرك بخطوة زمنية ثابتة يخطو المشهد كله لكل إطار, ومسارات بإطارات رئيسية باستقراء ميسّر, وإطارات مُصدَّرة كملفات نصية يمكنك إعادتها. يعمل المحرك حتميًا ، نفس النقاط تهبط في نفس الخلايا كل مرة ، فتستطيع التحقق من كل ادعاء في هذا الدليل قبل أن تجعل النقاط ترقص. إنه محرك نصّي أولًا: «الفيديو» كومة إطارات `.txt` يمكنك لصقها في أي مكان.
 
-هذا يفترض صفوفًا وطرائق زائد حسابًا أساسيًا بعوامات. مشروع اختياري وغير مُقيَّم ، راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض صفوفًا وطرائق زائد حسابًا أساسيًا بعوامات. مشروع اختياري وغير مُقيَّم ، راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -37,9 +37,9 @@ learningObjectives:
 
 **Google Colab وKaggle Notebooks وBinder** تشغّل كل خطوة دون تعديل ، اللوحة والتخفيف رياضيات وسلاسل فقط, لا استدعاءات خاصة بالمنصة, ودفتر خلية-خلية يلائم التصميم إطار-بإطار جيدًا.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/animation-engine/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/animation-engine/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fanimation-engine%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/animation-engine/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/animation-engine/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fanimation-engine%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

@@ -21,7 +21,7 @@ learningObjectives:
 
 Editar imágenes a mano en un programa de pintura está bien para una foto; colapsa cuando necesitas la misma corrección, aclarar, recortar, agregar un borde, en cien fotos que llegan según un horario. Este proyecto construye lo que un humano no puede hacer: un editor de imágenes en Python que lee una instrucción en inglés llano como `crop to 400x300 and brighten 25%`, la aplica a cualquier imagen y puede deshacer su propio trabajo. Pillow hace la cirugía de píxeles; el pipeline hace el criterio, la pila de deshacer y el procesamiento por lotes.
 
-Esto asume Python 101 y comodidad ejecutando librerías de terceros, no se requiere nada de Análisis de Datos. Es opcional y no calificado; consulta [Proyectos del mundo real](/es/proyectos) para la lista completa y creciente.
+Esto asume Python 101 y comodidad ejecutando librerías de terceros, no se requiere nada de Análisis de Datos. Es opcional y no calificado; consulta [Proyectos del mundo real](/es/proyectos/) para la lista completa y creciente.
 
 ## 🎯 Lo que harás
 
@@ -39,9 +39,9 @@ Esto asume Python 101 y comodidad ejecutando librerías de terceros, no se requi
 
 **Google Colab, Kaggle Notebooks y Binder son una forma decente de *probar* el pipeline central.** Pillow está preinstalado en Colab y Kaggle, y el notebook de abajo genera su propia imagen de muestra para que cada paso se ejecute de verdad. La advertencia honesta: subir tus *propias* fotos a un notebook es más fricción que apuntar el CLI a una carpeta local, así que trata el camino del notebook como el arenero y el `uv` local como el flujo de trabajo real.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-image-editor/notebook.es.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-image-editor/notebook.es.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-image-editor%2Fnotebook.es.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-image-editor/notebook.es.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-image-editor/notebook.es.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-image-editor%2Fnotebook.es.ipynb)
 
 ## Configuración
 
@@ -475,7 +475,7 @@ Un editor de imágenes completo conducido por instrucciones: carga e inspecciona
 ## A dónde ir desde aquí
 
 - Extiende la tabla `OPS` con `grayscale`, `blur` y `flip` como nuevas funciones puras, agregar una operación ahora cuesta una función de cinco líneas y una entrada de dict, nunca una rama `if` nueva.
-- Cambia el parser de regex por una llamada a un LLM de nivel gratuito (consulta el proyecto [Revisor de Código Agéntico](/projects/agentic-code-reviewer) para la tabla de proveedores) para que instrucciones como "haz que se vea vintage" se traduzcan en llamadas `OPS` parametrizadas.
+- Cambia el parser de regex por una llamada a un LLM de nivel gratuito (consulta el proyecto [Revisor de Código Agéntico](/projects/agentic-code-reviewer/) para la tabla de proveedores) para que instrucciones como "haz que se vea vintage" se traduzcan en llamadas `OPS` parametrizadas.
 - Agrega *comparación* de imágenes al manifiesto: registra el hash perceptual de cada salida y luego marca ejecuciones por lotes donde fuentes similares produjeron resultados disímiles.
 - Persiste la pila de deshacer en disco como un archivo de historial de ediciones por imagen, para que `Retoucher` sobreviva a un reinicio, el primer paso hacia un editor no destructivo real.
 

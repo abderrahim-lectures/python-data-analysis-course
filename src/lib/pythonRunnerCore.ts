@@ -340,6 +340,20 @@ export async function runCellCode(code: string, rt: CellRuntime): Promise<boolea
       otherCellSources: rt.otherCellSources,
       code,
       loadDatasetFirstHint: m.cell_load_dataset_first(),
+      // The exception patterns are CPython's English text; only the hint is
+      // translated. Absent keys fall back to the English map.
+      hints: {
+        syntax: m.friendly_error_syntax(),
+        concat: m.friendly_error_concat(),
+        name: m.friendly_error_name(),
+        indent: m.friendly_error_indent(),
+        indent_block: m.friendly_error_indent_block(),
+        zero_division: m.friendly_error_zero_division(),
+        int_literal: m.friendly_error_int_literal(),
+        module: m.friendly_error_module(),
+        eof: m.friendly_error_eof(),
+        file: m.friendly_error_file(),
+      },
     });
     // Show what the engine actually raised *and* the beginner hint: replacing
     // the raw message hides the error a lesson may be teaching.

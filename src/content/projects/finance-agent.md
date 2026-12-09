@@ -7,9 +7,9 @@ author: abderrahim-adrabi
 
 # 🐼 Build a Personal Finance Agent
 
-This project assumes you're comfortable with Python 101, and it leans on ideas from two other Real-World Projects without strictly requiring either: pandas data-cleaning at roughly the level of [Train Your First Machine Learning Model](/projects/ml-classifier) (loading a CSV, handling messy columns), and the tool-calling agent pattern from [Build an AI Agent](/projects/ai-agent) (a language model that decides to call your Python functions instead of just replying with text). Having seen either helps, but the steps below re-explain what they need as they go.
+This project assumes you're comfortable with Python 101, and it leans on ideas from two other Real-World Projects without strictly requiring either: pandas data-cleaning at roughly the level of [Train Your First Machine Learning Model](/projects/ml-classifier/) (loading a CSV, handling messy columns), and the tool-calling agent pattern from [Build an AI Agent](/projects/ai-agent/) (a language model that decides to call your Python functions instead of just replying with text). Having seen either helps, but the steps below re-explain what they need as they go.
 
-This is optional and ungraded, a good fit once you've finished Python 101. See [Real-World Projects](/projects) for the full, growing list.
+This is optional and ungraded, a good fit once you've finished Python 101. See [Real-World Projects](/projects/) for the full, growing list.
 
 ## 🎯 What you'll do
 
@@ -26,9 +26,9 @@ This is optional and ungraded, a good fit once you've finished Python 101. See [
 
 **Google Colab, Kaggle Notebooks, or Binder** also work, this project needs no GPU, just pandas and one LLM API call per ambiguous transaction. A real, runnable notebook version (the same pipeline as the steps below, working on the same synthetic sample CSV) lives at [`examples/finance-agent/notebook.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/finance-agent/notebook.ipynb). Click a badge to launch it directly, no local install at all:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/finance-agent/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/finance-agent/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ffinance-agent%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/finance-agent/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/finance-agent/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ffinance-agent%2Fnotebook.ipynb)
 
 Be honest with yourself about the tradeoff, though: this is a lower-fidelity way to experience the project than a real local `uv` project, no separate files, no real project structure, just cells in a notebook. Treat it as a quick way to experiment, not the primary path.
 
@@ -178,7 +178,7 @@ If you kept adding keywords forever, could you eventually cover every possible b
 
 ## Step 3: Build an LLM agent tool that categorizes ambiguous transactions
 
-This is the same tool-calling shape from [Build an AI Agent](/projects/ai-agent): a Python function with a docstring, handed to `create_deep_agent`, which the model decides to call on its own.
+This is the same tool-calling shape from [Build an AI Agent](/projects/ai-agent/): a Python function with a docstring, handed to `create_deep_agent`, which the model decides to call on its own.
 
 ### 3.1 Build the categorize tool and the agent
 

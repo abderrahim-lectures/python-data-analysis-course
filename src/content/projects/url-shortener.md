@@ -21,7 +21,7 @@ author: abderrahim-adrabi
 
 Every link you share in a chat is a short string that hides a longer one, and a redirect that tells whoever owns it exactly how often, from where, and on which day it gets clicked. This project builds that service end to end: base62 short codes stored in SQLite, a click recorded on every redirect, analytics you can query, and finally a real FastAPI layer so you can `curl` your own shortener. It's a small but complete database-backed API, the shape behind many production services.
 
-This assumes Python 101 and a light touch with REST APIs and `curl`, nothing from Data Analysis is required. It's optional and ungraded; see [Real-World Projects](/projects) for the full, growing list.
+This assumes Python 101 and a light touch with REST APIs and `curl`, nothing from Data Analysis is required. It's optional and ungraded; see [Real-World Projects](/projects/) for the full, growing list.
 
 ## 🎯 What you'll do
 
@@ -37,9 +37,9 @@ This assumes Python 101 and a light touch with REST APIs and `curl`, nothing fro
 
 **Google Colab, Kaggle Notebooks, and Binder** run the whole engine (SQLite lives happily in a notebook, and the example notebook even exercises the API through FastAPI's `TestClient` without binding a port). The honest caveat: a notebook is a try-it path for the *service* part, you won't leave a long-running server running there, and the SQLite file is ephemeral. Use the badges for the engine + test-client experience, and run `uvicorn` locally when you want the real thing.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/url-shortener/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/url-shortener/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Furl-shortener%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/url-shortener/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/url-shortener/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Furl-shortener%2Fnotebook.ipynb)
 
 ## Setup
 

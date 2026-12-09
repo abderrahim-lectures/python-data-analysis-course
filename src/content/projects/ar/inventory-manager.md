@@ -17,7 +17,7 @@ prerequisites: ["Python 101", "Data Analysis"]
 
 كل مستودع، وكل متجر بيع بالتجزئة، وكل بائع تجارة إلكترونية يواجه المشكلة نفسها: معرفة ما هو متوفر في المخزون، وما ينفد، وأين يوجد كل شيء. يبني هذا المشروع نظامًا لإدارة المخزون في Python مع قاعدة بيانات SQLite: تتتبع مستويات المخزون عبر مستودعات متعددة، وتحاكي مسح الباركود لتحديثات سريعة، وتحصل على تنبيهات عندما تصل العناصر إلى عتبة إعادة الطلب، وتنقل المخزون بين المواقع، وتتنبأ بالاحتياجات المستقبلية من البيانات التاريخية. يعمل النظام كأداة CLI، لكن البنية هي نفسها التي تشغّل منصات مخزون حقيقية.
 
-هذا يفترض إنهاء Python 101 وإلمامًا أساسيًا بـ pandas من تحليل البيانات ، لا شيء أبعد من ذلك. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة.
+هذا يفترض إنهاء Python 101 وإلمامًا أساسيًا بـ pandas من تحليل البيانات ، لا شيء أبعد من ذلك. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة.
 
 ## 🎯 ما ستفعله
 
@@ -34,9 +34,9 @@ prerequisites: ["Python 101", "Data Analysis"]
 
 **Google Colab وKaggle Notebooks وBinder** تصلح لتجربة الأداة. ينشئ الدفتر قاعدة بيانات في الذاكرة ويستخدم بيانات عينات.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/inventory-manager/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/inventory-manager/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Finventory-manager%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/inventory-manager/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/inventory-manager/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Finventory-manager%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

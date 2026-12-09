@@ -1,0 +1,42 @@
+---
+// Contact page, shared by all four locales (each /contact|contacto|تواصل route
+// is a thin wrapper). There is no email address on this page at all: the
+// call-to-action is a Google Form link, so spam scrapers parsing the static
+// markup find nothing to harvest. The form itself is the sink — it can
+// receive junk submissions like any public form, but it exposes no mailbox.
+import Base from '../layouts/Base.astro';
+import {m} from '../paraglide/messages.js';
+import {navWordAlternates, type Locale} from '../lib/routeSegments';
+
+interface Props {
+  locale: Locale;
+}
+const {locale} = Astro.props;
+const dir = locale === 'ar' ? 'rtl' : 'ltr';
+const alternates = navWordAlternates('contact');
+---
+
+<Base title={m.contact_title()} description={m.contact_description()} lang={locale} dir={dir} alternates={alternates}>
+  <section class="container contact">
+    <h1>{m.contact_heading()}</h1>
+    <p class="contact__intro">{m.contact_intro()}</p>
+    <p class="contact__line">
+      <a class="contact__cta" href="https://forms.gle/y3MRAVx9WhuBaMxT8" target="_blank" rel="noopener noreferrer">{m.contact_cta()}</a>
+    </p>
+    <p class="contact__note">{m.contact_note()}</p>
+  </section>
+</Base>
+
+<style>
+  .contact { padding-block: 2.5rem 3rem; max-width: 70ch; }
+  .contact h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); margin: 0 0 .4rem; }
+  .contact__intro { color: var(--ink-soft); margin: 0 0 1.5rem; line-height: 1.7; }
+  .contact__cta {
+    display: inline-block; font-weight: 700; font-size: 1.05rem;
+    color: var(--accent-contrast); text-decoration: none;
+    background: var(--accent); border-radius: var(--radius-lg);
+    padding: .75rem 1.4rem; box-shadow: var(--shadow-sm);
+  }
+  .contact__cta:hover { text-decoration: underline; transform: translateY(-1px); }
+  .contact__note { color: var(--ink-soft); font-size: .85rem; margin: 1.5rem 0 0; }
+</style>

@@ -18,7 +18,7 @@ author: abderrahim-adrabi
 
 Typography is the most visible design decision on any web page, and pairing two fonts well, one for headings, one for body text, is a skill backed by a small number of concrete rules: contrast in category (serif vs. sans-serif) and contrast in weight (bold heading, regular body). This project builds a tool that applies those rules mechanically: it scans the font files actually installed on your system, classifies each one, scores every possible pair, ranks the best, renders a preview image showing the pairing, and exports a production-ready CSS `font-family` stack with cross-platform fallbacks.
 
-This assumes Python 101 and a basic familiarity with PIL/Pillow, nothing from Data Analysis is required. It's optional and ungraded; see [Real-World Projects](/projects) for the full, growing list.
+This assumes Python 101 and a basic familiarity with PIL/Pillow, nothing from Data Analysis is required. It's optional and ungraded; see [Real-World Projects](/projects/) for the full, growing list.
 
 ## 🎯 What you'll do
 
@@ -36,9 +36,9 @@ This assumes Python 101 and a basic familiarity with PIL/Pillow, nothing from Da
 
 **Google Colab and Kaggle Notebooks** are a genuine way to run this, a notebook has a small set of fonts bundled with its Linux image. The honest caveat is that the font scan will return fewer results than a desktop with a full DE installed, which is actually *useful*: it lets you see how the tool behaves when fonts are sparse, and the preview/render step still works with whatever is available. The notebook below uses the notebook's own system fonts so every piece of the tool runs on real files. Use it to see the pipeline work end to end; switch to local `uv` or a Codespace once you want a richer scan.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/font-scanner/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/font-scanner/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ffont-scanner%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/font-scanner/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/font-scanner/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ffont-scanner%2Fnotebook.ipynb)
 
 ## Setup
 

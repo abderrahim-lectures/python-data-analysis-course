@@ -12,6 +12,7 @@ const PKG = JSON.parse(readFileSync('package.json', 'utf8')) as {
   scripts: Record<string, string>;
   engines?: {node?: string};
   dependencies?: Record<string, string>;
+  devDependencies?: Record<string, string>;
 };
 
 describe('the browser suites run in CI, not just locally', () => {
@@ -46,13 +47,23 @@ describe('prefetch does not punish keyboard users', () => {
 });
 
 describe('the payload is not paid for on pages that do not use it', () => {
-  test('supabase-js is not a dependency any more', () => {
-    // It was 57 KB gzip on all 1,426 pages for three REST calls.
+  test('the Supabase telemetry stack is fully removed', () => {
+    // Anonymous page-view logging, the learner bar and anonymous auth were
+    // retired in favour of GTM-only analytics. What was
+    // "supabase-js is not a dependency any more" is now the whole stack:
+    // no client lib, no REST components, no migrations, no env vars.
     expect(PKG.dependencies?.['@supabase/supabase-js']).toBeUndefined();
-    // The module's comments explain the removal, so match an import statement
-    // rather than any mention of the package name.
-    const auth = readFileSync('src/lib/supabaseAuth.ts', 'utf8');
-    expect(auth).not.toMatch(/^import .*@supabase\/supabase-js/m);
+    expect(PKG.devDependencies?.['@supabase/supabase-js']).toBeUndefined();
+    for (const gone of [
+      'src/lib/supabaseAuth.ts',
+      'src/components/PageViews.astro',
+      'src/components/LearnerActivity.astro',
+      'supabase',
+    ]) {
+      expect(existsSync(gone), `${gone} still present`).toBe(false);
+    }
+    expect(BASE.toLowerCase()).not.toContain('supabase');
+    expect(WORKFLOW).not.toContain('PUBLIC_SUPABASE');
   });
 
   test('the KaTeX stylesheet is emitted from a flag, not imported unconditionally', () => {

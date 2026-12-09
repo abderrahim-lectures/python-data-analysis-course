@@ -1,30 +1,31 @@
 import {describe, expect, test} from 'vitest';
 import {readFileSync} from 'node:fs';
 
-// Analytics has three independent failure modes, all of which were live at
-// once and none of which produced an error anywhere:
-//   1. The measurement ID was never configured. Base.astro renders the gtag
-//      block only when PUBLIC_GA_ID is set, and it was absent from .env and
-//      from the deploy workflow, so the whole feature was dead code in
-//      production while reading correctly in review.
-//   2. GA4 beacons to region1.google-analytics.com as well as
-//      www.google-analytics.com; the CSP allow-listed only the second.
-//   3. The site is an Astro ClientRouter app, so GA's automatic page_view
-//      covered the first document load only.
+// Analytics used to be a GA4 gtag.js tag wired to PUBLIC_GA_ID. It shipped
+// dead for a long time (the variable was never set in CI), then lived on as
+// consent-gated gtag.js. It is now a consent-gated Google Tag Manager
+// container (GTM-WL9WVGRS) hardcoded in the layout: container IDs are public
+// by design, so there is no variable to forget and no deploy-time wiring to
+// silently lose again.
 const BASE = readFileSync('src/layouts/Base.astro', 'utf8');
 const WORKFLOW = readFileSync('.github/workflows/deploy.yml', 'utf8');
 
 describe('analytics is wired end to end', () => {
-  test('the deploy build passes PUBLIC_GA_ID through', () => {
-    expect(WORKFLOW).toContain('PUBLIC_GA_ID');
-    expect(WORKFLOW).toMatch(/PUBLIC_GA_ID:\s*\$\{\{\s*vars\.PUBLIC_GA_ID\s*\}\}/);
+  test('the layout loads the GTM container', () => {
+    expect(BASE).toContain("'https://www.googletagmanager.com/gtm.js?id='");
+    expect(BASE).toContain("var ID = 'GTM-WL9WVGRS'");
+    expect(BASE).toContain("'js', new Date()");
   });
 
-  test('the layout only ships gtag when the id is present', () => {
-    expect(BASE).toContain('import.meta.env.PUBLIC_GA_ID &&');
+  test('no analytics env vars are required anywhere', () => {
+    // GTM-WL9WVGRS is baked into the layout; GA4 and Supabase are gone.
+    expect(WORKFLOW).not.toContain('PUBLIC_GA_ID');
+    expect(WORKFLOW).not.toContain('PUBLIC_SUPABASE');
+    expect(BASE).not.toContain('PUBLIC_GA_ID');
+    expect(BASE).not.toContain('PUBLIC_SUPABASE');
   });
 
-  test('the CSP allows every host GA4 talks to', () => {
+  test('the CSP allows every host GTM/GA4 talks to', () => {
     const csp = /content=\{`([^`]*Content-Security-Policy|default-src[^`]*)`\}/.exec(BASE)?.[1] ?? BASE;
     const connect = /connect-src ([^;]*)/.exec(BASE)?.[1] ?? '';
     expect(connect).toContain('*.google-analytics.com');
@@ -32,31 +33,45 @@ describe('analytics is wired end to end', () => {
     expect(connect).toContain('googletagmanager.com');
     expect(csp.length).toBeGreaterThan(0);
   });
+
+  test('the CSP does not allow data: scripts', () => {
+    // A hash list cannot govern an injected `<script src="data:...">`; the
+    // data: scheme source would let it run. The ClientRouter's data:
+    // placeholder is rewritten to a same-origin empty module postbuild
+    // (scripts/harden-csp.mjs).
+    const scriptSrc = /script-src ([^;]*)/.exec(BASE)?.[1] ?? '';
+    expect(scriptSrc).not.toContain('data:');
+  });
+
+  test('the CSP no longer allows Supabase', () => {
+    expect(BASE).not.toContain('supabase.co');
+  });
 });
 
-describe('pageviews survive soft navigation without double-counting', () => {
-  test('automatic page_view is disabled in favour of an explicit one', () => {
-    // With automatic page_view on, the explicit event double-counts the first
-    // load; with it off and no explicit event, nothing is counted at all.
-    expect(BASE).toContain('send_page_view: false');
-    expect(BASE).toContain("'event', 'page_view'");
+describe('the container owns page views; the site only reports errors', () => {
+  test('no manual page_view is pushed', () => {
+    // The deployed GTM container's enhanced measurement already sends one
+    // page_view per hard load and per ClientRouter history change; a second,
+    // manual push double-counted every view.
+    expect(BASE).not.toContain("'event', 'page_view'");
   });
 
-  test('soft navigations are tracked', () => {
-    expect(BASE).toContain("addEventListener('astro:page-load', track)");
+  test('the container still loads after consent on every page', () => {
+    expect(BASE).toContain('function maybeLoad()');
+    expect(BASE).toContain("addEventListener('astro:page-load', maybeLoad)");
   });
 
-  test('the URL guard prevents the initial page being counted twice', () => {
-    // The router fires astro:page-load for the first page too.
-    expect(BASE).toContain('if (url === lastUrl) return;');
+  test('the loader is idempotent so gtm.js is appended once', () => {
+    expect(BASE).toContain('if (window.__pydaGtm) return;');
   });
 
-  test('the loader is idempotent so gtag.js is appended once', () => {
-    expect(BASE).toContain('if (window.__pydaGtag) return;');
-  });
-
-  test('consent is checked on every track, not only at load', () => {
+  test('consent is checked on every load attempt', () => {
     expect(BASE).toMatch(/function consented\(\)[\s\S]*pda:analytics-consent/);
-    expect(BASE).toContain("if (!consented()) return;");
+    expect(BASE).toContain('if (!consented()) return;');
+  });
+
+  test('client errors and CSP violations are still reported', () => {
+    expect(BASE).toContain("'event', 'exception'");
+    expect(BASE).toContain('securitypolicyviolation');
   });
 });

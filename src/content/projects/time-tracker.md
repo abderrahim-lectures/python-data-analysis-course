@@ -21,7 +21,7 @@ author: abderrahim-adrabi
 
 Nobody knows where a workday goes until they record it. This project builds a tiny time tracker: start a session, work, stop it, and the minutes land in a CSV; add a missed entry by hand, then pull daily and weekly reports and a "top 3 tasks" summary. It's standard-library only, dataclasses, `csv`, and `datetime`, so you'll learn the load/append/save rhythm and real timestamp math, and end up with a tool for an answer to "where does my time actually go?"
 
-This assumes Python 101 and comfort with `datetime` basics, nothing beyond that is required. It's optional and ungraded; see [Real-World Projects](/projects) for the full, growing list.
+This assumes Python 101 and comfort with `datetime` basics, nothing beyond that is required. It's optional and ungraded; see [Real-World Projects](/projects/) for the full, growing list.
 
 ## 🎯 What you'll do
 
@@ -37,9 +37,9 @@ This assumes Python 101 and comfort with `datetime` basics, nothing beyond that 
 
 **Google Colab, Kaggle Notebooks, and Binder** run every code cell just fine (pure standard library), and the notebook mirrors each step with a seeded example. The honest caveat: a notebook's ephemeral filesystem and sandboxed clock make it a try-it path, the `.csv` of *your sessions* won't survive, and `datetime.now()` in a notebook is still a real clock if you want it. Use the badges to see the logic, and switch to local `uv` for the tool you trust with your week.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/time-tracker/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/time-tracker/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ftime-tracker%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/time-tracker/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/time-tracker/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ftime-tracker%2Fnotebook.ipynb)
 
 ## Setup
 

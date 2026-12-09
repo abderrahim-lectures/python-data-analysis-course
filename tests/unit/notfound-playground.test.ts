@@ -67,7 +67,7 @@ describe('notFoundPlayground', () => {
     expect(f.pgCode.textContent).toBe('decoded:ABC123');
     expect(f.dispatched).toContain('input');
     expect(f.h1.textContent).toBe('PG');
-    expect(f.pgBack.getAttribute('href')).toBe('/learn');
+    expect(f.pgBack.getAttribute('href')).toBe('/learn/');
     expect(f.pgBack.hasAttribute('hidden')).toBe(false);
   });
 
@@ -85,12 +85,12 @@ describe('notFoundPlayground', () => {
     const f = await loadPage('/es/playground/ABC123', '', undefined, 'es');
     expect(decodeShareCode).toHaveBeenCalledWith('ABC123');
     expect(f.pgSection.hasAttribute('hidden')).toBe(false);
-    expect(f.pgBack.getAttribute('href')).toBe('/es/aprender');
+    expect(f.pgBack.getAttribute('href')).toBe('/es/aprender/');
   });
 
   test('the locale fallback link follows the locale table', async () => {
     const f = await loadPage('/fr/playground/ABC123', '', undefined, 'fr');
-    expect(f.pgBack.getAttribute('href')).toBe('/fr/apprendre');
+    expect(f.pgBack.getAttribute('href')).toBe('/fr/apprendre/');
   });
 
   test('non-playground paths leave the 404 alone', async () => {

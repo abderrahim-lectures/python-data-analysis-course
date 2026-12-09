@@ -21,12 +21,12 @@ learningObjectives:
 
 Les nombres enfouis dans des tableaux sont difficiles à exploiter. Les graphiques font ressortir immédiatement les motifs, les valeurs aberrantes et les tendances. Ce projet vous mène des graphiques de base avec matplotlib aux visuels statistiques de seaborn, puis aux tableaux de bord interactifs de plotly, en bâtissant une boîte à outils réutilisable sur n'importe quel jeu de données rencontré.
 
-C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets) pour la liste complète.
+C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets/) pour la liste complète.
 
 - **Exécutez-le dans le navigateur.** Un compagnon notebook interactif est prêt, ouvrez-le dans Colab, Kaggle ou Binder et suivez les étapes dans l'ordre.
-  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-visualization/notebook.fr.ipynb)
-  [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-visualization/notebook.fr.ipynb)
-  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fdata-visualization%2Fnotebook.fr.ipynb)
+  [![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-visualization/notebook.fr.ipynb)
+  [![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-visualization/notebook.fr.ipynb)
+  [![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fdata-visualization%2Fnotebook.fr.ipynb)
 
 ## Ce que vous ferez
 

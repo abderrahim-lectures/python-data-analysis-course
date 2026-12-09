@@ -1,6 +1,7 @@
 ---
 title: "حوّل قاعدة كود إلى رسم بياني معرفي"
 description: "تخرّج من بيئة البرمجة في المتصفح إلى Python فعلي: حلّل ملفات Python لقاعدة كود حقيقية بوحدة ast، وابنِ رسمًا بيانيًا لبنيتها بـnetworkx، وتصوّره واستعلمه ، بلا مفتاح API، بلا وصول للشبكة."
+difficulty: "intermediate"
 ---
 
 
@@ -8,7 +9,7 @@ description: "تخرّج من بيئة البرمجة في المتصفح إلى
 
 كل مشروع آخر في هذا القسم يلجأ في النهاية إلى مفتاح API، أو تسجيل مستوى مجاني، أو موقع ويب حي. هذا المشروع لا يحتاج أيًّا من ذلك. ستكتب أداة تقرأ كود Python المصدري بنفس الطريقة التي يقرأها بها المُفسِّر نفسه ، بتحليله إلى **AST** (شجرة بنية مجردة) باستخدام وحدة `ast` المدمجة في المكتبة القياسية ، ثم تحوّل ما تجده إلى **رسم بياني (graph)**: الملفات والدوال والفئات كعُقَد، وعلاقات "يستورد"/"يستدعي"/"مُعرَّف في" كأضلاع. هذا مثال حقيقي وعملي على بنية بيانات من وقت مبكر جدًا في الدورة تظهر في أداة مفيدة فعلًا، لا تمرين صفي: الرسم البياني هو فقط عُقَد وأضلاع، وتبيّن أن بنية قاعدة الكود نفسها هي بالفعل واحد منها.
 
-هذا يفترض Python 101 وارتياحًا مع الدوال والاستيرادات ، لا يُشترط أي شيء من تحليل البيانات، ولا شيء هنا يستدعي أي نموذج ذكاء اصطناعي أو خدمة ويب. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض Python 101 وارتياحًا مع الدوال والاستيرادات ، لا يُشترط أي شيء من تحليل البيانات، ولا شيء هنا يستدعي أي نموذج ذكاء اصطناعي أو خدمة ويب. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -27,9 +28,9 @@ description: "تخرّج من بيئة البرمجة في المتصفح إلى
 
 **Google Colab أو Kaggle Notebooks** خيار سهل فعلًا أيضًا، لا مجرد بديل احتياطي ، هذا المشروع لا يحتاج GPU، ولا عملية خادم طويلة التشغيل، ولا مفتاح API، فقط `pip install` وحساب بحت. نفّذ `!pip install networkx pyvis` في خلية، ثم إما `!git clone` لمستودع عام لتحليله أو ارفع مجلدًا صغيرًا من ملفات `.py`، وبقية الكود أدناه يعمل دون تغيير أساسًا (يمكن حتى عرض مخرجات HTML الخاصة بـpyvis مضمَّنة في خلية دفتر ملاحظات).
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/codebase-knowledge-graph/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/codebase-knowledge-graph/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcodebase-knowledge-graph%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/codebase-knowledge-graph/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/codebase-knowledge-graph/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcodebase-knowledge-graph%2Fnotebook.ar.ipynb)
 
 دفتر ملاحظات جاهز بكل الكود أدناه ، بما في ذلك ملفات `sample_repo/` التجريبية مكتوبة مضمَّنة، لذا لا شيء لرفعه أو استنساخه ، موجود في [`examples/codebase-knowledge-graph/notebook.ar.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/codebase-knowledge-graph/notebook.ar.ipynb). انقر على شارة أعلاه لتشغيله مباشرة.
 

@@ -17,7 +17,7 @@ prerequisites: ["python-101/loops", "python-101/functions", "python-101/file-io"
 
 للجلوس في تأمل موقوت مشكلة واحدة لا يُسمح لأي تطبيق في العالم بإصلاحها ، اهتزاز الهاتف، والإعلانات، وإلحاح السلسلة *قبل* أن تغمض عينيك حتى. مؤقت الطرفية لا يملك شيئًا من ذلك: موجه عادي، وعدّ تنازلي، وجرس خفيف، وتكرار. يبني هذا المشروع CLI صغيرًا يعدّ تنازليًا لجلسة، ويُطَنّ في كل فاصلة (بحيث لا تتفحص الساعة)، ويرشد دورة تنفس مربّع 4-4-4-4، ويسجل كل جلسة بهدوء بحيث يمكنك رؤية سلسلتك تنمو دون أي حكم على أيام الراحة.
 
-يفترض هذا إنهاء Python 101 ، الحلقات والدوال وقراءة وكتابة الملفات والتعامل الأساسي مع التواريخ. لا شيء أبعد من ذلك: لا واجهة رسومية، ولا ويب، ولا خدمات خارجية. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة.
+يفترض هذا إنهاء Python 101 ، الحلقات والدوال وقراءة وكتابة الملفات والتعامل الأساسي مع التواريخ. لا شيء أبعد من ذلك: لا واجهة رسومية، ولا ويب، ولا خدمات خارجية. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة.
 
 ## 🎯 ما ستفعله
 
@@ -36,9 +36,9 @@ prerequisites: ["python-101/loops", "python-101/functions", "python-101/file-io"
 
 **Google Colab وKaggle Notebooks وBinder طريقة معقولة *لرؤية الكود يعمل* ، منطق العدّ التنازلي ودورة التنفس وسجل CSV وحساب السلسلة كلها تتنفذ فعليًا** ، لكن الدفتر يشغّل كل خطوة كلقطة مرئية سريعة بدلًا من تجربة زمن حقيقي منقضٍ (خلية `time.sleep` في عشر دقائق تأمل رديء). استخدم الدفتر لتعلم الآلية؛ وشغّل الأمر فعلًا عندما تريد للمؤقت أن يوقّت شيئًا.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meditation-timer/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meditation-timer/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fmeditation-timer%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meditation-timer/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meditation-timer/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fmeditation-timer%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

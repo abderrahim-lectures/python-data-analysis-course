@@ -9,7 +9,7 @@ author: abderrahim-adrabi
 
 Every other project in this section eventually reaches for an API key, a free-tier signup, or a live website. This one doesn't need any of that. You'll write a tool that reads Python source code the way the interpreter itself does, by parsing it into an **AST** (abstract syntax tree) with the standard library's built-in `ast` module, then turns what it finds into a **graph**: files, functions, and classes as nodes, "imports"/"calls"/"defined in" relationships as edges. That's a real, working example of a data structure from way back in the course showing up in a genuinely useful tool, not a classroom exercise: a graph is just nodes and edges, and a codebase's own structure turns out to already be one.
 
-This assumes Python 101 and comfort with functions and imports, nothing from Data Analysis is required, and nothing here calls out to any AI model or web service. It's optional and ungraded; see [Real-World Projects](/projects) for the full, growing list.
+This assumes Python 101 and comfort with functions and imports, nothing from Data Analysis is required, and nothing here calls out to any AI model or web service. It's optional and ungraded; see [Real-World Projects](/projects/) for the full, growing list.
 
 ## 🎯 What you'll do
 
@@ -28,9 +28,9 @@ This assumes Python 101 and comfort with functions and imports, nothing from Dat
 
 **Google Colab or Kaggle Notebooks** are a genuinely easy option too, not just a fallback, this project needs no GPU, no long-running server process, and no API key, just `pip install`s and pure computation. `!pip install networkx pyvis` in a cell, then either `!git clone` a public repo to analyze or upload a small folder of `.py` files, and the rest of the code below works essentially unchanged (pyvis's HTML output can even be displayed inline in a notebook cell).
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/codebase-knowledge-graph/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/codebase-knowledge-graph/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcodebase-knowledge-graph%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/codebase-knowledge-graph/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/codebase-knowledge-graph/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcodebase-knowledge-graph%2Fnotebook.ipynb)
 
 A ready-made notebook with all of the code below, including the toy `sample_repo/` files written out inline, so there's nothing to upload or clone, is at [`examples/codebase-knowledge-graph/notebook.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/codebase-knowledge-graph/notebook.ipynb). Click a badge above to launch it directly.
 

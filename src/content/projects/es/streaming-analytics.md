@@ -20,7 +20,7 @@ prerequisites:
 
 Los paneles que muestran "usuarios activos ahora mismo" no recalculan toda la base de datos en cada tic, consumen un flujo interminable de eventos y mantienen una pequeña ventana, actualizada constantemente, de lo que acaba de suceder. Este proyecto construye ese motor en Python puro: un generador que emite un flujo de eventos realista, una ventana deslizante que mantiene los promedios al día, detección de picos frente a una línea base móvil, un join que correlaciona las compras con las vistas de página que las precedieron y, por último, un buffer limitado para que un estallido de eventos ralentice el pipeline en lugar de reventar su memoria.
 
-Esto asume Python 101 y comodidad con los generadores, no se requieren paquetes externos ni nada de Análisis de Datos más allá de eso. Es opcional y no se califica; consulta [Proyectos del Mundo Real](/es/proyectos) para ver la lista completa y en crecimiento.
+Esto asume Python 101 y comodidad con los generadores, no se requieren paquetes externos ni nada de Análisis de Datos más allá de eso. Es opcional y no se califica; consulta [Proyectos del Mundo Real](/es/proyectos/) para ver la lista completa y en crecimiento.
 
 ## 🎯 Lo que harás
 
@@ -36,9 +36,9 @@ Esto asume Python 101 y comodidad con los generadores, no se requieren paquetes 
 
 **Google Colab, Kaggle Notebooks y Binder** ejecutan cada paso de forma idéntica, porque no hay dependencias externas que instalar ni archivos que necesiten persistir entre celdas. La salvedad honesta: las celdas de un notebook reemplazan la *salida de terminal* de este motor por la salida del notebook, así que lo que pierdes es la sensación de "volver a ejecutar el flujo y ver cómo cambia". Usa las insignias para ver todo el pipeline en un clic, y cambia a `uv` local en cuanto quieras apuntar el generador a un archivo o socket real.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/streaming-analytics/notebook.es.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/streaming-analytics/notebook.es.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fstreaming-analytics%2Fnotebook.es.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/streaming-analytics/notebook.es.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/streaming-analytics/notebook.es.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fstreaming-analytics%2Fnotebook.es.ipynb)
 
 ## Configuración
 

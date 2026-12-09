@@ -40,12 +40,13 @@ const notfoundTitle = I18N.en.notfound_title;
 const notfoundDescription = I18N.en.notfound_description;
 ---
 
-<script>
-  import '../lib/notFoundPlayground.client.ts';
-</script>
+<Base title={notfoundTitle} description={notfoundDescription} lang="en" dir="ltr" canonicalPath="/">
+  <script>
+    import '../lib/notFoundPlayground.client.ts';
+  </script>
 
-<script is:inline>
-  (function () {
+  <script is:inline data-astro-rerun>
+    (function () {
     // Some external tools (chat apps, browser address bars) re-percent-encode
     // a UTF-8 URL that was already percent-encoded once, e.g. "%D8%AA" (ت)
     // becomes "%C3%98%C2%AA". Detect that shape and redirect to the correctly
@@ -90,7 +91,7 @@ const notfoundDescription = I18N.en.notfound_description;
   })();
 </script>
 
-<script is:inline define:vars={{I18N}}>
+<script is:inline define:vars={{I18N}} data-astro-rerun>
   (function () {
     function go() {
       var first = (location.pathname.replace(/^\//, '').split('/')[0] || '').toLowerCase();
@@ -112,7 +113,6 @@ const notfoundDescription = I18N.en.notfound_description;
   })();
 </script>
 
-<Base title={notfoundTitle} description={notfoundDescription} lang="en" dir="ltr" canonicalPath="/">
   <section class="container notfound" id="notfound">
     <h1 id="nf-h1">404, page not found</h1>
     <p id="nf-p">That page doesn't exist. Maybe it moved, or the link was mistyped.</p>

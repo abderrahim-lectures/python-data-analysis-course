@@ -1,14 +1,15 @@
 ---
 title: "بناء مُجمِّع إعلانات وظائف"
 description: "استخرج بيانات من مصادر متعددة بأسلوب لوحة وظائف، وأزل التكرار بينها، ونبّه عن تطابقات جديدة مقابل مرشِّح كلمات مفتاحية ، بـrequests/BeautifulSoup وpandas، بلا حاجة لمفتاح API."
+difficulty: "intermediate"
 ---
 
 
 # 🕷️ بناء مُجمِّع إعلانات وظائف
 
-[استخرج وحلّل موقع ويب حي](/ar/مشاريع/scrape-analyze) جلب موقعًا واحدًا وحوّل HTML الخاص به إلى CSV. البحث الحقيقي عن وظيفة يعني مراقبة *عدة* مصادر في آنٍ واحد، لا يتفق أي منها على ترميز، والاهتمام فقط بما هو جديد فعليًا منذ آخر مرة تحققت فيها. يبني هذا المشروع ذلك: حلّل إعلانات من حفنة من صفحات "لوحة وظائف" مُبنيَّة بشكل مختلف، اجمعها في جدول واحد، أزل تكرار المنشورات التي تظهر على أكثر من لوحة واحدة، صفِّ إلى الأدوار التي تطابق كلمة مفتاحية تهمك، ونبّه فقط عن التطابقات الجديدة ، لا نفس العشرة إعلانات في كل تشغيل. يفترض هذا Python بمستوى 101، ولخطوة إزالة التكرار/التصفية، ارتياحًا مع pandas بمستوى تحليل البيانات ، التصفية، و`drop_duplicates`، والأقنعة البولية.
+[استخرج وحلّل موقع ويب حي](/ar/مشاريع/scrape-analyze/) جلب موقعًا واحدًا وحوّل HTML الخاص به إلى CSV. البحث الحقيقي عن وظيفة يعني مراقبة *عدة* مصادر في آنٍ واحد، لا يتفق أي منها على ترميز، والاهتمام فقط بما هو جديد فعليًا منذ آخر مرة تحققت فيها. يبني هذا المشروع ذلك: حلّل إعلانات من حفنة من صفحات "لوحة وظائف" مُبنيَّة بشكل مختلف، اجمعها في جدول واحد، أزل تكرار المنشورات التي تظهر على أكثر من لوحة واحدة، صفِّ إلى الأدوار التي تطابق كلمة مفتاحية تهمك، ونبّه فقط عن التطابقات الجديدة ، لا نفس العشرة إعلانات في كل تشغيل. يفترض هذا Python بمستوى 101، ولخطوة إزالة التكرار/التصفية، ارتياحًا مع pandas بمستوى تحليل البيانات ، التصفية، و`drop_duplicates`، والأقنعة البولية.
 
-هذا اختياري وغير مُقيَّم. راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا اختياري وغير مُقيَّم. راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -25,9 +26,9 @@ description: "استخرج بيانات من مصادر متعددة بأسلو�
 
 **Google Colab وKaggle Notebooks أو Binder** ملاءمة جيدة فعليًا لهذا المشروع بالتحديد ، بلا GPU، بلا مفتاح API، بلا عملية طويلة التشغيل لإدارتها، ويناسب خط الأنابيب بأكمله براحة حفنة من الخلايا. نسخة دفتر ملاحظات حقيقية وقابلة للتشغيل (نفس المحلِّلات، ومفتاح إزالة التكرار، ومرشِّح الكلمات المفتاحية كما في الخطوات أدناه) موجودة في [`examples/job-aggregator/notebook.ar.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/job-aggregator/notebook.ar.ipynb). انقر على شارة لتشغيله مباشرة، دون أي تثبيت محلي على الإطلاق:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/job-aggregator/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/job-aggregator/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fjob-aggregator%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/job-aggregator/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/job-aggregator/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fjob-aggregator%2Fnotebook.ar.ipynb)
 
 كن صادقًا مع نفسك بشأن المقايضة، مع ذلك: هذه طريقة أقل دقة لتجربة المشروع من مشروع `uv` محلي فعلي ، بلا ملفات منفصلة، بلا بنية مشروع حقيقية، مجرد خلايا في دفتر ملاحظات. عامِلها كطريقة سريعة للتجربة، لا المسار الأساسي.
 

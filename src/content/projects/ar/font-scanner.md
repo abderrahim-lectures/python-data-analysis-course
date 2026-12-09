@@ -19,7 +19,7 @@ learningObjectives:
 
 الطباعة هي أكثر قرارات التصميم ظهورًا في أي صفحة ويب، وإقران خطّين جيدًا ، واحد للعناوين وآخر لنص الجسم ، مهارة تستند إلى عدد صغير من القواعد الملموسة: تناقض في الفئة (serif مقابل sans-serif) وتناقض في الوزن (عنوان عريض، جسم عادي). يبني هذا المشروع أداة تطبّق تلك القواعد ميكانيكيًا: تمسح ملفات الخطوط المثبّتة فعلًا على نظامك، وتصنّف كل خط، وتقيّم كل زوج ممكن، وترتّب الأفضل، وتعرض صورة معاينة تُظهر الإقران، وتصدّر سلسلة `font-family` بجاهزية إنتاج مع بدائل متعددة المنصات.
 
-هذا يفترض Python 101 وإلمامًا أساسيًا بـ PIL/Pillow ، لا يُشترط أي شيء من تحليل البيانات. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض Python 101 وإلمامًا أساسيًا بـ PIL/Pillow ، لا يُشترط أي شيء من تحليل البيانات. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -37,9 +37,9 @@ learningObjectives:
 
 **Google Colab وKaggle Notebooks** طريقة حقيقية لتشغيل هذا ، يملك الدفتر مجموعة صغيرة من الخطوط مرفقة مع صورته المبنية على Linux. التحفظ الصادق أن فحص الخطوط سيعيد نتائج أقل من سطح مكتب ممتلئ ببيئة سطح مكتب كاملة، وهذا في الواقع *مفيد*: يتيح لك رؤية سلوك الأداة عندما تكون الخطوط متفرّقة، ولا تزال خطوة المعاينة/العرض تعمل مع أي شيء متاح. يستخدم الدفتر أدناه خطوط نظام الدفتر نفسها فيعمل كل جزء من الأداة على ملفات حقيقية. استخدمه لرؤية خط الأنابيب يعمل من طرف إلى طرف؛ وانتقل إلى `uv` محلي أو Codespace متى أردت فحصًا أكثر ثراءً.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/font-scanner/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/font-scanner/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ffont-scanner%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/font-scanner/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/font-scanner/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ffont-scanner%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

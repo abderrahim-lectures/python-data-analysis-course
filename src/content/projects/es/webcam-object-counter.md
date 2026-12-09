@@ -1,6 +1,7 @@
 ---
 title: "Cuenta Objetos en Tiempo Real con una Cámara Web"
 description: "Cuenta objetos en vivo desde el feed de una cámara web con OpenCV y un modelo YOLO11n preentrenado, o ejecuta la misma detección sobre una imagen o video de muestra incluido sin ninguna cámara."
+difficulty: "intermediate"
 ---
 
 
@@ -8,7 +9,7 @@ description: "Cuenta objetos en vivo desde el feed de una cámara web con OpenCV
 
 Este proyecto asume que te sientes cómodo con Python 101, funciones, bucles e instalación de paquetes, y no necesita ningún conocimiento previo de análisis de datos o aprendizaje automático. Es la primera incursión de este curso en la visión por computadora: en lugar de cargar un modelo preentrenado que lee texto o filas tabulares, cargarás uno que lee píxeles, y lo usarás para responder una pregunta genuinamente práctica en tiempo real, "¿cuántos de *esto* hay frente a la cámara ahora mismo?"
 
-Esto es opcional y no calificado. Consulta [Proyectos del mundo real](/es/proyectos) para la lista completa y creciente.
+Esto es opcional y no calificado. Consulta [Proyectos del mundo real](/es/proyectos/) para la lista completa y creciente.
 
 ## 🎯 Lo que harás
 
@@ -25,9 +26,9 @@ Esto es opcional y no calificado. Consulta [Proyectos del mundo real](/es/proyec
 - **GitHub Codespaces** te da un entorno de desarrollo en la nube de configuración cero (Node, Python y `uv` ya instalados, ver [`.devcontainer/devcontainer.json`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/.devcontainer/devcontainer.json)), y los Pasos 1–4 (imagen de muestra, conteo, video de muestra) funcionan bien ahí. El Paso 5 no, un Codespace corre en un servidor remoto sin acceso a tu cámara web local tampoco.
 - **Google Colab, Kaggle Notebooks o Binder** son buenos para la variante **solo-imagen-de-muestra** de este proyecto, no la cámara web en vivo. Un notebook real y ejecutable que descarga las imágenes de muestra incluidas y ejecuta el mismo código de detección vive en [`examples/webcam-object-counter/notebook.es.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/webcam-object-counter/notebook.es.ipynb) (apuntará a `main` una vez fusionado). Haz clic en una insignia para lanzarlo directamente:
 
-  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/webcam-object-counter/notebook.es.ipynb)
-  [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/webcam-object-counter/notebook.es.ipynb)
-  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fwebcam-object-counter%2Fnotebook.es.ipynb)
+  [![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/webcam-object-counter/notebook.es.ipynb)
+  [![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/webcam-object-counter/notebook.es.ipynb)
+  [![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fwebcam-object-counter%2Fnotebook.es.ipynb)
 
   Sé honesto contigo mismo sobre lo que esto te da: solo detección de imágenes de muestra, no un feed de cámara en vivo. Es una forma genuinamente buena de ver el modelo funcionar con cero instalación, pero no es el mismo proyecto que el Paso 5.
 
@@ -376,7 +377,7 @@ Todo aquí, un detector preentrenado, un bucle sobre cuadros, un conteo en ejecu
 
 - **Seguimiento de objetos, no solo detección.** La pregunta socrática del Paso 3 apunta al vacío real: este proyecto cuenta objetos *por cuadro*, no objetos distintos *a través* de un video. Librerías como el modo de seguimiento integrado del propio `ultralytics` (`model.track(...)`, usando algoritmos como ByteTrack) asignan un ID persistente a cada objeto a través de los cuadros, así que "cuántas personas *distintas* cruzaron el cuadro" se vuelve respondible en lugar de solo "cuántas están en el cuadro ahora mismo".
 - **Un modelo más grande y más preciso.** `yolo11n.pt` ("n" de nano) intercambia algo de precisión por velocidad y tamaño. `ultralytics` trae puntos de control más grandes (`yolo11s.pt`, `yolo11m.pt` y más) que detectan más confiablemente, especialmente en objetos pequeños o parcialmente ocultos, al costo de necesitar más cómputo por cuadro, vale la pena probarlos si los conteos en vivo del Paso 4 se sienten poco confiables en tu configuración particular.
-- **Una clase personalizada, no solo las 80 de COCO.** YOLO11n solo reconoce lo que fue entrenado para reconocer. El ajuste fino de un modelo YOLO en tus propias imágenes etiquetadas (una versión mucho más pequeña de la misma idea que el [proyecto Fine-tune a Small Language Model](/es/proyectos/finetune-llm-unsloth)) te permite contar algo que COCO nunca incluyó, un producto específico en un estante, una herramienta específica, cualquier cosa de la que puedas etiquetar unos cientos de ejemplos.
+- **Una clase personalizada, no solo las 80 de COCO.** YOLO11n solo reconoce lo que fue entrenado para reconocer. El ajuste fino de un modelo YOLO en tus propias imágenes etiquetadas (una versión mucho más pequeña de la misma idea que el [proyecto Fine-tune a Small Language Model](/es/proyectos/finetune-llm-unsloth/)) te permite contar algo que COCO nunca incluyó, un producto específico en un estante, una herramienta específica, cualquier cosa de la que puedas etiquetar unos cientos de ejemplos.
 
 ## Comparte tu proyecto con la clase
 

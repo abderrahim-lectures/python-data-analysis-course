@@ -1,13 +1,14 @@
 ---
 title: "Moteur de Scoring de Leads"
 description: "Classez et priorisez les leads commerciaux selon l'engagement, la démographie et les signaux de comportement."
+difficulty: "intermediate"
 ---
 
 # 🎯 Construire un Moteur de Scoring de Leads
 
 Les équipes commerciales sont submergées par les leads. Un moteur de scoring de leads les classe selon la probabilité que chacun se convertisse, pour que l'équipe appelle d'abord les plus chauds. Ce projet construit un modèle de scoring qui combine les signaux d'engagement, de démographie et de comportement, puis priorise le pipeline et teste en A/B différents schémas de scoring.
 
-Cela suppose Python 101 et l'aisance avec pandas issu de Analyse de Données. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets) pour la liste complète.
+Cela suppose Python 101 et l'aisance avec pandas issu de Analyse de Données. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets/) pour la liste complète.
 
 ## 🎯 Ce que tu vas faire
 
@@ -21,9 +22,9 @@ Cela suppose Python 101 et l'aisance avec pandas issu de Analyse de Données. C'
 
 **En local avec `uv`** est le chemin principal.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/lead-scoring/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/lead-scoring/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Flead-scoring%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/lead-scoring/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/lead-scoring/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Flead-scoring%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

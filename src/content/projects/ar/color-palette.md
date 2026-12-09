@@ -18,7 +18,7 @@ learningObjectives:
 
 اختيار ألوان تنسجم فعلًا هو الفرق بين تطبيق يبدو احترافيًا وآخر مثل سيارة المهرج، ومع ذلك "المتناغم" عادة إحساس، لا معادلة. يتبين أن الأمر أقل أهمية مما يبدو: **عجلة** الألوان تعطيك قواعد دقيقة ، تتباعد الألوان المكمّلة 180°، والثلاثية 120°، والمتشابهة المتجاورة 30°. يبني هذا المشروع أداة تطبّق تلك القواعد على *أي* لون أساسي، ثم تفحص كل مرشّح مقابل إرشادات تباين WCAG حتى لا تسلم أحدًا لوحة تختفي فيها النصوص خلف الخلفية.
 
-هذا يفترض Python 101 ، متغيّرات، حلقات، دوال، و`print` أساسي ، لا يُشترط شيء من تحليل البيانات. إنه اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض Python 101 ، متغيّرات، حلقات، دوال، و`print` أساسي ، لا يُشترط شيء من تحليل البيانات. إنه اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -36,9 +36,9 @@ learningObjectives:
 
 **Google Colab أو Kaggle Notebooks أو Binder** طريقة ممتازة *للتلاعب* بحسابات الألوان، لأنها لا تحتاج مفاتيح API أو GPU ، يوجد دفتر ملاحظات قابل للتشغيل في [`examples/color-palette/notebook.ar.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/color-palette/notebook.ar.ipynb). انقر شارة لتشغيله دون أي إعداد محلي:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/color-palette/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/color-palette/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcolor-palette%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/color-palette/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/color-palette/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcolor-palette%2Fnotebook.ar.ipynb)
 
 كن صادقًا بشأن المفاضلة رغمًا عن ذلك: دفتر الملاحظات يشغّل *نفس* اللوحة النموذجية في كل مرة. الـ CLI المحلي هو حيث تكتب لون علامتك التجارية وتحصل على تقرير حقيقي.
 

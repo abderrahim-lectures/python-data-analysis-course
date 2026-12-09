@@ -20,7 +20,7 @@ prerequisites:
 
 Le web est surtout du HTML servi aux humains, mais chaque « ensemble de données » que tu ne peux pas télécharger a commencé par quelqu'un qui le scrappait. Ce projet construit une petite API de scraping responsable contre [books.toscrape.com](https://books.toscrape.com/), un site construit *pour* s'y entraîner, avec un client HTTP limité en débit qui réessaie poliment, un parseur BeautifulSoup qui transforme le HTML en enregistrements structurés, un crawler de pagination, et une fonction réutilisable unique qui retourne un JSON propre. Le résultat est ta propre petite API de lecture sur un site web public.
 
-Cela suppose Python 101 et assez de HTML pour reconnaître un titre, un lien et un `div`, rien d'Analyse de Données n'est requis. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets) pour la liste complète et croissante.
+Cela suppose Python 101 et assez de HTML pour reconnaître un titre, un lien et un `div`, rien d'Analyse de Données n'est requis. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets/) pour la liste complète et croissante.
 
 ## 🎯 Ce que tu vas faire
 
@@ -36,9 +36,9 @@ Cela suppose Python 101 et assez de HTML pour reconnaître un titre, un lien et 
 
 **Google Colab et les notebooks Binder** fonctionnent aussi, les deux ont un accès réseau, et le notebook reflète chaque étape avec un `!pip install` et des requêtes en direct vers books.toscrape.com. **JupyterLite** est réellement inadapté : il exécute Python dans un bac à sable navigateur sans réseau sortant général, donc un `requests.get` n'a rien à atteindre. Utilise les badges de notebook ou une exécution locale pour celui-ci, honnêtement.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/web-scraper-api/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/web-scraper-api/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fweb-scraper-api%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/web-scraper-api/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/web-scraper-api/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fweb-scraper-api%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

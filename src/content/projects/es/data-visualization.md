@@ -21,7 +21,7 @@ learningObjectives:
 
 Los números enterrados en tablas son difíciles de interpretar. Los gráficos hacen que los patrones, los valores atípicos y las tendencias salten a la vista de inmediato. Este proyecto te lleva desde los gráficos básicos con matplotlib, pasando por las visualizaciones estadísticas de seaborn, hasta los paneles interactivos de plotly, construyendo un conjunto de herramientas que puedes reutilizar con cualquier conjunto de datos que encuentres.
 
-Esto es opcional y no se califica. Consulta [Proyectos del Mundo Real](/es/proyectos) para ver la lista completa.
+Esto es opcional y no se califica. Consulta [Proyectos del Mundo Real](/es/proyectos/) para ver la lista completa.
 
 ## Qué harás
 
@@ -39,9 +39,9 @@ Esto es opcional y no se califica. Consulta [Proyectos del Mundo Real](/es/proye
 - **Google Colab.** Abre un cuaderno nuevo y pega las celdas. Misma advertencia que con JupyterLite: guardar archivos funciona mejor en una terminal real.
 
 - **Ejecútalo en el navegador.** Hay un cuaderno interactivo listo, ábrelo en Colab, Kaggle o Binder y sigue los pasos en orden.
-  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-visualization/notebook.es.ipynb)
-  [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-visualization/notebook.es.ipynb)
-  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fdata-visualization%2Fnotebook.es.ipynb)
+  [![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-visualization/notebook.es.ipynb)
+  [![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-visualization/notebook.es.ipynb)
+  [![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fdata-visualization%2Fnotebook.es.ipynb)
 
 ## Configuración
 

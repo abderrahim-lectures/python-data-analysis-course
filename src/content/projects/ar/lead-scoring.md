@@ -1,6 +1,7 @@
 ---
 title: "محرك تقييم العملاء المحتملين"
 description: "قيّم وأولّف العملاء المحتملين للبيع بناءً على التفاعل والديموغرافيات وإشارات السلوك."
+difficulty: "intermediate"
 ---
 
 
@@ -8,7 +9,7 @@ description: "قيّم وأولّف العملاء المحتملين للبيع
 
 تغرق فرق المبيعات في العملاء المحتملين. يرتّبها محرك تقييم العملاء المحتملين حسب احتمالية تحويل كل منهم، فيتصل الفريق بالأهم أولًا. يبني هذا المشروع نموذج تقييم يجمع إشارات التفاعل والديموغرافيات والسلوك، ثم يرتّب خط الأنابيب ويختبر مخططات التقييم المختلفة باختبار A/B.
 
-يفترض هذا إنهاء Python 101 وارتياحًا مع pandas من تحليل البيانات. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة.
+يفترض هذا إنهاء Python 101 وارتياحًا مع pandas من تحليل البيانات. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة.
 
 ## 🎯 ما ستفعله
 
@@ -22,9 +23,9 @@ description: "قيّم وأولّف العملاء المحتملين للبيع
 
 **محليًا باستخدام `uv`** هو المسار الأساسي.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/lead-scoring/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/lead-scoring/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Flead-scoring%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/lead-scoring/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/lead-scoring/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Flead-scoring%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

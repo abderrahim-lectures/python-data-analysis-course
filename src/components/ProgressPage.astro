@@ -461,12 +461,26 @@ const i18nData = {
 
   <div id="progress-i18n" hidden>{JSON.stringify(i18nData).replace(/</g, '\u003c')}</div>
   <script>
-    import {xpProgress, questsToShow, streakProgress, rankFor, RANK_EMOJIS, getActivityLog, getActivityStats, loadState, exportProgress, importProgress} from '../lib/gameState.ts';
+    import {awardDailyLogin, xpProgress, questsToShow, streakProgress, rankFor, RANK_EMOJIS, getActivityLog, getActivityStats, loadState, exportProgress, importProgress} from '../lib/gameState.ts';
     import {computeGameStats} from '../lib/gamestats.ts';
     import {setPctWidth} from '../lib/pctWidth.ts';
+    import {copyToClipboard} from '../lib/clipboard.ts';
 
-    const I18N = JSON.parse(document.getElementById('progress-i18n')?.textContent ?? '{}');
-    const {XP_UNIT, TO_NEXT, PCT_DONE, XP_EARNED, ACTIONS, CORRECT_COUNT, RATIO, STREAK_DAYS, SESSION_LESSONS, TIME_JUST_NOW, TIME_MIN, TIME_HOUR, TIME_DAY, QUEST_LABELS, QUEST_EN2LC, RANK_NAMES, KDA_NAMES, ACT_TYPES, ACT_QUIZ, MODULES} = I18N;
+    // Parsed per page-load, not once per session: a soft locale switch swaps
+    // in a new #progress-i18n block with different strings, while this module
+    // executes only once. A module-scope parse left the card rendering the
+    // entry page's language over the newly localized markup.
+    let I18N: Record<string, any> = {};
+    let T: Record<string, string> = {};
+
+    function readPageData() {
+      try {
+        I18N = JSON.parse(document.getElementById('progress-i18n')?.textContent ?? '{}');
+      } catch {
+        I18N = {};
+      }
+      T = {xpUnit: I18N.XP_UNIT, toNext: I18N.TO_NEXT, pctDone: I18N.PCT_DONE, xpEarned: I18N.XP_EARNED, actlogActions: I18N.ACTIONS, correctCount: I18N.CORRECT_COUNT, ratio: I18N.RATIO, streakDays: I18N.STREAK_DAYS, sessionLessons: I18N.SESSION_LESSONS};
+    }
 
     const ACT_ICONS: Record<string, string> = {
       'lesson-run': '▶️',
@@ -481,33 +495,31 @@ const i18nData = {
       'challenge': '🧩',
     };
 
-    const T = {xpUnit: XP_UNIT, toNext: TO_NEXT, pctDone: PCT_DONE, xpEarned: XP_EARNED, actlogActions: ACTIONS, correctCount: CORRECT_COUNT, ratio: RATIO, streakDays: STREAK_DAYS, sessionLessons: SESSION_LESSONS};
-
     function fmt(tpl: string, vars: Record<string, string | number>): string {
       return tpl.replace(/\{(\w+)\}/g, (_, k: string) => String(vars[k] ?? ''));
     }
 
     function timeAgo(ts: number): string {
       const mins = Math.floor((Date.now() - ts) / 60000);
-      if (mins < 1) return TIME_JUST_NOW;
-      if (mins < 60) return fmt(TIME_MIN, {n: mins});
+      if (mins < 1) return I18N.TIME_JUST_NOW;
+      if (mins < 60) return fmt(I18N.TIME_MIN, {n: mins});
       const hrs = Math.floor(mins / 60);
-      if (hrs < 24) return fmt(TIME_HOUR, {n: hrs});
-      return fmt(TIME_DAY, {n: Math.floor(hrs / 24)});
+      if (hrs < 24) return fmt(I18N.TIME_HOUR, {n: hrs});
+      return fmt(I18N.TIME_DAY, {n: Math.floor(hrs / 24)});
     }
 
     function actLabel(e: {type: string; label?: string; meta?: string}): string {
       const label = e.label ?? '';
-      if (e.type === 'quiz') return ACT_QUIZ[label] ?? ACT_TYPES['quiz'] ?? label;
+      if (e.type === 'quiz') return I18N.ACT_QUIZ?.[label] ?? I18N.ACT_TYPES?.['quiz'] ?? label;
       if (e.type === 'project-step') {
         const nums = /\d+/.exec(label);
-        return fmt(ACT_TYPES['project-step'], {n: nums ? nums[0] : ''});
+        return fmt(I18N.ACT_TYPES?.['project-step'], {n: nums ? nums[0] : ''});
       }
       if (e.type === 'milestone') {
         const rest = label.replace(/^Milestone:\s*/, '');
-        return `${ACT_TYPES['milestone']}: ${QUEST_EN2LC[rest] ?? rest}`;
+        return `${I18N.ACT_TYPES?.['milestone']}: ${I18N.QUEST_EN2LC?.[rest] ?? rest}`;
       }
-      const base = ACT_TYPES[e.type] ?? label;
+      const base = I18N.ACT_TYPES?.[e.type] ?? label;
       return e.meta ? `${base}, ${e.meta}` : base;
     }
 
@@ -543,6 +555,12 @@ const i18nData = {
     }
 
     function render() {
+      // Pay the daily login before reading. This component's listener is
+      // registered before Base's gamestrip under View Transitions, so on a
+      // direct load of /progress the card used to render pre-login XP while
+      // the header bar showed the post-award value. awardDailyLogin() is
+      // idempotent per day, so gamestrip's later call is a no-op.
+      awardDailyLogin();
       const xp = xpProgress();
       const sp = streakProgress();
       const quests = questsToShow();
@@ -560,7 +578,7 @@ const i18nData = {
       set('p-quests', `${quests.filter((q) => q.done).length}/${quests.length}`);
       setPctWidth(document.getElementById('p-xpfill'), xp.pct);
       const rankEl = document.getElementById('p-rank');
-      if (rankEl) rankEl.textContent = `${RANK_EMOJIS[rank] ?? '🌱'} ${RANK_NAMES[rank] ?? rank}`;
+      if (rankEl) rankEl.textContent = `${RANK_EMOJIS[rank] ?? '🌱'} ${I18N.RANK_NAMES?.[rank] ?? rank}`;
 
       // Tracks: stations are modules. A module counts as reached once any
       // lesson in it is complete; the "+N XP earned" line reports the real
@@ -568,7 +586,7 @@ const i18nData = {
       const st = loadState();
       for (const section of ['python-101', 'data-analysis'] as const) {
         const list = document.querySelector(`.stations[data-track="${section}"]`);
-        const mods = (MODULES[section] as {lessons: string[]}[] | undefined) ?? [];
+        const mods = (I18N.MODULES?.[section] as {lessons: string[]}[] | undefined) ?? [];
         // Per-station, matching trailStations() on the server. `w <= done`
         // ticked the first `done` stations instead of the ones actually
         // reached, so finishing module 5 and nothing else ticked module 1.
@@ -606,7 +624,7 @@ const i18nData = {
         const badge = (q: {id: string; label: string}, cls: string, icon: string) => {
           const span = document.createElement('span');
           span.className = cls;
-          span.textContent = `${icon} ${QUEST_LABELS[q.id] ?? q.label}`;
+          span.textContent = `${icon} ${I18N.QUEST_LABELS?.[q.id] ?? q.label}`;
           return span;
         };
         milestones.replaceChildren(
@@ -627,7 +645,7 @@ const i18nData = {
       if (emptyEl) emptyEl.hidden = hasProgress;
       if (bodyEl) bodyEl.hidden = !hasProgress;
 
-      set('r-kda-label', KDA_NAMES[gs.kda.label] ?? gs.kda.label);
+      set('r-kda-label', I18N.KDA_NAMES?.[gs.kda.label] ?? gs.kda.label);
       set('r-winrate', fmtPct(gs.quiz.winRate));
       set('r-winrate-sub', fmt(T.correctCount, {correct: gs.quiz.correct, total: gs.quiz.total}));
       set('r-kda', `${gs.kda.kills}/${gs.kda.deaths}/${gs.kda.assists}`);
@@ -661,41 +679,67 @@ const i18nData = {
       renderActivityLog();
     }
 
-    // This script's content is identical on every render of this component,
-    // so under View Transitions the browser's module registry runs it only
-    // once, ever -- a soft navigation to /progress after visiting any other
-    // page would leave every stat on this page blank/stale forever.
-    // astro:page-load fires on the initial load and again after every soft
-    // navigation; the readyState fallback covers the initial dispatch being
-    // missed if this deferred bundle is still loading when window's `load`
-    // event fires first.
-    document.addEventListener('astro:page-load', render);
-    if (document.readyState === 'complete') render();
+    // Portable progress: copy the code out, paste it back later. Rebound on
+    // every page-load because the buttons and textarea are fresh DOM after a
+    // soft navigation, while this module only executes once per session.
+    function bindPortable() {
+      const exportBtn = document.getElementById('progress-export') as HTMLButtonElement | null;
+      const importBtn = document.getElementById('progress-import') as HTMLButtonElement | null;
+      const status = document.getElementById('progress-portable-status');
+      const setStatus = (msg: string) => { if (status) status.textContent = msg; };
 
-    // Portable progress: copy the code out, paste it back later.
-    const portableCode = document.getElementById('progress-code') as HTMLTextAreaElement | null;
-    const portableStatus = document.getElementById('progress-portable-status');
-    const setStatus = (msg: string) => { if (portableStatus) portableStatus.textContent = msg; };
-    document.getElementById('progress-export')?.addEventListener('click', () => {
-      if (!portableCode) return;
-      portableCode.value = exportProgress();
-      portableCode.select();
-      setStatus(I18N.PORTABLE_EXPORTED ?? '');
-    });
-    document.getElementById('progress-import')?.addEventListener('click', () => {
-      if (!portableCode) return;
-      const result = importProgress(portableCode.value);
-      if (result.ok) {
-        setStatus((I18N.PORTABLE_IMPORTED ?? '').replace('{n}', result.summary));
-        // Reload so every rendered number reflects the merged state.
-        setTimeout(() => location.reload(), 900);
-      } else {
-        setStatus(I18N.PORTABLE_FAILED ?? '');
+      if (exportBtn && exportBtn.dataset.pydaBound !== '1') {
+        exportBtn.dataset.pydaBound = '1';
+        exportBtn.addEventListener('click', async () => {
+          const code = document.getElementById('progress-code') as HTMLTextAreaElement | null;
+          if (!code) return;
+          const value = exportProgress();
+          code.value = value;
+          if (await copyToClipboard(value)) {
+            setStatus(I18N.PORTABLE_EXPORTED ?? '');
+            return;
+          }
+          // Clipboard refused (permissions, non-secure context): keep the code
+          // selected so Ctrl/Cmd+C works, and say so instead of claiming a
+          // copy that never happened.
+          code.focus();
+          code.select();
+          setStatus(I18N.PORTABLE_MANUAL ?? '');
+        });
       }
-    });
+
+      if (importBtn && importBtn.dataset.pydaBound !== '1') {
+        importBtn.dataset.pydaBound = '1';
+        importBtn.addEventListener('click', () => {
+          const code = document.getElementById('progress-code') as HTMLTextAreaElement | null;
+          if (!code) return;
+          const result = importProgress(code.value);
+          if (result.ok) {
+            setStatus((I18N.PORTABLE_IMPORTED ?? '').replace('{n}', result.summary));
+            // Reload so every rendered number reflects the merged state.
+            setTimeout(() => location.reload(), 900);
+          } else {
+            setStatus(I18N.PORTABLE_FAILED ?? '');
+          }
+        });
+      }
+    }
+
+    // This module runs once per session (View Transitions dedupe + the module
+    // registry); astro:page-load fires on the initial load and after every
+    // soft navigation, and the readyState fallback covers the initial
+    // dispatch being missed when this deferred bundle loads after `load`.
+    function initPage() {
+      readPageData();
+      render();
+      bindPortable();
+    }
+    document.addEventListener('astro:page-load', initPage);
+    if (document.readyState === 'complete') initPage();
 
   </script>
 </Base>
+
 
 <style>
   .hero { padding: 2.5rem 0 1.5rem; }

@@ -19,7 +19,7 @@ learningObjectives:
 
 نسخ بيانات عملاء حقيقية إلى قاعدة بيانات تطوير أو تقرير خطأ أو عرض تجريبي هو كيف تتسرب المعلومات الحساسة ، والإصلاح هو انضباط *الإخفاء*: استبدال القيم الحقيقية بقيم زائفة لكنها معقولة قبل أن تذهب البيانات إلى أي مكان لا يجب. الحِرفة في التفاصيل: البريد الإلكتروني يجب أن يحتفظ بنطاقه (حتى يستمر كود الاختبار في التوجيه)، ورقم الهاتف يجب أن يبقى على شكل الهاتف، وحقل رقمي مثل الراتب يجب أن يحتفظ *بتوزيعه* (حتى لا تنهار تحليلات الاختبار). يبني هذا المشروع أداة إخفاء تكشف الأعمدة الحساسة، وتطبق الاستراتيجية الصحيحة لكل عمود، وتحافظ على ما يجب الحفاظ عليه، وتكتب سجل تدقيق لكل عملية.
 
-هذا يفترض Python 101 مع `csv` و`re` مريحين ، دوال، قوائم، مجموعات. لا يُشترط شيء من وحدة تحليل البيانات. إنه اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض Python 101 مع `csv` و`re` مريحين ، دوال، قوائم، مجموعات. لا يُشترط شيء من وحدة تحليل البيانات. إنه اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -37,9 +37,9 @@ learningObjectives:
 
 **Google Colab أو Kaggle Notebooks أو Binder** تعمل جيدًا لنصف الاستراتيجيات والمخطط ، دفتر الملاحظات في [`examples/data-masker/notebook.ar.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-masker/notebook.ar.ipynb) يشغّل كل خطوة على صفوف عينات مرفقة. الملاحظة الصادقة: يعالج دفتر الملاحظات بيانات عيّنة ثابتة، بينما يمكن توجيه الـ CLI المحلي إلى CSV حقيقي تملكه فعلًا.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-masker/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-masker/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fdata-masker%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-masker/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-masker/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fdata-masker%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

@@ -17,7 +17,7 @@ author: abderrahim-adrabi
 
 Keyword search is literal: type "car engine" and the system looks for those two exact tokens. Semantic search is *lazy with language*: type "vehicle motor" and it should still find the paragraph about engines, because it represents meaning as a vector in a high-dimensional space where similar ideas sit close together. In 2026 that trick runs on small transformer models you can run in a notebook, so the whole pipeline fits in your hands: embed a document collection into dense vectors, keep them in a NumPy matrix, then answer a natural-language query by computing which embedded paragraphs are closest in cosine distance. This project builds that engine end to end, then confronts the honest limit, when semantic shine fails and a plain keyword match wins on a proper noun, and shows you how a hybrid probes which regime you're in.
 
-This assumes Python 101 plus the course's NumPy and pandas modules. It's optional and ungraded; see [Real-World Projects](/projects) for the full list.
+This assumes Python 101 plus the course's NumPy and pandas modules. It's optional and ungraded; see [Real-World Projects](/projects/) for the full list.
 
 ## 🎯 What you'll do
 
@@ -35,9 +35,9 @@ This assumes Python 101 plus the course's NumPy and pandas modules. It's optiona
 
 **Google Colab, Kaggle Notebooks, and Binder handle this project better than any other in the course**, a small transformer runs happily on Colab/Kaggle's free CPU (sometimes CUDA), the `all-MiniLM-L6-v2`-class model downloads automatically, and the entire embed→search loop renders inline with the vectors visible. The one honest caveat: you download weights on first run (a few hundred MB), and if you're offline, the model won't load, so the *pure-vector-math* parts still work with `numpy` you've precomputed, but the live embed step needs a network reach to Hugging Face.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/semantic-search-engine/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/semantic-search-engine/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsemantic-search-engine%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/semantic-search-engine/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/semantic-search-engine/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsemantic-search-engine%2Fnotebook.ipynb)
 
 ## Setup
 

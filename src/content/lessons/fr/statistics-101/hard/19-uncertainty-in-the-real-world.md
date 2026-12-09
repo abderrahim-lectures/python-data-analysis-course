@@ -1,7 +1,7 @@
 ---
 title: "L'incertitude dans le monde réel"
 description: "Intervalles bootstrap, les hypothèses derrière chaque test, et comment rédiger une analyse à laquelle un relecteur peut se fier."
-module: "applied-statistics"
+module: "inference-and-reporting"
 order: 19
 difficulty: "advanced"
 estimatedMinutes: 35

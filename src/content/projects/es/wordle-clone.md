@@ -1,6 +1,7 @@
 ---
 title: "Construye un Clon de Wordle"
 description: "Construye un juego de Wordle real de terminal desde cero: retroalimentación correcta de verde/amarillo/gris por intento (incluyendo el clásico error de letras repetidas), una lista de palabras personalizada, y seguimiento de estadísticas persistente entre sesiones."
+difficulty: "beginner"
 ---
 
 
@@ -8,7 +9,7 @@ description: "Construye un juego de Wordle real de terminal desde cero: retroali
 
 Este proyecto solo asume lo básico a nivel de Python 101, funciones, listas, diccionarios, bucles, leer y escribir un archivo. Sin pandas, sin clave de API, sin GPU, sin servicio externo de ningún tipo, solo una terminal, una lista de palabras, y algo de lógica que es más difícil de hacer bien de lo que parece. Eso lo convierte en un excelente Proyecto del Mundo Real *más temprano* para intentar, incluso antes de algunos de los orientados a pandas o a IA: todo lo que necesitas es material que Python 101 ya te dio, aplicado a algo genuinamente divertido de jugar después.
 
-Esto es opcional y no calificado. Consulta [Proyectos del mundo real](/es/proyectos) para la lista completa y creciente.
+Esto es opcional y no calificado. Consulta [Proyectos del mundo real](/es/proyectos/) para la lista completa y creciente.
 
 ## 🎯 Lo que harás
 
@@ -23,9 +24,9 @@ Esto es opcional y no calificado. Consulta [Proyectos del mundo real](/es/proyec
 - **GitHub Codespaces.** Abre [codespaces.new/abderrahim-lectures/python-data-analysis-course](https://codespaces.new/abderrahim-lectures/python-data-analysis-course) para un entorno de desarrollo en la nube con Node, Python y `uv` ya instalados (consulta [`.devcontainer/devcontainer.json`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/.devcontainer/devcontainer.json)), los mismos comandos de abajo funcionan desde una pestaña del navegador, sin instalación local en absoluto.
 - **Google Colab, Kaggle Notebooks, o Binder.** Este proyecto necesita cero dependencias externas, lo que lo hace un ajuste excelente para notebook en un sentido, pero el prompt `input()` de un notebook es un poco diferente de una terminal interactiva real: sin tiles de colores redibujados en su lugar en una sola línea, y (en Colab/Kaggle) los archivos locales de una sesión no sobreviven de forma fiable entre visitas separadas, lo que va en contra de la parte "las estadísticas persisten entre sesiones" de este proyecto. [`notebook.es.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/wordle-clone/notebook.es.ipynb) sigue siendo una versión real y jugable, vale la pena probarla, solo ten en cuenta que la experiencia completa (tiles de colores en la terminal, estadísticas que persisten entre días separados de juego) es realmente algo de "ejecútalo localmente".
 
-  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/wordle-clone/notebook.es.ipynb)
-  [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/wordle-clone/notebook.es.ipynb)
-  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fwordle-clone%2Fnotebook.es.ipynb)
+  [![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/wordle-clone/notebook.es.ipynb)
+  [![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/wordle-clone/notebook.es.ipynb)
+  [![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fwordle-clone%2Fnotebook.es.ipynb)
 
   {/* Badges point at this PR's branch; will point at `main` once merged. */}
 

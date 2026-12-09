@@ -22,7 +22,7 @@ author: abderrahim-adrabi
 
 Editing images by hand in a paint tool is fine for one photo; it collapses when you need the same fix, brighten, crop, add a border, to a hundred photos that arrive on a schedule. This project builds the thing a human can't do: a Python image editor that reads a plain-English instruction like `crop to 400x300 and brighten 25%`, applies it to any image, and can undo its own work. Pillow does the pixel surgery; the pipeline does the judgment, the undo stack, and the batching.
 
-This assumes Python 101 and comfort running third-party libraries, nothing from Data Analysis is required. It's optional and ungraded; see [Real-World Projects](/projects) for the full, growing list.
+This assumes Python 101 and comfort running third-party libraries, nothing from Data Analysis is required. It's optional and ungraded; see [Real-World Projects](/projects/) for the full, growing list.
 
 ## 🎯 What you'll do
 
@@ -40,9 +40,9 @@ This assumes Python 101 and comfort running third-party libraries, nothing from 
 
 **Google Colab, Kaggle Notebooks, and Binder are a decent way to *try* the core pipeline.** Pillow is preinstalled in Colab and Kaggle, and the notebook below generates its own sample image so every step runs for real. The honest caveat: uploading your *own* photos to a notebook is more friction than pointing the CLI at a local folder, so treat the notebook path as the sandbox and local `uv` as the real workflow.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-image-editor/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-image-editor/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-image-editor%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-image-editor/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-image-editor/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-image-editor%2Fnotebook.ipynb)
 
 ## Setup
 
@@ -476,7 +476,7 @@ A complete instruction-driven image editor: it loads and inspects real images, a
 ## Where to go from here
 
 - Extend the `OPS` table with `grayscale`, `blur`, and `flip` as new pure functions, adding an operation now costs a five-line function and one dict entry, never a new `if` branch.
-- Swap the regex parser for a free-tier LLM call (see the [Agentic Code Reviewer](/projects/agentic-code-reviewer) project for the provider table) so instructions like "make it look vintage" get translated into parameterized `OPS` calls.
+- Swap the regex parser for a free-tier LLM call (see the [Agentic Code Reviewer](/projects/agentic-code-reviewer/) project for the provider table) so instructions like "make it look vintage" get translated into parameterized `OPS` calls.
 - Add image *comparison* to the manifest: record each output's perceptual hash, then flag batch runs where similar sources produced dissimilar results.
 - Persist the undo stack to disk as an edit history file per image, so `Retoucher` survives a restart, the first step toward a real non-destructive editor.
 

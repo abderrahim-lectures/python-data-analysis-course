@@ -9,9 +9,9 @@ author: abderrahim-adrabi
 
 A live `discord.py` bot that runs trivia rounds in a server: post a question, collect answers within a time limit, reveal who got it right, and keep a persistent leaderboard across rounds. Most trivia bots stop at a fixed question bank, this one adds a twist that fits a Python course: it can also generate a fresh question on any topic on the spot with a free-tier LLM, instead of only ever asking from a canned list.
 
-This assumes Python 101. No other Real-World Project is required first, though if you've built [Build a RAG App](/projects/rag-notes) already, the free-tier LLM setup below will feel familiar.
+This assumes Python 101. No other Real-World Project is required first, though if you've built [Build a RAG App](/projects/rag-notes/) already, the free-tier LLM setup below will feel familiar.
 
-This is optional and ungraded. See [Real-World Projects](/projects) for the full, growing list.
+This is optional and ungraded. See [Real-World Projects](/projects/) for the full, growing list.
 
 ## 🎯 What you'll do
 
@@ -33,8 +33,8 @@ This is optional and ungraded. See [Real-World Projects](/projects) for the full
 
 That said, question generation and scoring *underneath* the bot are just regular functions that run a cell at a time, which is exactly what notebooks are good at. The badges below open a notebook that generates real LLM questions on a few sample topics and runs a few fake "players" through the scoring logic, so you can see both work without installing anything locally. It deliberately stops short of the Discord layer, for that, come back here and run `bot.py` locally or in Codespaces as described above.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/trivia-bot/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/trivia-bot/notebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/trivia-bot/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/trivia-bot/notebook.ipynb)
 
 ## Setup
 

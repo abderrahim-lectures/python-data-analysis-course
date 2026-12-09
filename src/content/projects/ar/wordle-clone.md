@@ -1,6 +1,7 @@
 ---
 title: "ابنِ نسخة من Wordle"
 description: "ابنِ لعبة Wordle حقيقية تعمل في الطرفية من الصفر: تغذية راجعة صحيحة للتخمينات بالأخضر/الأصفر/الرمادي (بما في ذلك خلل الحروف المتكررة الكلاسيكي)، وقائمة كلمات مخصصة، وتتبع إحصائيات دائم عبر الجلسات."
+difficulty: "beginner"
 ---
 
 
@@ -8,7 +9,7 @@ description: "ابنِ لعبة Wordle حقيقية تعمل في الطرفية
 
 يفترض هذا المشروع فقط الأساسيات بمستوى Python 101 ، الدوال، والقوائم، والقواميس، والحلقات، وقراءة وكتابة ملف. بلا pandas، بلا مفتاح API، بلا GPU، بلا أي خدمة خارجية من أي نوع ، فقط طرفية، وقائمة كلمات، وبعض المنطق الذي إتقانه أصعب مما يبدو. هذا ما يجعله مشروعًا من العالم الحقيقي *أبكر* ممتازًا لتجربته، حتى قبل بعض المشاريع المتعلقة بـpandas أو الذكاء الاصطناعي: كل ما تحتاجه هو أشياء قد أعطتك إياها Python 101 بالفعل، مطبَّقة على شيء ممتع فعلًا للعب بعده.
 
-هذا اختياري وغير مُقيَّم. راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا اختياري وغير مُقيَّم. راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -23,9 +24,9 @@ description: "ابنِ لعبة Wordle حقيقية تعمل في الطرفية
 - **GitHub Codespaces.** افتح [codespaces.new/abderrahim-lectures/python-data-analysis-course](https://codespaces.new/abderrahim-lectures/python-data-analysis-course) للحصول على بيئة تطوير سحابية مع تثبيت Node وPython و`uv` مسبقًا (راجع [`.devcontainer/devcontainer.json`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/.devcontainer/devcontainer.json)) ، نفس الأوامر أدناه تعمل من تبويب متصفح، دون أي تثبيت محلي على الإطلاق.
 - **Google Colab وKaggle Notebooks أو Binder.** لا يحتاج هذا المشروع إلى أي تبعيات خارجية، ما يجعله مناسبًا ممتازًا لدفتر الملاحظات بمعنى ما ، لكن موجه `input()` في دفتر الملاحظات مختلف قليلًا عن طرفية تفاعلية حقيقية: لا إعادة رسم للبلاطات الملونة في مكانها على سطر واحد، و(على Colab/Kaggle) لا تنجو الملفات المحلية للجلسة بشكل موثوق بين زيارات منفصلة، وهو ما يضرب ضد جزء "تستمر الإحصائيات عبر الجلسات" من هذا المشروع. يظل [`notebook.ar.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/wordle-clone/notebook.ar.ipynb) نسخة حقيقية قابلة للعب ، تستحق التجربة ، فقط اعلم أن التجربة الكاملة (البلاطات الملونة في الطرفية، والإحصائيات التي تستمر بين أيام لعب منفصلة) هي فعليًا شيء "شغّله محليًا".
 
-  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/wordle-clone/notebook.ar.ipynb)
-  [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/wordle-clone/notebook.ar.ipynb)
-  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fwordle-clone%2Fnotebook.ar.ipynb)
+  [![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/wordle-clone/notebook.ar.ipynb)
+  [![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/wordle-clone/notebook.ar.ipynb)
+  [![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fwordle-clone%2Fnotebook.ar.ipynb)
 
   {/* Badges point at this PR's branch; will point at `main` once merged. */}
 

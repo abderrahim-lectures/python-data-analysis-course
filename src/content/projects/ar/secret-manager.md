@@ -16,7 +16,7 @@ prerequisites: ["python-101/file-io", "python-101/dictionaries", "python-101/fun
 
 يبدو "مدير الأسرار" غريبًا ، أقبية، وحدات عتاد، اختصارات حكومية. اجرد التسويق وستجده ادعاءً: شفّر كلمة مرور أو مفتاح API بحيث لا يستطيع مهاجم يملك *وسيلة تخزينك كاملة* (خادمًا مخترقًا، نسخة احتياطية مسروقة) قراءة السر؛ وفك تشفيره فقط عندما يسأل شيء مشروع؛ واحتفظ بسجل تدقيق لكل مرة سأل فيها شيء. يبني هذا المشروع الجوهر الصادق لذلك الوعد بمكتبة `cryptography` في بايثون وAES-256-GCM وقبو JSON على القرص ، واجهة CLI تشفر سرًّا وتخزّنه وتفك تشفيره وتدون كل وصول، و*تثبت* أنها لاحظت العبث برفض فك تشفير أي شيء عُدّل. لا سحابة، ولا إعداد، ولا امتثال ، لكن كل آلية تلمسها هي الآلية الحقيقية التي تستخدمها مخازن الأسرار الحقيقية.
 
-يفترض هذا أساسيات بايثون 101 ، الإدخال/الإخراج للملفات والقواميس والدوال. لا خلفية تشفير مسبقة مطلوبة. إنه اختياري وغير مصنّف؛ راجع [المشاريع الواقعية](/ar/مشاريع) للقائمة الكاملة.
+يفترض هذا أساسيات بايثون 101 ، الإدخال/الإخراج للملفات والقواميس والدوال. لا خلفية تشفير مسبقة مطلوبة. إنه اختياري وغير مصنّف؛ راجع [المشاريع الواقعية](/ar/مشاريع/) للقائمة الكاملة.
 
 ## 🎯 ما ستفعله
 
@@ -34,9 +34,9 @@ prerequisites: ["python-101/file-io", "python-101/dictionaries", "python-101/fun
 
 **يشغّل Google Colab وKaggle Notebooks وBinder خط الأنابيب كله بأمانة** ، AES-256-GCM تشفير محلي بلا مفاتيح أو شبكة، لذا تعمل عمليات التشفير والتخزين وفك التشفير والتدقيق والتدوير وكشف العبث في دفتر مليغ نفس الطريقة في الصدفة. التحفظ الوحيد فلسفي: التشفير جيد بقدر حسن *التعامل مع المفاتيح*، ومكان دفتر الملاحظات الصادق هو «تعلّم الأساسية وانضباط التدقيق» ، الدرس أن مفتاحًا على القرص بجوار البيانات مسرح، ويجب أن تختبره بقراءة الكود لا بالثقة في شارة.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/secret-manager/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/secret-manager/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsecret-manager%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/secret-manager/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/secret-manager/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsecret-manager%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

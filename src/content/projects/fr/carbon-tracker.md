@@ -21,7 +21,7 @@ learningObjectives:
 
 Tes choix quotidiens émettent du carbone : conduire 10 km n'est pas la même chose que pédaler 10 km ou prendre le train 10 km, et manger de la viande n'est pas la même chose que manger des végétaux. Ce projet construit un petit **suivi d'empreinte carbone** honnête dans le terminal, un unique script Python qui sait combien de kg d'équivalent CO2 chaque activité coûte, travaille sur une semaine d'exemple d'entrées transports/alimentation/électricité, totalise tout par jour et par catégorie, dessine un diagramme à barres ASCII, vérifie la semaine contre un budget, sauvegarde tout dans un CSV et devient finalement une vraie commande avec les sous-commandes `add`, `report` et `reset`. Il n'utilise que la bibliothèque standard, pas d'installations, pas d'aléatoire, donc les nombres que tu vois ici sont exactement ceux que tu verras.
 
-Cela suppose les listes, dicts et boucles `for` de Python, et une utilisation basique du terminal. C'est un projet facultatif et non noté, consulte [Projets du monde réel](/fr/projets) pour la liste complète et grandissante. Chaque brique tourne sur une installation Python de base (3.10+).
+Cela suppose les listes, dicts et boucles `for` de Python, et une utilisation basique du terminal. C'est un projet facultatif et non noté, consulte [Projets du monde réel](/fr/projets/) pour la liste complète et grandissante. Chaque brique tourne sur une installation Python de base (3.10+).
 
 ## 🎯 Ce que tu vas faire
 
@@ -42,9 +42,9 @@ touch carbon_tracker.py
 
 **Google Colab, Kaggle Notebooks et Binder** fonctionnent aussi, chaque bloc est du Python pur, sans paquets tiers. Une exécution de type terminal (`% python3 carbon_tracker.py …`) n'est pas disponible dans les notebooks ; là-bas tu peux appeler directement les fonctions CLI. Le CSV et les valeurs sont identiques partout.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/carbon-tracker/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/carbon-tracker/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcarbon-tracker%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/carbon-tracker/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/carbon-tracker/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcarbon-tracker%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

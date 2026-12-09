@@ -84,7 +84,7 @@ async function init() {
       // arriving from a pasted link was sent to the English learn hub (the
       // same "English slug behind a locale prefix" bug as the learn-hub
       // cheatsheet links), which is also a locale switch for them.
-      back.setAttribute('href', fromThisSite ? document.referrer : `${localeBase}${NAV_WORDS[locale].learn}`);
+      back.setAttribute('href', fromThisSite ? document.referrer : `${localeBase}${NAV_WORDS[locale].learn}/`);
       back.textContent = fromThisSite
         ? t.back_to_lesson ?? '← Back to the lesson'
         : t.notfound_browse_lessons ?? '← Browse lessons';

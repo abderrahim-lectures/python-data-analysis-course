@@ -19,7 +19,7 @@ learningObjectives:
 
 « Quel modèle a gagné ? » est la question récurrente de tout projet qui entraîne des modèles, et un simple `results.txt` ne peut pas y répondre : même nom d'exécution, relancée deux fois, des colonnes modifiées, et la réponse dérive avec ce que quelqu'un a tapé en dernier. Ce projet construit l'honnête alternative : un journal `runs.jsonl` où chaque exécution est une dataclass (modèle, métrique, valeur, chemin d'artefact), les IDs dupliqués sont refusés à la porte, la meilleure exécution par métrique vient d'une table de direction (« rmse plus bas est mieux, accuracy plus élevé est mieux »), les artefacts reçoivent une empreinte SHA-256 que tu peux vérifier plus tard, et une CLI à cinq commandes (`add`, `list`, `best`) donne à l'ensemble l'allure d'un vrai outil. Tout est standard library et basé sur des fichiers, pas de base de données, pas de bibliothèque ML requise.
 
-Ceci suppose Python 101, listes, dicts, fonctions, plus les dataclasses (`from dataclasses import dataclass`) et la manipulation aisée de fichiers. C'est facultatif et non noté ; consulte [Real-World Projects](/fr/projets) pour la liste complète et grandissante.
+Ceci suppose Python 101, listes, dicts, fonctions, plus les dataclasses (`from dataclasses import dataclass`) et la manipulation aisée de fichiers. C'est facultatif et non noté ; consulte [Real-World Projects](/fr/projets/) pour la liste complète et grandissante.
 
 ## 🎯 Ce que tu vas faire
 
@@ -37,9 +37,9 @@ Ceci suppose Python 101, listes, dicts, fonctions, plus les dataclasses (`from d
 
 **Google Colab, Kaggle Notebooks, ou Binder** fonctionnent, le notebook à [`examples/experiment-tracker/notebook.fr.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/experiment-tracker/notebook.fr.ipynb) exécute le suiveur sur des enregistrements de type `runs.jsonl` en mémoire, de même forme.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/experiment-tracker/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/experiment-tracker/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fexperiment-tracker%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/experiment-tracker/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/experiment-tracker/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fexperiment-tracker%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

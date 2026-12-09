@@ -1,6 +1,7 @@
 ---
 title: "سكين الجيش السويسرية للـ JSON"
 description: "أداة سطر أوامر تقوم بتنسيق والتحقق والاستعلام وتحويل ملفات JSON بقوة تشبه JQ."
+difficulty: "beginner"
 tags: ["cli", "data-pipeline", "developer-tools"]
 ---
 
@@ -9,7 +10,7 @@ tags: ["cli", "data-pipeline", "developer-tools"]
 
 أي مطوّر يعمل مع JSON لديه دزينة عمليات صغيرة: نسّق هذا الملف، تحقّق من ذاك، استخرج هذا الحقل، حوّل إلى YAML. يبني هذا المشروع واجهة Click واحدة تتعامل معها كلها. إنها نوع الأدوات التي توفر دقائق كل يوم وتدفع ثمن نفسها خلال أسبوع.
 
-يفترض هذا إنهاء Python 101 وارتياحًا مع سير عمل CLI من [أدوات المطوّرين](/ar/مشاريع). هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة.
+يفترض هذا إنهاء Python 101 وارتياحًا مع سير عمل CLI من [أدوات المطوّرين](/ar/مشاريع/). هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة.
 
 ## 🎯 ما ستفعله
 
@@ -23,9 +24,9 @@ tags: ["cli", "data-pipeline", "developer-tools"]
 
 **محليًا باستخدام `uv`** هو المسار الأساسي ، هذه أداة CLI تقرأ الملفات وتكتبها.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/json-swiss-army-knife/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/json-swiss-army-knife/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fjson-swiss-army-knife%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/json-swiss-army-knife/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/json-swiss-army-knife/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fjson-swiss-army-knife%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

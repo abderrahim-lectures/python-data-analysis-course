@@ -1,7 +1,7 @@
 ---
 title: "التعديل لمتغير ثانٍ"
 description: "الانحدار المتعدد علاجًا لمفارقة سيمبسون: ماذا يعني المعامل المعدَّل، ومتى يجعل التعديل الأمور أسوأ."
-module: "applied-statistics"
+module: "inference-and-reporting"
 order: 18
 difficulty: "advanced"
 estimatedMinutes: 35

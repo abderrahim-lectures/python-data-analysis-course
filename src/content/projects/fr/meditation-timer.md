@@ -16,7 +16,7 @@ prerequisites: ["python-101/loops", "python-101/functions", "python-101/file-io"
 
 S'asseoir pour une méditation minutée a un problème qu'aucune application au monde n'est autorisée à régler, le téléphone qui bourdonne, les publicités, la séance de culpabilisation sur la série *avant* même que tu closes les yeux. Un minuteur de terminal n'a rien de tout cela : une invite simple, un compte à rebours, une cloche douce, on répète. Ce projet construit un petit CLI qui compte à rebours une session, sonne à chaque intervalle (pour que tu n'aies pas à vérifier l'horloge), guide un cycle de respiration en boîte 4-4-4-4, et journalise discrètement chaque session pour que tu puisses voir ta série grandir sans aucun jugement sur les jours de repos.
 
-Ceci suppose Python 101, boucles, fonctions, lecture et écriture de fichiers, et la gestion de base des dates. Rien au-delà : pas d'interface graphique, pas de web, pas de services externes. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets) pour la liste complète.
+Ceci suppose Python 101, boucles, fonctions, lecture et écriture de fichiers, et la gestion de base des dates. Rien au-delà : pas d'interface graphique, pas de web, pas de services externes. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets/) pour la liste complète.
 
 ## 🎯 Ce que tu vas faire
 
@@ -35,9 +35,9 @@ Ceci suppose Python 101, boucles, fonctions, lecture et écriture de fichiers, e
 
 **Google Colab, Kaggle Notebooks et Binder sont une façon raisonnable de *voir le code s'exécuter*, la logique de compte à rebours, le cycle de respiration, le journal CSV et les maths de série s'exécutent tous pour de vrai**, mais le notebook exécute chaque étape comme un instantané rapide et visible plutôt que comme une expérience réelle de temps qui s'écoule (une cellule `time.sleep` de 10 minutes est une mauvaise méditation). Utilise le notebook pour apprendre la mécanique ; lance la commande pour de vrai quand tu veux que le minuteur chronomètre réellement quelque chose.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meditation-timer/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meditation-timer/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fmeditation-timer%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meditation-timer/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meditation-timer/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fmeditation-timer%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

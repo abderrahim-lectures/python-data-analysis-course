@@ -70,3 +70,5 @@ public/architecture.*.json
 # galleries). skills-lock.json pins the version it was installed from, so a
 # fresh checkout can reinstall the exact tool rather than vendoring it here.
 .claude/skills/
+# The skills CLI also writes a per-agent copy here on `--copy` installs.
+.agents/

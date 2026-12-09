@@ -1,14 +1,15 @@
 ---
 title: "بناء وكيل مالي شخصي"
 description: "صنّف ملف CSV مصرفي مُصدَّر وحدد الإنفاق غير الاعتيادي، بدمج معالجة بيانات pandas مع وكيل نموذج لغوي يستدعي أدوات للتصنيف الذكي."
+difficulty: "intermediate"
 ---
 
 
 # 🐼 بناء وكيل مالي شخصي
 
-يفترض هذا المشروع أنك مرتاح مع Python 101، ويعتمد على أفكار من مشروعين آخرين من مشاريع العالم الحقيقي دون اشتراط أي منهما بصرامة: تنظيف بيانات pandas بمستوى مقارب لـ[درّب أول نموذج تعلّم آلي لك](/ar/مشاريع/ml-classifier) (تحميل CSV، التعامل مع أعمدة فوضوية)، ونمط وكيل استدعاء الأدوات من [بناء وكيل ذكاء اصطناعي](/ar/مشاريع/ai-agent) (نموذج لغوي يقرر استدعاء دوال بايثون الخاصة بك بدلًا من مجرد الرد بنص). رؤية أي منهما يساعد، لكن الخطوات أدناه تعيد شرح ما تحتاجه أثناء المضي.
+يفترض هذا المشروع أنك مرتاح مع Python 101، ويعتمد على أفكار من مشروعين آخرين من مشاريع العالم الحقيقي دون اشتراط أي منهما بصرامة: تنظيف بيانات pandas بمستوى مقارب لـ[درّب أول نموذج تعلّم آلي لك](/ar/مشاريع/ml-classifier/) (تحميل CSV، التعامل مع أعمدة فوضوية)، ونمط وكيل استدعاء الأدوات من [بناء وكيل ذكاء اصطناعي](/ar/مشاريع/ai-agent/) (نموذج لغوي يقرر استدعاء دوال بايثون الخاصة بك بدلًا من مجرد الرد بنص). رؤية أي منهما يساعد، لكن الخطوات أدناه تعيد شرح ما تحتاجه أثناء المضي.
 
-هذا اختياري وغير مُقيَّم ، مناسب بمجرد إنهائك Python 101. راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا اختياري وغير مُقيَّم ، مناسب بمجرد إنهائك Python 101. راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -25,9 +26,9 @@ description: "صنّف ملف CSV مصرفي مُصدَّر وحدد الإنف�
 
 **Google Colab وKaggle Notebooks أو Binder** تعمل أيضًا ، لا يحتاج هذا المشروع GPU، فقط pandas واستدعاء واحد لواجهة برمجية للنموذج اللغوي لكل معاملة غامضة. نسخة دفتر ملاحظات حقيقية وقابلة للتشغيل (نفس خط الأنابيب من الخطوات أدناه، تعمل على نفس ملف CSV النموذجي الاصطناعي) موجودة في [`examples/finance-agent/notebook.ar.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/finance-agent/notebook.ar.ipynb). انقر على شارة لتشغيله مباشرة، دون أي تثبيت محلي على الإطلاق:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/finance-agent/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/finance-agent/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ffinance-agent%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/finance-agent/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/finance-agent/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ffinance-agent%2Fnotebook.ar.ipynb)
 
 كن صادقًا مع نفسك بشأن المقايضة، مع ذلك: هذه طريقة أقل دقة لتجربة المشروع من مشروع `uv` محلي فعلي ، بلا ملفات منفصلة، بلا بنية مشروع حقيقية، مجرد خلايا في دفتر ملاحظات. عامِلها كطريقة سريعة للتجربة، لا المسار الأساسي.
 
@@ -179,11 +180,11 @@ print(f"Rule-based pass: {resolved}/{len(df)} categorized. {len(df) - resolved} 
 لو استمررت بإضافة كلمات مفتاحية إلى الأبد، هل ستستطيع في النهاية تغطية كل وصف مصرفي ممكن قد تراه شخص على الإطلاق؟ ماذا تعني إجابتك عن متى يتوقف نهج قائم على القواعد بحتة عن استحقاق الصيانة؟
 
 ## الخطوة 3: ابنِ أداة وكيل نموذج لغوي تصنّف المعاملات الغامضة
-### 3.1 هذا هو نفس شكل استدعاء الأدوات من [بناء وكيل ذكاء اصطناعي](/ar/مشاريع/ai-agent): دالة با...
+### 3.1 هذا هو نفس شكل استدعاء الأدوات من [بناء وكيل ذكاء اصطناعي](/ar/مشاريع/ai-agent/): دالة با...
 
 **👟 تلميح البداية :**
 
-هذا هو نفس شكل استدعاء الأدوات من [بناء وكيل ذكاء اصطناعي](/ar/مشاريع/ai-agent): دالة بايثون بتوثيق سلسلة، مُسلَّمة إلى `create_deep_agent`، يقرر النموذج استدعاءها بنفسه.
+هذا هو نفس شكل استدعاء الأدوات من [بناء وكيل ذكاء اصطناعي](/ar/مشاريع/ai-agent/): دالة بايثون بتوثيق سلسلة، مُسلَّمة إلى `create_deep_agent`، يقرر النموذج استدعاءها بنفسه.
 
 ```python
 import os

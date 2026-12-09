@@ -21,7 +21,7 @@ learningObjectives:
 
 تعديل الصور يدويًا في أداة رسم أمر جيد لصورة واحدة؛ ينهار حين تحتاج نفس الإصلاح ، تفتيح، قصّ، إطار ، لمئة صورة تصل على جدول زمني. يبني هذا المشروع الشيء الذي لا يستطيع إنسان فعله: محرر صور Python يقرأ تعليمة إنجليزية بسيطة مثل `crop to 400x300 and brighten 25%`، ويطبّقها على أي صورة، ويستطيع التراجع عن عمله الخاص. تقوم Pillow بجراحة البكسلات؛ ويقوم خط الأنابيب بالتمييز ورصة التراجع والمعالجة الدفعية.
 
-هذا يفترض Python 101 والراحة في استخدام مكتبات الطرف الثالث ، لا شيء من تحليل البيانات مطلوب. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض Python 101 والراحة في استخدام مكتبات الطرف الثالث ، لا شيء من تحليل البيانات مطلوب. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -39,9 +39,9 @@ learningObjectives:
 
 **Google Colab وKaggle Notebooks وBinder طريقة معقولة *لتجربة* خط الأنابيب الأساسي.** Pillow مثبّتة مسبقًا في Colab وKaggle، ويولّد دفتر الملاحظات أدناه صورته النموذجية الخاصة فيعمل كل خطوة فعلًا. التحفظ الصادق: رفع صورك *الخاصة* إلى دفتر ملاحظات احتكاك أكبر من توجيه CLI إلى مجلد محلي، فعامل مسار دفتر الملاحظات كصندوق رمل، و`uv` المحلي كسير العمل الحقيقي.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-image-editor/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-image-editor/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-image-editor%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-image-editor/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-image-editor/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-image-editor%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 
@@ -537,7 +537,7 @@ if __name__ == "__main__":
 ## إلى أين تذهب من هنا
 
 - وسّع جدول `OPS` بـ `grayscale`, `blur`, و`flip` كدوال نقية جديدة ، إضافة عملية الآن تكلف دالة من خمسة أسطر وإدخال قاموس واحد، لا فرع `if` جديدًا أبدًا.
-- استبدل محلل العبارات المعتادة باستدعاء نموذج لغوي من مستوى مجاني (انظر مشروع [مُراجِع الكود العامل](/projects/agentic-code-reviewer) لجدول المزوّدين) حتى تُترجم تعليمات مثل "make it look vintage" إلى استدعاءات `OPS` محدّدة المعاملات.
+- استبدل محلل العبارات المعتادة باستدعاء نموذج لغوي من مستوى مجاني (انظر مشروع [مُراجِع الكود العامل](/projects/agentic-code-reviewer/) لجدول المزوّدين) حتى تُترجم تعليمات مثل "make it look vintage" إلى استدعاءات `OPS` محدّدة المعاملات.
 - أضف *مقارنة* الصور إلى البيان: سجّل هاش الإدراك (perceptual hash) لكل مخرجات, ثم علّم جولات الدفعة حيث أنتجت مصادر متشابهة نتائج متباينة.
 - أدمِ رصة التراجع إلى القرص كملف سجل تعديلات لكل صورة، حتى ينجو `Retoucher` من إعادة تشغيل ، الخطوة الأولى نحو محرر غير-تدميري حقيقي.
 

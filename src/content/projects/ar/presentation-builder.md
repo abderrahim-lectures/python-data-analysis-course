@@ -17,7 +17,7 @@ prerequisites: ["python-101/file-io", "python-101/strings", "python-101/function
 
 تُحرَّر العروض التقديمية في أداة وتُقدَّم في أخرى، وفي الرحلة ذهابًا وإيابًا تموت الشرائح: تتغير الخطوط، وتنكسر التخطيطات، وتحاربك عروض keynote الغنية بالنقاط على كل بكسل. باني Markdown أولًا يتجاوز كل ذلك ، تكتب الشرائح كنص عادي مع `---` بينها، ويحوّلها أمر واحد إلى ملف HTML مكتفٍ بذاته يُفتح في أي مكان وأي متصفح دون أي تطبيق. يبني هذا المشروع ذلك الباني: يحلل عرضًا Markdown، ويعرض كل شريحة، ويطبّق سمة، ويرفع ملاحظات المتحدث، ويشحن `deck.html` واحدًا.
 
-يفترض هذا Python 101 ، إدخال/إخراج الملفات، والسلاسل، والدوال. لا شيء بعده: لا إطار عمل JavaScript، ولا قاعدة بيانات، ولا أداة بناء. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة.
+يفترض هذا Python 101 ، إدخال/إخراج الملفات، والسلاسل، والدوال. لا شيء بعده: لا إطار عمل JavaScript، ولا قاعدة بيانات، ولا أداة بناء. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة.
 
 ## 🎯 ما ستفعله
 
@@ -35,9 +35,9 @@ prerequisites: ["python-101/file-io", "python-101/strings", "python-101/function
 
 **Google Colab وKaggle Notebooks وBinder يشغّلون خط أنابيب التحليل والعرض بالكامل فعليًا** ، لا يحتاج شيء هنا مفتاحًا أو GPU. التحفظ الصادق في الميل الأخير: يطبع الدفتر HTML المولّد ويمكنه إغراقه في ملف للتنزيل، لكن *حلقة تحديث نافذة المتصفح* هي حيث يستحق باني شرائح مكانته، وهي تجربة ملفات محلية. استخدم الدفتر لتعلم الآلية؛ وابنِ عرضك الفعلي محليًا.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/presentation-builder/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/presentation-builder/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fpresentation-builder%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/presentation-builder/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/presentation-builder/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fpresentation-builder%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

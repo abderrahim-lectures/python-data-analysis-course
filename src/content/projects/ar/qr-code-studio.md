@@ -16,7 +16,7 @@ prerequisites: ["python-101/file-io", "python-101/strings", "python-101/function
 
 رمز QR أقل قطع البرمجيات بريقًا في ما ستفعله يومًا، والأكثر بقاءً: مطبوعة على ملصق أو تذكرة، يجب أن تنجو من الضبابية والاتساخ وهاتف مرفوع بزاوية غير مجاملة. على أدوات QR الحقيقية موازنة ثلاثة أشياء معًا ، مقدار البيانات التي تحشوها، ومقدار التلف الذي تنجو منه، وما إذا كانت تبدو علامةً تجاريةً لا مربعًا أسود. يبني هذا المشروع استوديو صغيرًا يفعل الثلاثة: يولّد رمزًا من نص، ويعيد تلوينه، ويدمغ شعارًا في وسطه، وينتج مجلدًا كاملًا من صف جدول بيانات لكل رمز ، ثم يتحقق من المجموعة بقراءة كل مصفوفة من القرص والتحقق من أنها تطابق ما طلبته.
 
-يفترض هذا Python 101 ، إدخال/إخراج الملفات، والسلاسل، والدوال. لا شيء بعده: لا ويب، ولا كاميرا، ولا APIs. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة.
+يفترض هذا Python 101 ، إدخال/إخراج الملفات، والسلاسل، والدوال. لا شيء بعده: لا ويب، ولا كاميرا، ولا APIs. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة.
 
 ## 🎯 ما ستفعله
 
@@ -34,9 +34,9 @@ prerequisites: ["python-101/file-io", "python-101/strings", "python-101/function
 
 **Google Colab وKaggle Notebooks وBinder يشغّلون خط الأنابيب كله بأمانة** ، توليد الكود، وإعادة التلوين، ودمغ الشعار، والتحقق المجمع كلها حسابات صور محلية بلا مفاتيح ولا GPU ، ويمكن للدفتر حتى عرض PNG المولّد بسطر inline فترى *المصفوفة* قبل أن تحفظها يومًا. الشيء الوحيد الذي لا يحدث في دفتر أن ترفع هاتفك إلى الشاشة ، وهو تحديدًا فحص المسح الذي سترغب في فعله محليًا لحظة هبوط الملفات.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/qr-code-studio/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/qr-code-studio/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fqr-code-studio%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/qr-code-studio/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/qr-code-studio/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fqr-code-studio%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

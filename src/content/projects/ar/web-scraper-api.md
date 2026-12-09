@@ -20,7 +20,7 @@ prerequisites:
 
 الويب في الغالب HTML يُقدَّم للبشر، لكن كل "مجموعة بيانات" لا يمكنك تنزيلها بدأت كنظام كشّطها شخصٌ ما. يبني هذا المشروع API كشط صغيرًا ومسؤولًا ضد [books.toscrape.com](https://books.toscrape.com/) ، موقع *مبني* للتدرب على هذا ، بعميل HTTP محدود المعدل يعيد المحاولة بأدب، ومحلل BeautifulSoup يحوّل HTML إلى سجلات منظمة، وزاحف ترقيم صفحات، ودالة واحدة قابلة لإعادة الاستخدام تُعيد JSON نظيفًا. النتيجة واجهة قراءة صغيرة خاصة بك فوق موقع ويب عام.
 
-هذا يفترض Python 101 وما يكفي من HTML لتمييز عنوان ورابط و`div` ، لا شيء من تحليل البيانات مطلوب. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للقائمة الكاملة والنامية.
+هذا يفترض Python 101 وما يكفي من HTML لتمييز عنوان ورابط و`div` ، لا شيء من تحليل البيانات مطلوب. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للقائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -36,9 +36,9 @@ prerequisites:
 
 **تشغيلات Google Colab وBinder كأدوات دفاتر** تعمل أيضًا ، كلاهما يملك وصولًا للشبكة، ويعكس الدفتر كل خطوة مع `!pip install` وطلبات حية إلى books.toscrape.com. **JupyterLite** غير مناسب فعلًا: يشغّل Python في صندوق متصفح بلا شبكة صادرة عامة، فلا شيء تبلغه `requests.get`. استخدم شارات الدفتر أو تشغيلًا محليًا لهذا، بصراحة.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/web-scraper-api/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/web-scraper-api/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fweb-scraper-api%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/web-scraper-api/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/web-scraper-api/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fweb-scraper-api%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

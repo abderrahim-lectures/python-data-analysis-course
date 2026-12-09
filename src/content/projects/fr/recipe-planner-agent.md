@@ -1,6 +1,7 @@
 ---
 title: "Construire un Agent Planificateur de Recettes"
 description: "Passe du playground dans le navigateur au vrai Python : construis un agent IA qui utilise des outils avec les deepagents de LangChain, qui suggère des repas à partir des ingrédients que tu as sous la main, ancré dans une vraie base de données de recettes locale."
+difficulty: "intermediate"
 ---
 
 
@@ -8,7 +9,7 @@ description: "Passe du playground dans le navigateur au vrai Python : construis 
 
 Tu tapes une liste d'ingrédients que tu as réellement sous la main, disons, des œufs, des tomates, de l'ail et du pain, et un agent suggère 2-3 vrais repas que tu pourrais préparer avec, puis construit une liste de courses pour tout ce qui manque pour le meilleur. Le twist qui en fait un agent authentiquement utile, pas juste un chatbot : il n'invente jamais de recette. Il appelle un outil qui cherche dans une vraie base de données de recettes locale et ne peut suggérer que ce que cet outil retourne réellement, la même idée d'ancrage derrière des systèmes bien plus sérieux de « ne laisse pas le modèle inventer des choses », réduite à quelque chose que tu peux construire en un après-midi.
 
-Cela suppose du Python de niveau Python 101. Avoir fait le [projet Agent IA](/fr/projets/ai-agent) d'abord est une vraie aide, pas une exigence stricte, ce projet réutilise le même framework `deepagents` et le même motif d'appel d'outils, juste avec un outil plus structuré et façonné pour le monde réel. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets) pour la liste complète et croissante.
+Cela suppose du Python de niveau Python 101. Avoir fait le [projet Agent IA](/fr/projets/ai-agent/) d'abord est une vraie aide, pas une exigence stricte, ce projet réutilise le même framework `deepagents` et le même motif d'appel d'outils, juste avec un outil plus structuré et façonné pour le monde réel. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets/) pour la liste complète et croissante.
 
 ## 🎯 Ce que tu vas faire
 
@@ -26,9 +27,9 @@ Cela suppose du Python de niveau Python 101. Avoir fait le [projet Agent IA](/fr
 
 **Google Colab, Kaggle Notebooks, ou Binder** conviennent aussi, c'est un script léger qui appelle juste une API, pas de GPU ni d'installation lourde. Une version notebook prête à exécuter de ce projet ([`examples/recipe-planner-agent/notebook.fr.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/recipe-planner-agent/notebook.fr.ipynb)) est à un clic :
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/recipe-planner-agent/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/recipe-planner-agent/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Frecipe-planner-agent%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/recipe-planner-agent/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/recipe-planner-agent/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Frecipe-planner-agent%2Fnotebook.fr.ipynb)
 
 C'est une façon de moindre fidélité de vivre le projet qu'un vrai projet `uv` local, pas de fichiers séparés, pas de vraie structure de projet, mais parfaitement faisable pour tester l'idée. Définis ta clé API avec `os.environ["GITHUB_TOKEN"] = "..."` dans la cellule getpass (ou utilise le panneau Secrets de Colab).
 
@@ -87,7 +88,7 @@ cd recipe-planner-agent
 uv add deepagents langchain-openai python-dotenv
 ```
 
-`uv init` crée un petit projet (un `pyproject.toml` qui suit tes dépendances) et `uv add` installe les paquets dans un environnement isolé pour ce projet automatiquement, sans configuration manuelle d'environnement virtuel. `deepagents` est le framework de LangChain pour construire des agents avec utilisation d'outils intégrée, le même que celui utilisé dans le [projet Agent IA](/fr/projets/ai-agent) ; `langchain-openai` est le paquet d'intégration que cet exemple utilise pour parler à GitHub Models (son API est compatible OpenAI, donc le paquet d'intégration OpenAI fonctionne aussi pour lui, voir l'astuce ci-dessous si tu as choisi un fournisseur différent) ; `python-dotenv` te permet de garder ta clé API dans un fichier `.env` local.
+`uv init` crée un petit projet (un `pyproject.toml` qui suit tes dépendances) et `uv add` installe les paquets dans un environnement isolé pour ce projet automatiquement, sans configuration manuelle d'environnement virtuel. `deepagents` est le framework de LangChain pour construire des agents avec utilisation d'outils intégrée, le même que celui utilisé dans le [projet Agent IA](/fr/projets/ai-agent/) ; `langchain-openai` est le paquet d'intégration que cet exemple utilise pour parler à GitHub Models (son API est compatible OpenAI, donc le paquet d'intégration OpenAI fonctionne aussi pour lui, voir l'astuce ci-dessous si tu as choisi un fournisseur différent) ; `python-dotenv` te permet de garder ta clé API dans un fichier `.env` local.
 
 Si tu as choisi un fournisseur différent ci-dessus, remplace `langchain-openai` par le paquet de ce fournisseur, `langchain-google-genai` (Gemini), `langchain-groq` (Groq), ou `langchain-mistralai` (Mistral). Cerebras et OpenRouter sont aussi compatibles OpenAI, donc ils utilisent `langchain-openai` également, juste avec un `base_url` différent.
 

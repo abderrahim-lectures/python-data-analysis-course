@@ -19,7 +19,7 @@ learningObjectives:
 
 كل مهمة بيانات حقيقية تبدو هكذا: خذ الطلبات من CSV والعملاء من JSON، وضمّها، وأسقط الصفوف التي لا تنتمي، واجمع الأشياء، واكتب النتيجة إلى مكان يمكن لأداة أن تستعلم منه. ذلك النمط ، **استخراج، تحويل، تحميل** ، هو ما يبنيه هذا المشروع بدون سوى المكتبة القياسية: مستخرج CSV، ومستخرج JSON، وتحويل ينظّف ويضم مع الإبلاغ عن كل تجاوُز، وتجميع يجيب عن "الإيرادات حسب المدينة"، وتحميل SQLite *قابل لإعادة التشغيل بأمان (idempotent)*: شغّله خمس مرات، ما زالت الصفوف أربعة بالضبط. الخطوة الأخيرة تُصلّب المشروع كله ضد أكثر إخفاقاته شيوعًا في الإنتاج ، ملف مصدر ناقص ، دون ترك المستودع في حالة نصف كتابة. لا pandas. لا إطار عمل. فقط `csv` و`json` و`sqlite3` يقومون بعمل حقيقي.
 
-هذا يفترض إنهاء Python 101 ، قوائم، قواميس، حلقات، دوال ، مع راحة في قراءة الملفات والطرفية. لا شيء هنا يحتاج numpy أو pandas. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض إنهاء Python 101 ، قوائم، قواميس، حلقات، دوال ، مع راحة في قراءة الملفات والطرفية. لا شيء هنا يحتاج numpy أو pandas. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -37,9 +37,9 @@ learningObjectives:
 
 **Google Colab أو Kaggle Notebooks أو Binder** تعمل ، الدفتر في [`examples/etl-pipeline/notebook.ar.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/etl-pipeline/notebook.ar.ipynb) يشغّل نفس ETL على مصادر العينة المرفقة في الذاكرة.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/etl-pipeline/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/etl-pipeline/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fetl-pipeline%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/etl-pipeline/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/etl-pipeline/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fetl-pipeline%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

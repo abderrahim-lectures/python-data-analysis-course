@@ -1,6 +1,7 @@
 ---
 title: "عُدّ الأشياء في الوقت الفعلي باستخدام كاميرا ويب"
 description: "عُدّ الأشياء مباشرة من بثّ كاميرا ويب بـOpenCV ونموذج YOLO11n مُدرَّب مسبقًا ، أو شغّل نفس الكشف على صورة أو فيديو نموذجي مرفق دون أي كاميرا على الإطلاق."
+difficulty: "intermediate"
 ---
 
 
@@ -8,7 +9,7 @@ description: "عُدّ الأشياء مباشرة من بثّ كاميرا وي
 
 يفترض هذا المشروع أنك مرتاح مع Python بمستوى 101 ، الدوال، والحلقات، وتثبيت الحزم ، ولا يحتاج أي خلفية سابقة في تحليل البيانات أو التعلم الآلي. إنها أول غزوة لهذا المساق في الرؤية الحاسوبية: بدلًا من تحميل نموذج مُدرَّب مسبقًا يقرأ نصًا أو صفوفًا جدولية، ستحمّل نموذجًا يقرأ بكسلًا، وتستخدمه للإجابة عن سؤال عملي حقًا في الوقت الفعلي ، "كم عدد *هذا* أمام الكاميرا الآن؟"
 
-هذا اختياري وغير مُقيَّم. راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا اختياري وغير مُقيَّم. راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -25,9 +26,9 @@ description: "عُدّ الأشياء مباشرة من بثّ كاميرا وي
 - **GitHub Codespaces** يمنحك بيئة تطوير سحابية بدون أي إعداد (Node، وPython، و`uv` مثبَّتة بالفعل ، انظر [`.devcontainer/devcontainer.json`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/.devcontainer/devcontainer.json))، والخطوات 1–4 (الصورة النموذجية، والعدّ، والفيديو النموذجي) تعمل بشكل جيد هناك. الخطوة 5 لن ، فمساحة Codespace تعمل على خادم بعيد دون وصول إلى كاميرا ويب المحلية لديك أيضًا.
 - **Google Colab أو Kaggle Notebooks أو Binder** مناسبة لنسخة **الصورة-النموذجية-فقط** من هذا المشروع، لا كاميرا الويب الحية. دفتر ملاحظات حقيقي وقابل للتشغيل يحمّل الصور النموذجية المرفقة ويشغّل كود الكشف نفسه موجود في [`examples/webcam-object-counter/notebook.ar.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/webcam-object-counter/notebook.ar.ipynb) (سيشير إلى `main` بمجرد الدمج). انقر على شارة لتشغيله مباشرة:
 
-  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/webcam-object-counter/notebook.ar.ipynb)
-  [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/webcam-object-counter/notebook.ar.ipynb)
-  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fwebcam-object-counter%2Fnotebook.ar.ipynb)
+  [![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/webcam-object-counter/notebook.ar.ipynb)
+  [![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/webcam-object-counter/notebook.ar.ipynb)
+  [![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fwebcam-object-counter%2Fnotebook.ar.ipynb)
 
   كن صادقًا مع نفسك حول ما يمنحك إياه هذا: كشف الصور النموذجية فقط، لا بثّ كاميرا حي. إنها طريقة جيدة حقًا لرؤية النموذج يعمل دون أي تثبيت، لكنها ليست نفس مشروع الخطوة 5.
 
@@ -376,7 +377,7 @@ uv run python detect_webcam.py
 
 - **تتبع الأشياء، لا الكشف فقط.** يشير السؤال السقراطي في الخطوة 3 إلى الفجوة الحقيقية: يعدّ هذا المشروع الأشياء *لكل إطار*، لا أشياء مميزة *عبر* الفيديو. مكتبات مثل وضع التتبع المدمج الخاص بـ`ultralytics` نفسه (`model.track(...)`، باستخدام خوارزميات مثل ByteTrack) تُسند معرّفًا دائمًا لكل جسم عبر الأطر، لذا تصبح "كم شخصًا *مميزًا* عبر الإطار" قابلة للإجابة بدلًا من مجرد "كم في الإطار الآن؟"
 - **نموذج أكبر وأدق.** يتاجر `yolo11n.pt` (علامة "n" تعني nano) ببعض الدقة مقابل السرعة والحجم. يشحن `ultralytics` نقاط تحقق أكبر (`yolo11s.pt`، و`yolo11m.pt`، وما فوق) تكشف بشكل أكثر موثوقية، خاصةً على الأجسام الصغيرة أو المغطاة جزئيًا، على حساب الحاجة لحوسبة أكثر لكل إطار ، يستحق التجربة إذا بدت أعداد الخطوة 4 الحية غير موثوقة على إعدادك الخاص.
-- **فئة مخصصة، لا فئات COCO الثمانين فقط.** يتعرّف YOLO11n فقط على ما تدرب عليه. الضبط الدقيق لنموذج YOLO على صورك المصنفة الخاصة (نسخة أصغر بكثير من الفكرة نفسها كـ[مشروع Fine-tune a Small Language Model](/ar/مشاريع/finetune-llm-unsloth)) يتيح لك عدّ شيء لم تضمّنه COCO أبدًا ، منتج محدد على رف، أداة محددة، أي شيء يمكنك تصنيف بضع مئات من الأمثلة منه.
+- **فئة مخصصة، لا فئات COCO الثمانين فقط.** يتعرّف YOLO11n فقط على ما تدرب عليه. الضبط الدقيق لنموذج YOLO على صورك المصنفة الخاصة (نسخة أصغر بكثير من الفكرة نفسها كـ[مشروع Fine-tune a Small Language Model](/ar/مشاريع/finetune-llm-unsloth/)) يتيح لك عدّ شيء لم تضمّنه COCO أبدًا ، منتج محدد على رف، أداة محددة، أي شيء يمكنك تصنيف بضع مئات من الأمثلة منه.
 
 ## شارك مشروعك مع الصف
 

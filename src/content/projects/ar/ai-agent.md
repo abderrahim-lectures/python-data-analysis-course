@@ -1,6 +1,7 @@
 ---
 title: "بناء وكيل ذكاء اصطناعي"
 description: "تخرّج من بيئة اللعب داخل المتصفح إلى Python حقيقية: ثبّت Python محليًا وابنِ أول وكيل ذكاء اصطناعي لك باستخدام deepagents من LangChain."
+difficulty: "intermediate"
 ---
 
 
@@ -8,7 +9,7 @@ description: "تخرّج من بيئة اللعب داخل المتصفح إلى
 
 كل شيء في الدورة حتى الآن عمل في بيئة تجريبية معزولة داخل المتصفح ، حتى تتمكن من البدء بكتابة Python من اليوم الأول بلا أي إعداد. هذا المشروع هو خطوة التخرّج: ثبّت Python فعليًا على جهازك الخاص، ثم استخدمها لبناء شيء لم تستطع بيئة البرمجة تشغيله أبدًا ، وكيل ذكاء اصطناعي بمفتاح API خاص به، يستدعي نموذج لغوي حقيقي.
 
-هذا اختياري وغير مُقيَّم ، خيار جيد بمجرد إنهاء Python 101 (أساسيات معالجة البيانات من تحليل البيانات ميزة إضافية، وليست شرطًا). راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة، والتي تنمو باستمرار.
+هذا اختياري وغير مُقيَّم ، خيار جيد بمجرد إنهاء Python 101 (أساسيات معالجة البيانات من تحليل البيانات ميزة إضافية، وليست شرطًا). راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة، والتي تنمو باستمرار.
 
 ## 🎯 ما ستفعله
 
@@ -26,9 +27,9 @@ description: "تخرّج من بيئة اللعب داخل المتصفح إلى
 
 **Google Colab أو Kaggle Notebooks أو Binder** تعمل أيضًا، لأن هذا المشروع لا يحتاج GPU ، نسخة دفتر ملاحظات حقيقية وقابلة للتشغيل من وكيل هذا المشروع (نفس الأدوات التجريبية وإعداد `create_deep_agent` كما في الخطوة 1 أدناه) موجودة في [`examples/ai-agent/notebook.ar.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-agent/notebook.ar.ipynb). انقر على شارة لتشغيله مباشرة، دون أي تثبيت محلي على الإطلاق:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-agent/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-agent/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-agent%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-agent/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-agent/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-agent%2Fnotebook.ar.ipynb)
 
 كن صريحًا مع نفسك بشأن المقايضة رغم ذلك: هذه طريقة أقل دقة لتجربة المشروع مقارنة بمشروع `uv` محلي حقيقي ، لا ملفات منفصلة، لا بنية مشروع حقيقية، مجرد خلايا في دفتر ملاحظات. تعامل معها كطريقة سريعة للتجربة، لا كالمسار الأساسي.
 

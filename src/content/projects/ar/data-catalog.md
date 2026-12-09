@@ -19,7 +19,7 @@ learningObjectives:
 
 قبل أن يملك أي شخص استخدام البيانات، يجب على أحد *أن يجدها*، ويثق بما هي، ويعرف من أين جاءت. هذا عمل كتالوج البيانات ، فهرس المؤسسة لمجموعات بياناتها الخاصة. يبني هذا المشروع واحدًا حقيقيًا صغيرًا: يفحص ملفات CSV ويسجّل مخططها (أعمدة، أنواع مستنتجة، عدد صفوف) في فهرس JSON دائم، ويجيب عن عمليات بحث نص حر عبر أسماء مجموعات البيانات والأعمدة، ويتتبع *الأنساب* ، أي مجموعة بيانات تغذي أي تحويل، بحيث تستطيع الإجابة عن "ما الذي ينكسر إذا تغير هذا CSV؟" باجتياز لا بتخمين.
 
-هذا يفترض Python 101 مع قراءة `csv` مريحة ، مجموعات، قواميس، ودوال. لا يُشترط شيء من وحدة تحليل البيانات. إنه اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض Python 101 مع قراءة `csv` مريحة ، مجموعات، قواميس، ودوال. لا يُشترط شيء من وحدة تحليل البيانات. إنه اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -37,9 +37,9 @@ learningObjectives:
 
 **Google Colab أو Kaggle Notebooks أو Binder** تعمل جيدًا لنصف *منطق البحث* من هذا المشروع ، دفتر الملاحظات في [`examples/data-catalog/notebook.ar.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-catalog/notebook.ar.ipynb) يشغّل كل خطوة على مجموعات بيانات عينات مرفقة. الملاحظة الصادقة: ملفات CSV العينات في دفتر الملاحظات ثابتة، لذا سحر "افحص *مجلدي*" تجربة `uv` محلية.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-catalog/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-catalog/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fdata-catalog%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-catalog/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/data-catalog/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fdata-catalog%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

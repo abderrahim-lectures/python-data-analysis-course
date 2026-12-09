@@ -18,7 +18,7 @@ prerequisites: ["أساسيات Python (فئات، دوال، قواميس)", "p
 
 نظام إدارة علاقات العملاء (CRM) هو مصدر الحقيقة المشترك لفريق مبيعات: كل جهة اتصال، كل صفقة، كل مكالمة وبريد إلكتروني تعيش في مكان واحد بحيث لا يتسلل شيء. يبني هذا المشروع CRM خفيفًا من الصفر ، ستُنشئ جهات اتصال وصفقات وأنشطة كفئات Python dataclass مكتوبة، وتصمم مخطط SQLite بمفاتيح أجنبية حقيقية، وتكتب استعلامات مُعامَلة للبحث والفلترة، وتدفع الصفقات عبر خط أنابيب مُتحقَّق، وتعيد بناء خط زمني لجهة اتصال، وتعرض كل ذلك في مخرجات جداول `rich` نظيفة.
 
-هذا يفترض Python 101 وارتياحًا كافيًا مع SQL لقراءة SELECT ، لا يُشترط شيء من تحليل البيانات. إنه اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض Python 101 وارتياحًا كافيًا مع SQL لقراءة SELECT ، لا يُشترط شيء من تحليل البيانات. إنه اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -37,9 +37,9 @@ prerequisites: ["أساسيات Python (فئات، دوال، قواميس)", "p
 
 **Google Colab وKaggle Notebooks** طريقة حقيقية لتشغيل هذا ، يعمل SQLite في الذاكرة (`:memory:`)، وكود Python متوافق تمامًا. التحفظ الصادق هو `rich`: خلايا دفاتر الملاحظات تعرض الجداول بنص عادي (تختفي الألوان)، ولا توجد بيانات دائمة بين الجلسات. يستخدم دفتر الملاحظات أدناه قاعدة بيانات في الذاكرة مزروعة بجهتي اتصال عيّنتين وصفقاتهما، لذا كل استعلام يرجع نتائج تبدو حقيقية حتى لو لم يبقَ شيء بعد إعادة تشغيل النواة. استخدمه لرؤية المخطط والاستعلامات تعمل من البداية للنهاية؛ انتقل إلى `uv` محلي أو Codespace متى أردت بياناتك الخاصة أن تبقى.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/crm-system/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/crm-system/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcrm-system%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/crm-system/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/crm-system/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcrm-system%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

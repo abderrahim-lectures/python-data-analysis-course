@@ -21,7 +21,7 @@ learningObjectives:
 
 « L'apprentissage automatique automatisé » des tutoriels vit sur un serveur que tu loues. Ce projet fait tourner la même idée sur ton ordinateur portable : un petit pilote automatique qui prend des lignes brutes, les nettoie avec un pipeline chaîné, fait courir une poignée de modèles avec une vraie validation croisée, ajuste les plus prometteurs avec une recherche par grille, et exporte un vainqueur sérialisé que tu peux recharger n'importe où. En chemin, il enseigne la discipline que les vraies bibliothèques ML encodent : **la division train/test est décidée avant tout ajustement**, l'**imputer et le scaler apprennent uniquement des données d'entraînement**, et une **recherche par grille ajustée sur la validation croisée peut quand même diverger du jeu de test**, ce projet rend les trois observables avec des données petites et générées à la main. Le jeu de données est synthétique (des statistiques de trafic réseau qui corrèlent avec un statut sain/malsain), donc chaque nombre de ce guide est reproductible à partir d'une graine fixe.
 
-Cela suppose pandas, sklearn de base, et un peu de numpy. C'est un projet facultatif et non noté, consulte [Projets du monde réel](/fr/projets) pour la liste complète et grandissante. Installe deux paquets (`pandas`, `scikit-learn`), `uv` rend cela indolore.
+Cela suppose pandas, sklearn de base, et un peu de numpy. C'est un projet facultatif et non noté, consulte [Projets du monde réel](/fr/projets/) pour la liste complète et grandissante. Installe deux paquets (`pandas`, `scikit-learn`), `uv` rend cela indolore.
 
 ## 🎯 Ce que tu vas faire
 
@@ -42,9 +42,9 @@ uv add pandas scikit-learn joblib
 
 **Google Colab, Kaggle Notebooks et Binder** exécutent chaque étape sans modification, les deux plateformes livrent pandas et scikit-learn préinstallés. Les données synthétiques et les graines fixes rendent la sortie du notebook identique d'une machine à l'autre.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/automl-pipeline/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/automl-pipeline/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fautoml-pipeline%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/automl-pipeline/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/automl-pipeline/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fautoml-pipeline%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

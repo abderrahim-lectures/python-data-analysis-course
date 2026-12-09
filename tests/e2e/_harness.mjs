@@ -64,7 +64,7 @@ export async function goto(path) {
   await new Promise(r => setTimeout(r, 300));
 }
 
-export const reset = () => evaluate('(localStorage.clear(), localStorage.setItem("pda:onboarded", "1"), 1)');
+export const reset = () => evaluate('(localStorage.clear(), 1)');
 
 const results = [];
 const check = (name, actual, expected) => {

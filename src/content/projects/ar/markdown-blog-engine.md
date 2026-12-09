@@ -17,7 +17,7 @@ prerequisites: ["python-101/file-io", "python-101/strings", "python-101/data-str
 
 الويب مبني على المواقع الثابتة ، مجلد من منشورات نص عادي، وخطوة ترجمة واحدة، وكومة ملفات HTML لا تحتاج خادمًا ولا قاعدة بيانات ولا إطار عمل JavaScript لخدمتها. يبني هذا المشروع مولد مواقع ثابتة مصغرًا: يقرأ مجلد `posts/` من ملفات Markdown، ويحلل البيانات الوصفية YAML في كل منها للعنوان/التاريخ/الوسوم، ويحوّل الجسم إلى HTML، ويخرّج `site/` مكتملًا مع صفحة فهرس وقوائم منشورات مصفّاة بالوسوم ، الشكل نفسه لمحركات خلف ألف مدونة حقيقية.
 
-يفترض هذا إنهاء Python 101 ، إدخال/إخراج الملفات، والسلاسل، والقواميس، والدوال. لا شيء أبعد من ذلك: لا أطر عمل، ولا قاعدة بيانات، ولا خدمات خارجية. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة.
+يفترض هذا إنهاء Python 101 ، إدخال/إخراج الملفات، والسلاسل، والقواميس، والدوال. لا شيء أبعد من ذلك: لا أطر عمل، ولا قاعدة بيانات، ولا خدمات خارجية. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة.
 
 ## 🎯 ما ستفعله
 
@@ -35,9 +35,9 @@ prerequisites: ["python-101/file-io", "python-101/strings", "python-101/data-str
 
 **Google Colab وKaggle Notebooks وBinder طريقة مناسبة *لرؤية الآلية تعمل*، لكنها ضعيفة في المردود.** يولّد الدفتر أدناه مجلد `posts/` افتراضيًا في الذاكرة ويصيغ الموقع كاملًا إلى دليل يمكنك فحصه خلية بخلية ، بحيث يعمل التحليل والقولبة والتجميع كلها بأمانة. ما لا يستطيع فعله جيدًا هو الحلقة الحقيقية المتمثلة في *كتابتك post.md الخاص بك وتحديث الصفحة*؛ تلك تمرين نظام ملفات زائد متصفح، وهو ما يمنحك إياه المسار المحلي أو مسار Codespace. استخدم الدفتر لتعلم الخطوات؛ وانتقل إلى `uv` عندما تريد النشر.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/markdown-blog-engine/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/markdown-blog-engine/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fmarkdown-blog-engine%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/markdown-blog-engine/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/markdown-blog-engine/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fmarkdown-blog-engine%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

@@ -42,13 +42,29 @@ function sha256(content) {
 }
 
 // Astro's ClientRouter (View Transitions) inserts a fixed
-// `<script type="module" src="data:application/javascript,"/>` on every
-// soft navigation as a synchronization barrier while waiting for other
-// module scripts to load. Its content never varies across builds or pages,
-// so its hash is hardcoded here rather than computed -- without it, EVERY
-// soft navigation on the site throws a CSP violation and blocks the
-// ClientRouter's own script re-execution.
-const CLIENT_ROUTER_PLACEHOLDER_HASH = 'sha256-REaHnPdgxmRomsKzMwMY6VF7JTR0qH10P8XPa+y2FGU=';
+// `<script type="module" src="data:application/javascript,"/>` on soft
+// navigations as a synchronization barrier while waiting for other module
+// scripts to load. A `data:` source in script-src would also let any
+// injected markup run a data: script regardless of the hash list, so the
+// policy must not allow it. Instead, this pass rewrites that literal in the
+// built router chunk to a same-origin empty module (public/astro-empty-
+// module.js), which 'self' already permits. The barrier behaves the same:
+// it still fires load/error and still sequences the inline module scripts.
+const EMPTY_MODULE_URL = process.env.ASTRO_BASE && process.env.ASTRO_BASE !== '/'
+  ? `${process.env.ASTRO_BASE.replace(/\/$/, '')}/astro-empty-module.js`
+  : '/astro-empty-module.js';
+
+async function patchClientRouterPlaceholder() {
+  let patched = 0;
+  for await (const rel of glob('_astro/*.js', {cwd: DIST})) {
+    const path = new URL(rel, DIST);
+    const source = await readFile(path, 'utf-8');
+    if (!source.includes('data:application/javascript,')) continue;
+    await writeFile(path, source.split('data:application/javascript,').join(EMPTY_MODULE_URL), 'utf-8');
+    patched++;
+  }
+  return patched;
+}
 
 function isHashableScript(attrs) {
   if (/\bsrc\s*=/.test(attrs)) return false; // external script, governed by 'self' already
@@ -107,7 +123,7 @@ async function main() {
   // set to every page -- whichever page loads first, its CSP already covers
   // every other page's scripts too.
   const html = new Map();
-  const globalHashes = new Set([CLIENT_ROUTER_PLACEHOLDER_HASH]);
+  const globalHashes = new Set();
   for (const rel of files) {
     const path = new URL(rel, DIST);
     const content = await readFile(path, 'utf-8');
@@ -129,6 +145,8 @@ async function main() {
     }
   }
   console.log(`[harden-csp] Patched ${patched}/${files.length} HTML files with ${globalHashes.size} shared script hashes.`);
+  const routerPatched = await patchClientRouterPlaceholder();
+  console.log(`[harden-csp] Pointed the ClientRouter barrier at ${EMPTY_MODULE_URL} in ${routerPatched} chunk(s).`);
 }
 
 main();

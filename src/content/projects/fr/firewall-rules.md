@@ -16,7 +16,7 @@ prerequisites: ["Python 101"]
 
 Les règles de pare-feu sont les garde-fous de la sécurité réseau, une seule règle mal configurée peut ouvrir un port sur internet ou bloquer silencieusement du trafic légitime. Ce projet construit un outil CLI qui gère un ensemble de règles comme des données structurées : tu écris les règles en Python, tu les valides pour détecter les conflits, tu simules comment le trafic réel circulerait à travers les règles, et tu déploies les changements comme un diff contre l'état courant avec un retour arrière en une commande. L'objectif est un outil qui rend la gestion du pare-feu auditable et réversible au lieu d'effrayante et mystérieuse.
 
-Ceci suppose Python 101, rien venant d'Analyse de données n'est requis. Facultatif et non noté ; consulte [Real-World Projects](/fr/projets) pour la liste complète.
+Ceci suppose Python 101, rien venant d'Analyse de données n'est requis. Facultatif et non noté ; consulte [Real-World Projects](/fr/projets/) pour la liste complète.
 
 ## 🎯 Ce que tu vas faire
 
@@ -33,9 +33,9 @@ Ceci suppose Python 101, rien venant d'Analyse de données n'est requis. Faculta
 
 **Google Colab, Kaggle Notebooks, et Binder** fonctionnent pour essayer l'outil. Le notebook installe les mêmes bibliothèques et utilise le même code ; il utilise des règles d'échantillon et un trafic simulé au lieu de toucher de vraies configurations de pare-feu.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/firewall-rules/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/firewall-rules/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ffirewall-rules%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/firewall-rules/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/firewall-rules/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ffirewall-rules%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

@@ -20,7 +20,7 @@ learningObjectives:
 
 Componer una melodía desde la nada es un problema de página en blanco; componer una *variación* de una melodía que ya te gusta es un problema de estadística. Este proyecto construye el segundo tipo de compositor: lee una melodía semilla corta, aprende cómo tiende a seguir cada nota a la anterior, luego genera melodías nuevas a partir de ese modelo aprendido, apila acordes debajo y exporta el resultado como un archivo MIDI genuino, un archivo de canción que puedes abrir en cualquier reproductor o estación de trabajo de audio digital. La "IA" aquí es elegante y honesta: una cadena de Markov, que no es más que "según lo que he escuchado hasta ahora, ¿qué nota suele venir después?"
 
-Esto asume Python 101 y nada de Análisis de Datos, y requiere cero teoría musical para obtener un resultado reproducible, aunque el paso de Armonía tendrá mucho más sentido si tarareas la melodía. Es opcional y no calificado; consulta [Proyectos del mundo real](/es/proyectos) para la lista completa y creciente.
+Esto asume Python 101 y nada de Análisis de Datos, y requiere cero teoría musical para obtener un resultado reproducible, aunque el paso de Armonía tendrá mucho más sentido si tarareas la melodía. Es opcional y no calificado; consulta [Proyectos del mundo real](/es/proyectos/) para la lista completa y creciente.
 
 ## 🎯 Lo que harás
 
@@ -38,9 +38,9 @@ Esto asume Python 101 y nada de Análisis de Datos, y requiere cero teoría musi
 
 **Google Colab, Kaggle Notebooks y Binder son una forma genuina de ejecutar cada paso**, porque el generador en sí es Python puro más una librería instalable con pip (`!pip install midiutil`). La advertencia honesta: el sistema de archivos del notebook es efímero, así que el `.mid` que exportas vive ahí, descárgalo antes de que la sesión se cierre. Tampoco hay salida de audio en un notebook, así que igual querrás traer el archivo a tu máquina local para *escuchar* de verdad el resultado.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-music-composer/notebook.es.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-music-composer/notebook.es.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-music-composer%2Fnotebook.es.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-music-composer/notebook.es.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-music-composer/notebook.es.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-music-composer%2Fnotebook.es.ipynb)
 
 ## Configuración
 

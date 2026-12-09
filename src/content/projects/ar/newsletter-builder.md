@@ -20,7 +20,7 @@ prerequisites:
 
 تواجه كل قائمة بريد الخط الأنابيب نفسه: خذ قالبًا، واملأه لكل مشترك، وتتبع من فتح ومن نقر، واكتشف سطر الموضوع الذي يعمل فعلًا. يبني هذا المشروع ذلك الخط في Python ، محرك قوالب regex، وقائمة مشتركين CSV بالوسوم، ومتعقب فتح/نقر يحسب معدلات صادقة، واختبار A/B لأسطر الموضوع، وخطوة أخيرة تصيغ نسخة شخصية لكل مشترك في قطاع.
 
-يفترض هذا إنهاء Python 101 وارتياحـًا مع الدوال والقواميس والقوائم ، ستقابل pandas في خطوة واحدة، لكن لا شيء أبعد من ذلك مطلوب. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة المتنامية.
+يفترض هذا إنهاء Python 101 وارتياحـًا مع الدوال والقواميس والقوائم ، ستقابل pandas في خطوة واحدة، لكن لا شيء أبعد من ذلك مطلوب. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة المتنامية.
 
 ## 🎯 ما ستفعله
 
@@ -36,9 +36,9 @@ prerequisites:
 
 **Google Colab وBinder وKaggle Notebooks** تشغّل الكل بالطريقة نفسها: `!pip install pandas` مرة، ثم كل خطوة أدناه، مع إعادة الدفتر للنسخ والجداول التحليلية المترجمة نفسها. **JupyterLite** يمكنه تشغيل خطوتي القالب والمشتركين في المتصفح، وpandas متوفرة هناك أيضًا ، التحفظ الصادق هو نفسه كما في كل مكان في هذه السلسلة: الملفات التي تُنشأ في المتصفح تعيش على نظام ملفات افتراضي مؤقت، فعاملها كمسار تجربة واستخدم `uv` محليًا عندما تريد لـ `subscribers.csv` و`issues/` البقاء فعلًا.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/newsletter-builder/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/newsletter-builder/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fnewsletter-builder%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/newsletter-builder/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/newsletter-builder/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fnewsletter-builder%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

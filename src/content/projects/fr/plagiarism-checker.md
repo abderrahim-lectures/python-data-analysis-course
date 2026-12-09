@@ -16,7 +16,7 @@ prerequisites: ["python-101/strings", "python-101/sets", "python-101/loops", "py
 
 Chaque plateforme d'évaluation ne regarde qu'un seul chiffre : quelle part de cette dissertation a été copiée. Derrière ce chiffre se cache un algorithme étonnamment simple et honnête, le **shingle**. Un document est découpé en séquences de mots qui se chevauchent, de longueur N, et deux documents sont comparés selon le nombre de ces séquences qu'ils partagent. Ce projet construit un CLI qui note une dissertation contre un corpus entier de documents sources, transformant le texte brut en ensembles de jetons, calculant une similarité de Jaccard pour chaque paire, et affichant un rapport classé avec les paires suspectes en tête. Pas de ML, pas d'API, pas de magie.
 
-Cela suppose le Python 101, chaînes, ensembles, boucles et fonctions. Rien au-delà de cela. C'est optionnel et non noté ; vois [Projets du monde réel](/fr/projets) pour la liste complète.
+Cela suppose le Python 101, chaînes, ensembles, boucles et fonctions. Rien au-delà de cela. C'est optionnel et non noté ; vois [Projets du monde réel](/fr/projets/) pour la liste complète.
 
 ## 🎯 Ce que tu vas faire
 
@@ -34,9 +34,9 @@ Cela suppose le Python 101, chaînes, ensembles, boucles et fonctions. Rien au-d
 
 **Google Colab, les notebooks Kaggle et Binder exécutent honnêtement tout le pipeline**, normalisation, shingling, notation Jaccard, rapport, contre le corpus d'exemple fourni avec le cours, car rien ici n'a besoin d'un GPU, d'une clé ou d'un gros fichier. La réserve honnête est la portée : le notebook note les dissertations d'exemple fixes plutôt que ton propre dossier de soumissions, donc considère-le comme le banc d'essai de l'algorithme, et passe en local quand tu veux l'exécuter sur de vrais documents.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/plagiarism-checker/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/plagiarism-checker/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fplagiarism-checker%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/plagiarism-checker/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/plagiarism-checker/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fplagiarism-checker%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

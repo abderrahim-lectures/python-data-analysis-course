@@ -82,7 +82,7 @@ describe('lesson hrefs use the locale’s own route words', () => {
 
   test('English stays unprefixed', () => {
     expect(lessonHrefFor(entry({}), words.en))
-      .toBe('/learn/statistics-101/normal/lessons/12-confidence-intervals');
+      .toBe('/learn/statistics-101/normal/lessons/12-confidence-intervals/');
   });
 
   test('Arabic uses its own words, including the track word', () => {

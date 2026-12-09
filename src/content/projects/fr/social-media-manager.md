@@ -20,7 +20,7 @@ prerequisites:
 
 Publier quand ton audience est réellement réveillée, avec des hashtags que les gens cherchent pour de vrai, c'est l'essentiel du marketing social. Ce projet construit un petit gestionnaire qui étudie les données d'engagement passées avec pandas, apprend la meilleure heure de publication pour chaque plateforme, suggère des hashtags par thème grâce à un petit moteur de notation, planifie une semaine de publications dans un calendrier de contenu, et finit par un rapport analytique matplotlib que tu pourrais injecter directement dans la routine d'une vraie marque.
 
-Cela suppose le Python 101 et une aisance avec le `groupby` de pandas, rien de plus d'Analyse de Données n'est requis. C'est optionnel et non noté ; vois [Projets du monde réel](/fr/projets) pour la liste complète et grandissante.
+Cela suppose le Python 101 et une aisance avec le `groupby` de pandas, rien de plus d'Analyse de Données n'est requis. C'est optionnel et non noté ; vois [Projets du monde réel](/fr/projets/) pour la liste complète et grandissante.
 
 ## 🎯 Ce que tu vas faire
 
@@ -36,9 +36,9 @@ Cela suppose le Python 101 et une aisance avec le `groupby` de pandas, rien de p
 
 **Google Colab, les Notebooks Kaggle et Binder** sont des moyens raisonnables d'*essayer* la construction complète, pandas et matplotlib y tournent tous deux d'emblée. La limite honnête est que le système de fichiers éphémère d'un notebook ne conserve pas ton `posts.csv` ni ton rapport sauvegardé d'une session à l'autre, donc traite-les comme des chemins d'essai et passe au `uv` local quand tu veux que le calendrier et les artefacts du rapport persistent.
 
-[![Ouvrir dans Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/social-media-manager/notebook.fr.ipynb)
-[![Ouvrir dans Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/social-media-manager/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsocial-media-manager%2Fnotebook.fr.ipynb)
+[![Ouvrir dans Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/social-media-manager/notebook.fr.ipynb)
+[![Ouvrir dans Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/social-media-manager/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsocial-media-manager%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

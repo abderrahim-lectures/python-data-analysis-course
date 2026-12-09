@@ -21,7 +21,7 @@ learningObjectives:
 
 الكود الحقيقي يصل فوضويًا: مسافات بالية في نهايات الأسطر، و`#comment` دون مسافة، وسطران فارغان حيث يليق سطر واحد، ومسافات بادئة قفزت فوق قاعدة الأربعة. يبني هذا المشروع **منسّق أكواد** ، أداة طرفية صغيرة تقرأ ملف Python، وتطبّق فقط تطبيعات *آمنة* للمسافات والتعليقات، وتطوي الأسطر الفارغة المتتالية، وتتحقق من المسافات البادئة، وتطبع تقريرًا عمّا تغيّر بالضبط، وتكتب النسخة النظيفة في `formatted.py`. تقيّد نفسها عمدًا بالمسافات وتباعد التعليقات (لا تُعيد تسمية الكود أو تعيد ترتيبه أبدًا)، لذا تشغيلها لا يمكن أن يكسر البرنامج. مكتبة قياسية خالصة، وحتمية، وتصبح أمرًا حقيقيًا: `python3 code_formatter.py messy.py`.
 
-هذا يفترض إلمامًا بإدخال/إخراج الملفات ودوال السلاسل الأساسية. إنه مشروع اختياري غير مُقيَّم ، راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض إلمامًا بإدخال/إخراج الملفات ودوال السلاسل الأساسية. إنه مشروع اختياري غير مُقيَّم ، راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -42,9 +42,9 @@ touch code_formatter.py
 
 **Google Colab وKaggle Notebooks وBinder** تشغّل أيضًا كل كتلة؛ في دفتر ملاحظات كنت ستستدعي الدوال مباشرة (`format_source(...)`) بدلًا من مسار sys.argv. الثوابت متماثلة في كل مكان.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/code-formatter/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/code-formatter/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcode-formatter%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/code-formatter/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/code-formatter/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcode-formatter%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

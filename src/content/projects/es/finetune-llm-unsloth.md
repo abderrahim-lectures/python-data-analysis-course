@@ -1,13 +1,14 @@
 ---
 title: "Fine-tune un Pequeño Modelo de Lenguaje con Unsloth"
 description: "Gradúa del playground del navegador a Python real: ajusta un pequeño modelo de lenguaje de código abierto con LoRA usando Unsloth, en una GPU gratuita."
+difficulty: "advanced"
 ---
 
 # 🎛️ Fine-tune un Pequeño Modelo de Lenguaje con Unsloth
 
 En la ruta difícil de Python 101, construiste un pequeño modelo de lenguaje completamente desde cero, conteo de palabras, tablas de probabilidad de bigramas, muestreo ponderado. Este proyecto retoma ese hilo exacto: en lugar de construir las matemáticas de un modelo de lenguaje desde la nada, tomarás un modelo real preentrenado de código abierto y lo especializarás para una tarea de tu elección mediante *fine-tuning*, ajustando sus pesos existentes con una pequeña cantidad de tus propios datos, usando [Unsloth](https://unsloth.ai), una librería construida específicamente para hacer esto rápido y (lo que es importante) gratuito.
 
-Esto es opcional y no calificado, encaja bien una vez que hayas terminado la ruta difícil de Python 101 (el modelo de lenguaje desde cero te da la intuición sobre la que se construye este proyecto). Consulta [Proyectos del mundo real](/es/proyectos) para la lista completa y creciente, incluyendo el [proyecto AI Agent](/es/proyectos/ai-agent).
+Esto es opcional y no calificado, encaja bien una vez que hayas terminado la ruta difícil de Python 101 (el modelo de lenguaje desde cero te da la intuición sobre la que se construye este proyecto). Consulta [Proyectos del mundo real](/es/proyectos/) para la lista completa y creciente, incluyendo el [proyecto AI Agent](/es/proyectos/ai-agent/).
 
 :::tip[Una diferencia honesta con el proyecto AI Agent]
 El proyecto AI Agent se ejecuta completamente en tu propia máquina. Este no puede, completamente, fine-tuning de un modelo de lenguaje, incluso uno pequeño, necesita una GPU, y la mayoría de las laptops personales no tienen una adecuada para el trabajo. Así que este proyecto divide el trabajo: la configuración del proyecto, la preparación de datos y la ejecución de tu modelo *terminado* se hacen localmente con `uv`, igual que el proyecto AI Agent; el paso real de fine-tuning se ejecuta en una GPU alojada gratuita (Google Colab o Kaggle) en su lugar. Eso no es un atajo, es la forma honesta y estándar de hacer esto sin gastar dinero.
@@ -26,8 +27,8 @@ El proyecto AI Agent se ejecuta completamente en tu propia máquina. Este no pue
 
 Si prefieres probar los pasos de preparación local del conjunto de datos e inferencia en un notebook alojado en lugar de con `uv`, hay un notebook complementario exactamente para eso:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/finetune-llm-unsloth/notebook.es.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/finetune-llm-unsloth/notebook.es.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/finetune-llm-unsloth/notebook.es.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/finetune-llm-unsloth/notebook.es.ipynb)
 
 Este badge cubre solo los pasos **locales** (preparación del conjunto de datos e inferencia), el paso de fine-tuning en sí sigue usando el notebook oficial de Unsloth, enlazado por separado en el Paso 2.
 
@@ -230,7 +231,7 @@ No entrenaste un modelo de lenguaje desde cero, eso es lo que la ruta difícil d
 
 - Prueba una tarea genuinamente diferente para tu próximo fine-tuning, un formato de salida fijo, un tono específico, o un dominio estrecho (por ejemplo, solo responder preguntas sobre un tema) tiende a mostrar diferencias antes/después más claras y convincentes que un cambio amplio y general.
 - Lee la propia documentación de Unsloth sobre **cuantización**, los notebooks de nivel gratuito ya usan cuantización de 4 bits para ajustar el entrenamiento en la memoria de GPU limitada; entender qué se intercambia (una pequeña cantidad de precisión) por lo que se obtiene (caber un modelo que de otro modo no cabría) vale la pena saberlo antes de confiar en ello para algo más allá de un proyecto de curso.
-- Compara esto con el [proyecto AI Agent](/es/proyectos/ai-agent): ese uno cambia el *comportamiento* de un modelo dándole herramientas e instrucciones en el momento de la solicitud (sin entrenamiento involucrado); este uno cambia los pesos reales del modelo de antemano. Ambos son enfoques reales y actuales para construir con modelos de lenguaje, saber cuándo usar uno u otro es una cosa genuinamente útil haberla sentido en primera mano, no solo leído sobre ella.
+- Compara esto con el [proyecto AI Agent](/es/proyectos/ai-agent/): ese uno cambia el *comportamiento* de un modelo dándole herramientas e instrucciones en el momento de la solicitud (sin entrenamiento involucrado); este uno cambia los pesos reales del modelo de antemano. Ambos son enfoques reales y actuales para construir con modelos de lenguaje, saber cuándo usar uno u otro es una cosa genuinamente útil haberla sentido en primera mano, no solo leído sobre ella.
 
 ## Comparte tu proyecto con la clase
 

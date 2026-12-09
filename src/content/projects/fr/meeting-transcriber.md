@@ -16,7 +16,7 @@ prerequisites: ["python-101/strings", "python-101/file-io", "python-101/loops", 
 
 Chaque réunion se termine de la même manière : quelqu'un se porte volontaire pour écrire les notes, oublie qui possédait quoi, et les tâches à faire s'évaporent d'ici lundi. Ce projet construit la moitié résumeur d'un vrai pipeline de réunion, il prend une *transcription* de réunion (le texte que produit ton outil de conversion voix-vers-texte) et la transforme en le rapport que les humains veulent vraiment : une répartition par locuteur montrant qui a dominé, chaque décision qui a été prise, et une liste par personne de tâches à faire extraites automatiquement des verbes et des noms des responsables dans la transcription.
 
-Ceci suppose Python 101, chaînes, entrées-sorties de fichiers, boucles et fonctions. Rien au-delà : pas de ML, pas de traitement audio, pas d'API externes pour le pipeline central (la vraie reconnaissance vocale a besoin d'une clé, et il y a une étape optionnelle pour cela). C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets) pour la liste complète.
+Ceci suppose Python 101, chaînes, entrées-sorties de fichiers, boucles et fonctions. Rien au-delà : pas de ML, pas de traitement audio, pas d'API externes pour le pipeline central (la vraie reconnaissance vocale a besoin d'une clé, et il y a une étape optionnelle pour cela). C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets/) pour la liste complète.
 
 ## 🎯 Ce que tu vas faire
 
@@ -34,9 +34,9 @@ Ceci suppose Python 101, chaînes, entrées-sorties de fichiers, boucles et fonc
 
 **Google Colab, Kaggle Notebooks et Binder sont un cadre vraiment adapté à chaque étape ci-dessous**, pas de secrets, pas de GPU, et tout le pipeline tient en quelques cellules qui tournent sur la transcription d'exemple fournie par le cours (une réunion réaliste tapée à la main). L'avertissement honnête : le notebook utilise cette transcription d'exemple fixe plutôt que de l'audio que tu enregistres. La vraie reconnaissance vocale aurait besoin d'une clé API gratuite, et cette partie est couverte par une étape optionnelle, pour *le résumeur lui-même*, un notebook l'exécute pour de vrai.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meeting-transcriber/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meeting-transcriber/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fmeeting-transcriber%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meeting-transcriber/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meeting-transcriber/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fmeeting-transcriber%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

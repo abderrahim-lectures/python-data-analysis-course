@@ -16,7 +16,7 @@ prerequisites: ["python-101/file-io", "python-101/dictionaries", "python-101/fun
 
 Entre dans une pièce et un thermostat lit 21,4 °C ; un détecteur de mouvement clignote à chaque fois que quelqu'un traverse ; une puce d'humidité mesure un coin humide. Un *hub de capteurs IoT* est la chose qui collecte toutes ces lectures de chaque capteur, les normalise en un seul flux, signale celles hors d'une plage sûre, et les stocke pour que tu puisses revenir sur un graphique. Les capteurs physiques sont optionnels, ce projet les simule honnêtement avec une boucle de tick configurable, donc tout le hub (agrégation, alertes, persistance et un tableau de bord Matplotlib) tourne sur du Python pur sans matériel et sans réseau. Tout ce que tu construis a la même forme qu'un vrai hub basé sur MQTT ; seule la source « capteur » est truquée, et tu le sauras, parce que remplacer le simulateur par un vrai flux est un échange documenté.
 
-Cela suppose le Python 101 plus le module Matplotlib du cours. Optionnel et non noté ; vois [Projets du monde réel](/fr/projets) pour la liste complète.
+Cela suppose le Python 101 plus le module Matplotlib du cours. Optionnel et non noté ; vois [Projets du monde réel](/fr/projets/) pour la liste complète.
 
 ## 🎯 Ce que tu vas faire
 
@@ -34,9 +34,9 @@ Cela suppose le Python 101 plus le module Matplotlib du cours. Optionnel et non 
 
 **Google Colab, les Notebooks Kaggle et Binder exécutent le pipeline honnêtement**, le hub est de la pure simulation et du calcul sans NumPy, et Matplotlib rend le graphique *en ligne* dans le notebook, donc `dashboard.png` devient une sortie de cellule en direct plutôt qu'un fichier. La seule chose qu'un notebook ne peut pas faire est de défiler en *temps d'horloge réel* comme le fait une boucle locale, mais la simulation est sous ton contrôle, donc « 1 seconde par tick » et « avance rapide de 100 ticks » fonctionnent tous deux, et c'est la place honnête où le notebook brille vraiment (tu obtiens tout le flux plus les graphiques dans un seul artefact).
 
-[![Ouvrir dans Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/sensor-hub/notebook.fr.ipynb)
-[![Ouvrir dans Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/sensor-hub/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsensor-hub%2Fnotebook.fr.ipynb)
+[![Ouvrir dans Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/sensor-hub/notebook.fr.ipynb)
+[![Ouvrir dans Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/sensor-hub/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsensor-hub%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

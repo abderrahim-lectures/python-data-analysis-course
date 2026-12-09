@@ -21,7 +21,7 @@ learningObjectives:
 
 الأوراق لا تكتب نفسها ، لكن قائمة المراجع تكاد تفعل. يبني هذا المشروع **مدير استشهادات** صغيرًا: مخزنًا للمدخلات الببليوغرافية (مفتاح ← مؤلف/عنوان/سنة/مكان/نوع)، ومنسّقًا يحوّل أي مدخل إلى سطر واحد متسق بأسلوب APA تقريبًا، وبحثًا يعمل عبر المؤلفين والعناوين والأماكن، ومدققًا لـ«المفقود وغير المستخدم» مبنيًّا على فرق المجموعات يلتقط أخطاء قائمة المراجع قبل أن يلتقطها المراجع، مع كشف شبه التكرارات الذي يصطاد نفس الكتاب المُدخل مرتين باختلاف الحروف، وعدّادات الأنواع، وأخيرًا مولدًا يفرز المكتبة كاملة حسب السنة ثم المؤلف ويكتب قسم `References` ونسخة احتياطية JSON. كل شيء حتمي ، بيانات صغيرة منسَّقة يدويًا، بلا عشوائية، مكتبة قياسية خالصة.
 
-هذا يفترض معرفة القواميس المتداخلة والمجموعات وفهم القوائم وأساسيات JSON. المشروع اختياري وغير مُقيَّم ، راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للقائمة الكاملة المتنامية. ملف واحد، مكتبة قياسية فقط.
+هذا يفترض معرفة القواميس المتداخلة والمجموعات وفهم القوائم وأساسيات JSON. المشروع اختياري وغير مُقيَّم ، راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للقائمة الكاملة المتنامية. ملف واحد، مكتبة قياسية فقط.
 
 ## 🎯 ما ستفعله
 
@@ -40,9 +40,9 @@ mkdir citation-manager && cd citation-manager
 touch citations.py
 ```
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/citation-manager/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/citation-manager/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcitation-manager%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/citation-manager/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/citation-manager/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcitation-manager%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

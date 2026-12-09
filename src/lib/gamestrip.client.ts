@@ -1,4 +1,4 @@
-// Gamestrip + XP bar + onboarding + level-up overlay, extracted from
+// Gamestrip + XP bar + level-up overlay, extracted from
 // Base.astro's untyped inline script so the whole client bundle type-checks
 // under the strict tsconfig (no @ts-nocheck). Runs once as a deferred module.
 import {xpProgressFor} from './levelMath.ts';
@@ -99,38 +99,12 @@ function spawnParticles() {
   }
 }
 
-// A dismissible corner card, not a blocking modal -- it explains the XP/
-// streak/badge layer without making a first-time visitor deal with it before
-// they can reach the lesson they came for. No focus trap or Escape handling:
-// nothing here blocks interaction, so there's nothing to trap focus inside.
-function initOnboarding() {
-  const card = document.getElementById('onboarding');
-  if (!card) return;
-
-  // A blocked/absent localStorage must not take the rest of init down with it.
-  let seen = true;
-  try {
-    seen = !!localStorage.getItem('pda:onboarded');
-  } catch {
-    seen = true;
-  }
-  if (seen || new URLSearchParams(location.search).has('onboarded')) return;
-
-  const dismiss = () => {
-    try {
-      localStorage.setItem('pda:onboarded', '1');
-    } catch {
-      // private mode
-    }
-    card.hidden = true;
-  };
-
-  card.hidden = false;
-  document.getElementById('onboarding-start')?.addEventListener('click', dismiss);
-  document.getElementById('onboarding-skip')?.addEventListener('click', dismiss);
-}
-
 function initXPToastListener() {
+  // Quiz answers and project views award XP from modules that never dispatch
+  // 'lesson:complete', so the header bar (and a level-up it may have crossed)
+  // stayed stale until the next full page load. Those dispatchers now emit
+  // this lightweight event; the toast stays reserved for lesson completion.
+  document.addEventListener('pda:xp-changed', () => renderXPBar());
   document.addEventListener('lesson:complete', (e) => {
     renderXPBar();
     const container = document.getElementById('xp-toast-container');
@@ -178,7 +152,7 @@ function initThemeToggle() {
 if (typeof document !== 'undefined') {
   // This module is a bundled script, so it only ever executes once (the
   // browser's module registry caches it by URL) -- under View Transitions a
-  // soft navigation swaps in a fresh #xp-bar/#onboarding/#lvlup/theme-toggle
+  // soft navigation swaps in a fresh #xp-bar/#lvlup/theme-toggle
   // DOM without re-running this file. astro:page-load fires on the initial
   // load and again after every swap, so the per-page DOM binding lives
   // there. The `document`-level listener below is bound once, since
@@ -194,7 +168,6 @@ if (typeof document !== 'undefined') {
     // crossed by the login itself was never celebrated.
     awardDailyLogin();
     renderXPBar();
-    initOnboarding();
     initThemeToggle();
   };
   document.addEventListener('astro:page-load', boot);

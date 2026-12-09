@@ -21,7 +21,7 @@ learningObjectives:
 
 كتابة الاختبارات يدويًا تبدو كإعادة كتابة الدالة التي كتبتها للتو, لكن أبطأ. يبني هذا المشروع العكس: مولّدًا *يقرأ* دالة هدف ، توقيعها, وقيمها الافتراضية, وسلوكها ، وينتج مجموعة pytest تختبر حدودًا حقيقية, وخصائص حقيقية (كخاصية idempotence), وشبكة أمان لتبديل الوسائط. طبقة LLM اختيارية تصوغ «اختبارات القصد» التي تلتقط ما يفترض أن تفعله الدالة *أصلًا*, وتُشغَّل المجموعة كلها كعملية فرعية فيُبلّغ أداتك الحكم في سطر واحد. الدالة الهدف `clamp` مصغّرة, فتُفحَص كل اختبار مولّد بالعين بسهولة ، الآلية لا الرياضيات هي المقصودة.
 
-هذا يفترض إتقان القيم الافتراضية للدوال وفهمًا سليمًا لفهم القائمة; لا شيء هنا مُقيَّم؛ هذا المشروع اختياري وغير مُقيَّم ، راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض إتقان القيم الافتراضية للدوال وفهمًا سليمًا لفهم القائمة; لا شيء هنا مُقيَّم؛ هذا المشروع اختياري وغير مُقيَّم ، راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -37,9 +37,9 @@ learningObjectives:
 
 **Google Colab وKaggle Notebooks وBinder** ستشغّل كل خطوة: `!pip install pytest` ثم `import pytest` ، يكتب المولّد ملف `test_*.py` في مجلد عمل الدفتر, وتشغّله عملية `subprocess` في البيئة نفسها. الدفاتر مكان مناسب; الشيء الوحيد الذي لا تستطيع منحك إياه هو `test_clamp_simple.py` دائمًا بعد انتهاء الجلسة.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-test-generator/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-test-generator/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-test-generator%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-test-generator/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-test-generator/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-test-generator%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

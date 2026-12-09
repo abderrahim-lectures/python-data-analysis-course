@@ -1,14 +1,15 @@
 ---
 title: "تحدث مع ملفات PDF الخاصة بك"
 description: "ابنِ تطبيق RAG متعدد المستندات فوق مجلد من ملفات PDF، بتضمينات محلية، ونموذج لغوي من مستوى مجاني، واستشهادات برقم الصفحة في كل إجابة."
+difficulty: "intermediate"
 ---
 
 
 # 📚 تحدث مع ملفات PDF الخاصة بك
 
-[مشروع تطبيق RAG](/ar/مشاريع/rag-notes) يتحدث مع مجلد من ملاحظات نصية بسيطة. يأخذ هذا المشروع نفس الفكرة إلى مكان أكثر فائدة: مجلد من ملفات PDF حقيقية ، تقارير، أدلة، كتيبات، أوراق بحثية ، بإجابات تستشهد بالضبط بأي مستند وأي صفحة جاءت منها حقيقة ما، تمامًا كما يفعل مساعد بحث. هذا يفترض Python 101؛ يساعد كثيرًا أيضًا أن تكون قد بنيت مشروع تطبيق RAG بالفعل، إذ يعيد هذا المشروع استخدام بنيته بالكامل ولا يغيّر إلا كيفية قراءة المستندات المصدر والاستشهاد بها، لكنه ليس شرطًا صارمًا إذا كنت مرتاحًا مع المفاهيم.
+[مشروع تطبيق RAG](/ar/مشاريع/rag-notes/) يتحدث مع مجلد من ملاحظات نصية بسيطة. يأخذ هذا المشروع نفس الفكرة إلى مكان أكثر فائدة: مجلد من ملفات PDF حقيقية ، تقارير، أدلة، كتيبات، أوراق بحثية ، بإجابات تستشهد بالضبط بأي مستند وأي صفحة جاءت منها حقيقة ما، تمامًا كما يفعل مساعد بحث. هذا يفترض Python 101؛ يساعد كثيرًا أيضًا أن تكون قد بنيت مشروع تطبيق RAG بالفعل، إذ يعيد هذا المشروع استخدام بنيته بالكامل ولا يغيّر إلا كيفية قراءة المستندات المصدر والاستشهاد بها، لكنه ليس شرطًا صارمًا إذا كنت مرتاحًا مع المفاهيم.
 
-هذا اختياري وغير مُقيَّم. راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا اختياري وغير مُقيَّم. راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -25,9 +26,9 @@ description: "ابنِ تطبيق RAG متعدد المستندات فوق مج�
 
 **Google Colab وKaggle Notebooks أو Binder** تعمل أيضًا، لأن هذا المشروع لا يحتاج GPU ، نسخة دفتر ملاحظات حقيقية وقابلة للتشغيل من خط أنابيب هذا المشروع (نفس تقسيم PDF، والتضمين المحلي، وتوليد الإجابات المُستشهد بها كما في الخطوات أدناه) موجودة في [`examples/chat-with-pdfs/notebook.ar.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/chat-with-pdfs/notebook.ar.ipynb). انقر على شارة لتشغيله مباشرة، دون أي تثبيت محلي على الإطلاق:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/chat-with-pdfs/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/chat-with-pdfs/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fchat-with-pdfs%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/chat-with-pdfs/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/chat-with-pdfs/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fchat-with-pdfs%2Fnotebook.ar.ipynb)
 
 كن صادقًا مع نفسك بشأن المقايضة، مع ذلك: هذه طريقة أقل دقة لتجربة المشروع من مشروع `uv` محلي فعلي ، بلا ملفات منفصلة، بلا بنية مشروع حقيقية، مجرد خلايا في دفتر ملاحظات. عامِلها كطريقة سريعة للتجربة، لا المسار الأساسي.
 
@@ -90,7 +91,7 @@ uv add pypdf sentence-transformers numpy openai python-dotenv
 GITHUB_TOKEN=مفتاحك-هنا
 ```
 
-تقرأ `python-dotenv` (المثبَّتة أعلاه) هذا الملف إلى `os.environ` تلقائيًا، نفس النمط المُستخدَم في [مشروع تطبيق RAG](/ar/مشاريع/rag-notes) و[مشروع وكيل الذكاء الاصطناعي](/ar/مشاريع/ai-agent) إن أكملت أيًّا منهما ، يصادف أن GitHub Models تعرض واجهة برمجية متوافقة مع OpenAI، لذا تعمل مكتبة عميل `openai` البسيطة لها دون أي حزمة إضافية:
+تقرأ `python-dotenv` (المثبَّتة أعلاه) هذا الملف إلى `os.environ` تلقائيًا، نفس النمط المُستخدَم في [مشروع تطبيق RAG](/ar/مشاريع/rag-notes/) و[مشروع وكيل الذكاء الاصطناعي](/ar/مشاريع/ai-agent/) إن أكملت أيًّا منهما ، يصادف أن GitHub Models تعرض واجهة برمجية متوافقة مع OpenAI، لذا تعمل مكتبة عميل `openai` البسيطة لها دون أي حزمة إضافية:
 
 ```bash
 uv add openai
@@ -484,7 +485,7 @@ if __name__ == "__main__":
 uv run python ask.py "How many days of paid time off do employees get?"
 ```
 :::tip[تستخدم مزوّدًا مختلفًا؟]
-استبدل كتلة `OpenAI(...)` بعميل مزوّدك الخاص، متّبعًا نفس نمط [مشروع تطبيق RAG](/ar/مشاريع/rag-notes) و[مشروع وكيل الذكاء الاصطناعي](/ar/مشاريع/ai-agent) ، مثل حزمة `google-genai` من جوجل لـGemini، أو عميل `groq` الخاص لـGroq. Cerebras وOpenRouter متوافقان أيضًا مع OpenAI، لذا تعمل حزمة `openai` لهما أيضًا، فقط بـ`base_url` مختلفة.
+استبدل كتلة `OpenAI(...)` بعميل مزوّدك الخاص، متّبعًا نفس نمط [مشروع تطبيق RAG](/ar/مشاريع/rag-notes/) و[مشروع وكيل الذكاء الاصطناعي](/ar/مشاريع/ai-agent/) ، مثل حزمة `google-genai` من جوجل لـGemini، أو عميل `groq` الخاص لـGroq. Cerebras وOpenRouter متوافقان أيضًا مع OpenAI، لذا تعمل حزمة `openai` لهما أيضًا، فقط بـ`base_url` مختلفة.
 :::
 
 **🎯 الناتج المتوقع :**
@@ -589,7 +590,7 @@ uv run python chat.py
 - **أجزاء كبيرة جدًا أو صغيرة جدًا.** نفس مقايضة مشروع تطبيق RAG: كبير جدًا فيصبح الاسترجاع ضبابيًا، صغير جدًا فيفقد الجزء السياق المحيط الذي يحتاجه النموذج للإجابة جيدًا. إذا شعرت أن الإجابات ليست دقيقة، جرّب `TARGET_CHUNK_SIZE` مختلفًا وأعد تشغيل `build_index.py`.
 - **نسيان إعادة بناء الفهرس بعد تغيير `pdfs/`.** يعمل `build_index.py` فقط عندما تُشغّله ، أضف، أو احذف، أو عدّل PDF، ولن تعكس `retrieve()` التغيير حتى تُعيد تشغيل `uv run python build_index.py`.
 - **الثقة باستشهاد دون التحقق منه.** يطلب الـ prompt من النموذج الاستشهاد فقط بما هو موجود فعليًا في السياق المُسترجَع، وفي الممارسة العملية يفعل ذلك بشكل موثوق ، لكن لا شيء هنا يضمن ذلك رياضيًا. تحقق عشوائيًا من بضعة استشهادات مقابل صفحات PDF الفعلية، خاصة قبل الاعتماد على هذا لأي شيء مهم.
-- **حدود المعدل في مستوى النموذج اللغوي المجاني.** الاستخراج والتقسيم والتضمين والاسترجاع كلها محلية وغير محدودة؛ فقط استدعاء النموذج اللغوي في `ask()` يُحتسَب ضد حصة مستوى مزوّدك المجاني. خطأ 429 هناك هو المزوّد يخبرك بالتباطؤ، لا خطأ برمجي ، انظر [مشروع وكيل الذكاء الاصطناعي](/ar/مشاريع/ai-agent) لنفس النمط ونهج إعادة محاولة يمكنك نسخه.
+- **حدود المعدل في مستوى النموذج اللغوي المجاني.** الاستخراج والتقسيم والتضمين والاسترجاع كلها محلية وغير محدودة؛ فقط استدعاء النموذج اللغوي في `ask()` يُحتسَب ضد حصة مستوى مزوّدك المجاني. خطأ 429 هناك هو المزوّد يخبرك بالتباطؤ، لا خطأ برمجي ، انظر [مشروع وكيل الذكاء الاصطناعي](/ar/مشاريع/ai-agent/) لنفس النمط ونهج إعادة محاولة يمكنك نسخه.
 
 ## ما بنيته للتو
 

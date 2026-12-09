@@ -16,7 +16,7 @@ prerequisites: ["python-101/file-io", "python-101/strings", "python-101/function
 
 قراءة ورقة شيء؛ *فهرسة* مجموعة منها شيء آخر. مراجعة أدبيات، ومدير مراجع، وأداة توليد مراجعات ، كلها تبدأ بنفس الوظيفة غير المثيرة: حوِّل جدار نثر إلى بنية بأقسام واستشهادات وببليوغرافيا يستطيع آلة العمل بها. يبني هذا المشروع ذلك المحلل من الصفر بلغة Python خالصة. ستأخذ نصًا صريحًا لورقة بحثية حقيقية، وتكتشف عناوين أقسامها من شكلها، وتقسّم الجسم إلى أجزاء منظمة، وتستخرج استشهادات من نمط `[1]` و`[2, 3]` والمراجع التي تشير إليها، ثم تبني بحثًا مصنّفًا صغيرًا فوق المحتوى المحلل. فك ترميز PDF خارج النطاق وعمدًا ، الهندسة المثيرة للاهتمام هي النص في اللحظة التي يكون فيها فعلًا على قرصك: التعرف على الأشكال، وregex، وهياكل البيانات، ولا شيء منها يحتاج مكتبة PDF.
 
-يفترض هذا Python 101 ، إدخال/إخراج الملفات، والسلاسل، والدوال، والقواميس. اختياري وغير مصنّف؛ راجع [المشاريع الواقعية](/ar/مشاريع) للقائمة الكاملة.
+يفترض هذا Python 101 ، إدخال/إخراج الملفات، والسلاسل، والدوال، والقواميس. اختياري وغير مصنّف؛ راجع [المشاريع الواقعية](/ar/مشاريع/) للقائمة الكاملة.
 
 ## 🎯 ما ستفعله
 
@@ -34,9 +34,9 @@ prerequisites: ["python-101/file-io", "python-101/strings", "python-101/function
 
 **تتعامل Google Colab وKaggle Notebooks وBinder مع التحليل بأمانة** ، تعمل Python الخالصة في أي مكان، وورقة نصية قصيرة تُلصق أو تُرفع في الدفتر تُحلل تمامًا كما محليًّا. بل يمكن للدفتر توليد *ورقة عينة* فورًا ليكون لديك بيانات حتمية قبل جلب ورقة حقيقية. الشيء الوحيد الذي لا يستطيع دفتر إعادة إنتاجه هو بهجة "التقط `.txt` حقيقيًا من arXiv وحلله" ، هذا السحب عادة محلية/طرفية.
 
-[![فُتح في Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/research-paper-parser/notebook.ar.ipynb)
-[![فُتح في Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/research-paper-parser/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fresearch-paper-parser%2Fnotebook.ar.ipynb)
+[![فُتح في Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/research-paper-parser/notebook.ar.ipynb)
+[![فُتح في Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/research-paper-parser/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fresearch-paper-parser%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

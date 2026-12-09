@@ -103,6 +103,36 @@ describe('credits page', () => {
   });
 });
 
+describe('contact page', () => {
+  // The contact page deliberately exposes no email address: the call to
+  // action is a Google Form link, so scrapers parsing the static HTML find
+  // nothing to harvest. These pins keep that design and the four localized
+  // routes from regressing.
+  const ROUTES: Record<string, string> = {
+    en: 'src/pages/contact.astro',
+    ar: 'src/pages/ar/تواصل.astro',
+    es: 'src/pages/es/contacto.astro',
+    fr: 'src/pages/fr/contact.astro',
+  };
+
+  test.each(Object.entries(ROUTES))('%s contact route exists', (_loc, path) => {
+    expect(existsSync(path)).toBe(true);
+  });
+
+  test('the page links to the Google Form and exposes no email address', () => {
+    const src = readFileSync('src/components/ContactPage.astro', 'utf8');
+    expect(src).toContain('https://forms.gle/y3MRAVx9WhuBaMxT8');
+    expect(src).not.toMatch(/abderrahim@adrabi\.com/);
+    expect(src).not.toContain('mailto:');
+  });
+
+  test('the footer links to the localized contact page', () => {
+    const base = readFileSync('src/layouts/Base.astro', 'utf8');
+    expect(base).toContain('${locBase}${nav.contact}');
+    expect(base).toContain('m.nav_contact()');
+  });
+});
+
 describe('project tags are consistent for the /projects filter UI', () => {
   test('no tag differs from another only by case', async () => {
     const {PROJECT_TAGS} = await import('../../src/lib/projectArt.ts');

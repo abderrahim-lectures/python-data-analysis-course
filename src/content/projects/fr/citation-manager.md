@@ -21,7 +21,7 @@ learningObjectives:
 
 Les articles ne s'écrivent pas tout seuls, mais la bibliographie peut presque s'en charger. Ce projet construit un petit **gestionnaire de citations** : une bibliothèque d'entrées bibliographiques (clé → auteur/titre/année/revue/type), un formateur qui transforme n'importe quelle entrée en une ligne APA cohérente, une recherche qui fonctionne à travers auteurs, titres et revues, un vérificateur *manquante-et-inutilisée* construit sur la différence d'ensembles qui trouve les erreurs de liste de références avant qu'un relecteur ne le fasse, une détection de quasi-doublons qui attrape le même livre saisi deux fois avec une casse différente, des comptes par type, et un générateur final qui trie toute la bibliothèque par année-et-auteur et écrit une section `References` plus une sauvegarde JSON. Tout est déterministe, de petites données choisies à la main, aucun aléatoire, uniquement la bibliothèque standard.
 
-Cela suppose les dicts imbriqués, les ensembles, les compréhensions et le JSON de base. C'est un projet facultatif et non noté, consulte [Projets du monde réel](/fr/projets) pour la liste complète et grandissante. Un seul fichier, uniquement la bibliothèque standard.
+Cela suppose les dicts imbriqués, les ensembles, les compréhensions et le JSON de base. C'est un projet facultatif et non noté, consulte [Projets du monde réel](/fr/projets/) pour la liste complète et grandissante. Un seul fichier, uniquement la bibliothèque standard.
 
 ## 🎯 Ce que tu vas faire
 
@@ -40,9 +40,9 @@ mkdir citation-manager && cd citation-manager
 touch citations.py
 ```
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/citation-manager/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/citation-manager/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcitation-manager%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/citation-manager/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/citation-manager/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcitation-manager%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

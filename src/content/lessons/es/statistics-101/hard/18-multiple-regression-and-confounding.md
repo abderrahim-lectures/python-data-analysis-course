@@ -1,7 +1,7 @@
 ---
 title: "Ajustar por una segunda variable"
 description: "La regresión múltiple como cura de la paradoja de Simpson: qué significa un coeficiente ajustado, y cuándo ajustar empeora las cosas."
-module: "applied-statistics"
+module: "inference-and-reporting"
 order: 18
 difficulty: "advanced"
 estimatedMinutes: 35

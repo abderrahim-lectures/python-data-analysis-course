@@ -15,10 +15,10 @@ function moduleSlug(entry: { id: string }) {
 
 <section class="container module-nav">
   {prevModule
-    ? <a class="module-nav__prev" href={`${base}${modulesPath}/${moduleSlug(prevModule)}`}><span class="module-nav__arrow" aria-hidden="true"></span>{prevModule.data.title}</a>
+    ? <a class="module-nav__prev" href={`${base}${modulesPath}/${moduleSlug(prevModule)}/`}><span class="module-nav__arrow" aria-hidden="true"></span>{prevModule.data.title}</a>
     : <span />}
   {nextModule
-    ? <a class="module-nav__next" href={`${base}${modulesPath}/${moduleSlug(nextModule)}`}>{nextModule.data.title}<span class="module-nav__arrow" aria-hidden="true"></span></a>
+    ? <a class="module-nav__next" href={`${base}${modulesPath}/${moduleSlug(nextModule)}/`}>{nextModule.data.title}<span class="module-nav__arrow" aria-hidden="true"></span></a>
     : <span />}
 </section>
 

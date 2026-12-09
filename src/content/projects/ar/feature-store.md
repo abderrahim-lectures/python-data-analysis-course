@@ -16,7 +16,7 @@ prerequisites: ["Python 101", "تحليل البيانات"]
 
 تنهار نماذج التعلم الآلي عندما ينحرف الكود الذي يحسب الميزات أثناء التدريب عن الكود الذي يحسبها في الإنتاج. يصلح مستودع الميزات هذا بحساب الميزات مرة واحدة، وترقيمها بالإصدار، وتقديم القيم نفسها سواء كنت تلائم نموذجًا أو تخضع طلبًا للتقييم. يبني هذا المشروع مستودع ميزات خفيفًا مدعومًا بملفات مع واجهة سطر أوامر: تسجّل تعريفات الميزات، وتحسبها من البيانات الخام، وتجلبها بمفتاح الكيان مع صحة عند نقطة زمنية.
 
-هذا يفترض أساسيات Python وارتياحًا مع pandas من تحليل البيانات ، لا شيء أبعد من ذلك. المشروع اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة.
+هذا يفترض أساسيات Python وارتياحًا مع pandas من تحليل البيانات ، لا شيء أبعد من ذلك. المشروع اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة.
 
 ## 🎯 ما ستفعله
 
@@ -33,9 +33,9 @@ prerequisites: ["Python 101", "تحليل البيانات"]
 
 **Google Colab وKaggle Notebooks وBinder** تعمل جميعًا لتجربة الأداة. يثبّت الدفتر التبعيات نفسها ويستخدم الكود نفسه؛ ويعمل التخزين المدعوم بالملفات في نظام ملفات الدفتر المؤقت لمدة الجلسة.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/feature-store/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/feature-store/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ffeature-store%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/feature-store/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/feature-store/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ffeature-store%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

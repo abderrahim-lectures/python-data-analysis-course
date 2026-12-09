@@ -1,6 +1,7 @@
 ---
 title: "استعلام قاعدة بيانات بلغة طبيعية عبر MCP"
 description: "ابنِ خادم MCP يعرض قاعدة بيانات SQLite محلية، ثم شاهد عميل نموذج لغوي يكتب وينفّذ استعلامات SQL الخاصة به للإجابة عن أسئلة بلغة طبيعية حولها."
+difficulty: "intermediate"
 ---
 
 
@@ -8,7 +9,7 @@ description: "ابنِ خادم MCP يعرض قاعدة بيانات SQLite مح
 
 عادةً ما تكون قواعد البيانات خلف جدار من SQL لا يستطيع الاستعلام عنه بارتياح إلا من كتبه. يغيّر MCP هذا الشكل: بدلاً من تعليم الجميع SQL، تعرض قاعدة بيانات عبر مجموعة صغيرة من الأدوات الموصوفة جيدًا، وتترك عميل نموذج لغوي يكتب وينفّذ SQL بنفسه، نيابةً عنك، سؤالًا واحدًا في كل مرة. يبني هذا المشروع بالضبط ذلك ، قاعدة بيانات SQLite صغيرة محلية (مكتبة حي: كتب، مؤلفون، أعضاء، إعارات) وخادم MCP يتيح لمساعد ذكاء اصطناعي سرد جداولها، وفحص مخطط جدول ما، وتنفيذ استعلامات **للقراءة فقط** عليها، بحيث يمكنك أن تسأل شيئًا مثل "ما الكتب التي لم تستعدها المكتبة بعد؟" بلغة طبيعية وتشاهد إجابة صحيحة عليه.
 
-يفترض هذا المشروع إتمام بايثون 101، ويُفضَّل أيضًا تحليل البيانات (الارتياح للجداول والأعمدة والاستعلام عن البيانات المهيكلة سيجعل جانب SQL يترسخ أسرع)، وأن تكون قد بنيت بالفعل مشروع [بناء خادم MCP](/ar/مشاريع/mcp-server) ، يعيد هذا المشروع استخدام إعداد `FastMCP` من ذلك المشروع ولا يشرحه من جديد من الصفر. إنه اختياري وغير مُقيَّم؛ راجع [مشاريع من الواقع](/ar/مشاريع) للاطلاع على القائمة الكاملة والمتنامية.
+يفترض هذا المشروع إتمام بايثون 101، ويُفضَّل أيضًا تحليل البيانات (الارتياح للجداول والأعمدة والاستعلام عن البيانات المهيكلة سيجعل جانب SQL يترسخ أسرع)، وأن تكون قد بنيت بالفعل مشروع [بناء خادم MCP](/ar/مشاريع/mcp-server/) ، يعيد هذا المشروع استخدام إعداد `FastMCP` من ذلك المشروع ولا يشرحه من جديد من الصفر. إنه اختياري وغير مُقيَّم؛ راجع [مشاريع من الواقع](/ar/مشاريع/) للاطلاع على القائمة الكاملة والمتنامية.
 
 ## 🎯 ما ستفعله
 
@@ -25,8 +26,8 @@ description: "ابنِ خادم MCP يعرض قاعدة بيانات SQLite مح
 
 **Google Colab وKaggle أيضًا لا يمكنهما تشغيل الخادم الحقيقي** ، نفس المنطق كما في بناء خادم MCP، فخلية دفتر الملاحظات لا يمكن أن تكون عملية محلية دائمة يتصل بها عميل سطح مكتب. ما يمكن لدفتر الملاحظات فعله هنا هو عرض دوال الاستعلام وفحص المخطط الأساسية بمعزل، عبر استدعاءات دوال بسيطة ودون أي بروتوكول MCP على الإطلاق ، لهذا وُجد [`examples/mcp-sqlite-server/notebook.ar.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/mcp-sqlite-server/notebook.ar.ipynb). انقر على شارة لتشغيله مباشرةً، دون أي تثبيت محلي على الإطلاق:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/mcp-sqlite-server/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/mcp-sqlite-server/notebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/mcp-sqlite-server/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/mcp-sqlite-server/notebook.ar.ipynb)
 
 ## الإعداد
 

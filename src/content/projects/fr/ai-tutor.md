@@ -21,7 +21,7 @@ learningObjectives:
 
 Un tuteur qui ne connaît que la bonne réponse n'est qu'une app de quiz. Ce projet construit l'autre genre : un tuteur à répétition espacée qui *se souvient de tes points faibles*, allonge l'intervalle entre les révisions quand tu réussis et le raccourcit quand tu échoues. Le moteur de planification est une réimplémentation propre de SM-2, un algorithme largement utilisé qui ne dépend que de `interval` (jours depuis la dernière révision) et d'un score de `quality` (0–5) que tu fournis après chaque tentative. Une couche de persistance enregistre l'état complet du deck en JSON pour que la progression survive aux sessions, et une couche LLM optionnelle rédige un « indice de tuteur » d'une phrase qui aiguille sans révéler la réponse. Le cœur est du Python pur ; la couche LLM est authentique mais optionnelle, le tuteur fonctionne parfaitement sans la moindre clé API.
 
-Ceci suppose une bonne aisance avec les dicts et les listes, du JSON basique, et aucun bagage en apprentissage automatique ; rien ici n'est noté, c'est optionnel et non noté, voir [Projets du monde réel](/fr/projets) pour la liste complète et croissante.
+Ceci suppose une bonne aisance avec les dicts et les listes, du JSON basique, et aucun bagage en apprentissage automatique ; rien ici n'est noté, c'est optionnel et non noté, voir [Projets du monde réel](/fr/projets/) pour la liste complète et croissante.
 
 ## 🎯 Ce que tu vas faire
 
@@ -37,9 +37,9 @@ Ceci suppose une bonne aisance avec les dicts et les listes, du JSON basique, et
 
 **Google Colab, Kaggle Notebooks et Binder** exécuteront chaque étape : le tuteur a zéro dépendance pip, donc chaque cellule de code s'exécute sans modification. La seule réserve est que `progress.json` vit dans le système de fichiers éphémère du notebook, télécharge-le entre deux sessions si tu veux persister entre des exécutions Colab.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-tutor/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-tutor/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-tutor%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-tutor/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-tutor/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-tutor%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

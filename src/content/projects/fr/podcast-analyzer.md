@@ -16,7 +16,7 @@ prerequisites: ["python-101/strings", "python-101/file-io", "python-101/sets", "
 
 Les podcasts produisent des heures d'audio et presque aucune structure. Que tu sois un fan qui décide quel épisode sauter ou un producteur qui veut une lecture de données sur ses propres épisodes, l'élément utile est le même : une *fiche* d'épisode, qui étaient les invités, quels sujets ont vraiment dominé la conversation, et quelles phrases se sont répétées. Ce projet construit un CLI qui produit cette fiche à partir d'une transcription : il analyse les tours de parole des intervenants, distingue les animateurs des invités, note les mots contre des ensembles de mots-clés de sujets, et écrit un résumé en un fichier plus un CSV lisible par machine. Pas d'audio, pas de ML, pas de clés API.
 
-Cela suppose le Python 101, chaînes, ensembles, entrées-sorties de fichiers et fonctions. Rien au-delà de cela. C'est optionnel et non noté ; vois [Projets du monde réel](/fr/projets) pour la liste complète.
+Cela suppose le Python 101, chaînes, ensembles, entrées-sorties de fichiers et fonctions. Rien au-delà de cela. C'est optionnel et non noté ; vois [Projets du monde réel](/fr/projets/) pour la liste complète.
 
 ## 🎯 Ce que tu vas faire
 
@@ -34,9 +34,9 @@ Cela suppose le Python 101, chaînes, ensembles, entrées-sorties de fichiers et
 
 **Google Colab, les notebooks Kaggle et Binder exécutent honnêtement chaque étape**, pas de GPU, pas de secrets, pas de gros fichiers, contre la transcription d'épisode d'exemple fournie avec le cours (une fausse conversation réaliste écrite à la main). La réserve honnête : le notebook analyse la transcription fournie plutôt que de l'audio que tu enregistres. La vraie conversion parole-en-texte pour tes propres enregistrements a besoin d'un outil séparé ; tout ce qui *suit* la transcription est exactement ce que le notebook exécute pour de vrai.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/podcast-analyzer/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/podcast-analyzer/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fpodcast-analyzer%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/podcast-analyzer/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/podcast-analyzer/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fpodcast-analyzer%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

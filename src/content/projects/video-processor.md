@@ -20,7 +20,7 @@ author: abderrahim-adrabi
 
 Video editing is traditionally point-and-click, but every operation, trimming, overlaying text, extracting audio, converting formats, is actually a deterministic function applied to frames and time ranges. This project builds a toolkit that wraps MoviePy (which wraps ffmpeg) in clean Python functions, so you can script video processing tasks the same way you'd script any other data transformation: load, operate, save.
 
-This assumes Python basics and a working ffmpeg installation (covered in Setup). It's optional and ungraded; see [Real-World Projects](/projects) for the full, growing list.
+This assumes Python basics and a working ffmpeg installation (covered in Setup). It's optional and ungraded; see [Real-World Projects](/projects/) for the full, growing list.
 
 ## 🎯 What you'll do
 
@@ -41,9 +41,9 @@ This assumes Python basics and a working ffmpeg installation (covered in Setup).
 **Binder** may work if ffmpeg is available in the runtime image, but is slow and unreliable for video I/O. Stick with local or Colab.
 
 - **Run it in your browser.** An interactive companion notebook is ready, open it in Colab, Kaggle, or Binder and follow along top-to-bottom.
-  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/video-processor/notebook.ipynb)
-  [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/video-processor/notebook.ipynb)
-  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fvideo-processor%2Fnotebook.ipynb)
+  [![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/video-processor/notebook.ipynb)
+  [![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/video-processor/notebook.ipynb)
+  [![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fvideo-processor%2Fnotebook.ipynb)
 
 ## Setup
 

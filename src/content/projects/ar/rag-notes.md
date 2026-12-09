@@ -1,13 +1,14 @@
 ---
 title: "بناء تطبيق RAG فوق ملاحظاتك الخاصة"
 description: "تخرّج من بيئة البرمجة في المتصفح إلى Python فعلي: ابنِ تطبيق توليد معزَّز بالاسترجاع (RAG) يتيح لك محادثة ملاحظاتك الخاصة، بتضمينات محلية ونموذج لغوي من مستوى مجاني."
+difficulty: "intermediate"
 ---
 
 # 📚 بناء تطبيق RAG فوق ملاحظاتك الخاصة
 
 كل شيء في الدورة حتى الآن عمل في بيئة تجريبية معزولة داخل المتصفح ، حتى تتمكن من البدء بكتابة Python من اليوم الأول بلا أي إعداد. هذا المشروع هو خطوة التخرّج: ثبّت Python فعليًا على جهازك الخاص، ثم استخدمها لبناء أداة قد تستمر فعلاً في استخدامها ، تطبيق يجيب عن أسئلة حول مجلد من ملاحظاتك الخاصة، عبر البحث فيها أولاً ثم سؤال نموذج لغوي أن يجيب بالاعتماد على ما وجده. هذا يفترض إنهاء Python 101؛ لا يُشترط أي شيء من تحليل البيانات، وإن كان يساعد أن تكون مصفوفات `numpy` مألوفة لديك بالفعل.
 
-هذا اختياري وغير مُقيَّم. راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة، والتي تنمو باستمرار.
+هذا اختياري وغير مُقيَّم. راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة، والتي تنمو باستمرار.
 
 ## 🎯 ما ستفعله
 
@@ -24,9 +25,9 @@ description: "تخرّج من بيئة البرمجة في المتصفح إلى
 
 **Google Colab أو Kaggle Notebooks أو Binder** تعمل أيضًا، لأن هذا المشروع ، على خلاف مشروع الضبط الدقيق ، لا يحتاج وحدة معالجة رسومية. يتضمن المستودع دفتر ملاحظات جاهزًا للتشغيل مع ملاحظات العينة المضمّنة فيه بالفعل، بحيث لا تضطر لنسخ الخلايا يدويًا:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/rag-notes/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/rag-notes/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Frag-notes%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/rag-notes/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/rag-notes/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Frag-notes%2Fnotebook.ar.ipynb)
 
 انقر على شارة، وشغّل الخلايا من الأعلى إلى الأسفل، وألصق مفتاح API لنموذج لغوي من مستوى مجاني عند الطلب. لكن كن صادقًا مع نفسك بشأن المقايضة: هذه طريقة أقل دقة لتجربة المشروع من مشروع `uv` محلي حقيقي ، لا ملفات منفصلة، ولا بنية مشروع حقيقية، مجرد خلايا في دفتر. تعامل معها كطريقة سريعة للتجريب، لا المسار الأساسي.
 
@@ -89,7 +90,7 @@ uv add sentence-transformers numpy python-dotenv
 GITHUB_TOKEN=your-key-here
 ```
 
-تقرأ `python-dotenv` (المُثبَّتة أعلاه) هذا الملف تلقائيًا إلى `os.environ`، وهو نفس النمط المستخدم في [مشروع وكيل الذكاء الاصطناعي](/ar/مشاريع/ai-agent) إن أنجزت ذلك المشروع ، يصادف أن GitHub Models تعرض واجهة برمجية متوافقة مع OpenAI، لذا تعمل مكتبة عميل `openai` العادية معها دون أي حزمة إضافية:
+تقرأ `python-dotenv` (المُثبَّتة أعلاه) هذا الملف تلقائيًا إلى `os.environ`، وهو نفس النمط المستخدم في [مشروع وكيل الذكاء الاصطناعي](/ar/مشاريع/ai-agent/) إن أنجزت ذلك المشروع ، يصادف أن GitHub Models تعرض واجهة برمجية متوافقة مع OpenAI، لذا تعمل مكتبة عميل `openai` العادية معها دون أي حزمة إضافية:
 
 ```bash
 uv add openai
@@ -423,7 +424,7 @@ uv run python ask.py "What is this course about?"
 `build_prompt` هي فكرة RAG بأكملها في دالة واحدة: لا تطلب من النموذج الإجابة مما يعرفه بالفعل، بل تسلّمه *النص المُسترجَع الفعلي* وتطلب منه الإجابة انطلاقًا منه ، وهذا سبب قدرة تطبيق RAG على الإجابة بشكل صحيح عن أسئلة حول ملاحظات لم يرَ النموذج الأساسي أيًّا منها من قبل، كُتبت بالأمس، على جهازك الخاص.
 
 :::tip[تستخدم مزوّدًا مختلفًا؟]
-استبدل كتلة `OpenAI(...)` بعميل مزوّدك الخاص، متبعًا نفس النمط الموضّح في [مشروع وكيل الذكاء الاصطناعي](/ar/مشاريع/ai-agent#step-1-write-your-first-agent) ، مثل حزمة `google-genai` من Google لـ Gemini، أو عميل `groq` الخاص لـ Groq. Cerebras وOpenRouter متوافقان أيضًا مع OpenAI، لذا تعمل حزمة `openai` معهما أيضًا، فقط بـ `base_url` مختلف.
+استبدل كتلة `OpenAI(...)` بعميل مزوّدك الخاص، متبعًا نفس النمط الموضّح في [مشروع وكيل الذكاء الاصطناعي](/ar/مشاريع/ai-agent/#step-1-write-your-first-agent) ، مثل حزمة `google-genai` من Google لـ Gemini، أو عميل `groq` الخاص لـ Groq. Cerebras وOpenRouter متوافقان أيضًا مع OpenAI، لذا تعمل حزمة `openai` معهما أيضًا، فقط بـ `base_url` مختلف.
 :::
 
 **🎯 الناتج المتوقع :** يطبع `uv run python ask.py "سؤال حقيقي عن ملاحظاتك"` إجابة، ليس تتبّع خطأ ، والإجابة تعكس محتوى ملاحظاتك، لا معرفة عامة كان النموذج يملكها بالفعل.
@@ -448,7 +449,7 @@ uv run python ask.py "What is this course about?"
 - **أجزاء كبيرة جدًا أو صغيرة جدًا.** كبيرة جدًا فيصبح الاسترجاع ضبابيًا (الخطوة 1)؛ صغيرة جدًا فيفقد الجزء السياق المحيط الذي يحتاجه النموذج للإجابة جيدًا. إن شعرت أن الإجابات غير دقيقة، جرّب `TARGET_CHUNK_SIZE` مختلفًا وأعد تشغيل `build_index.py`.
 - **نسيان إعادة بناء الفهرس بعد تعديل `notes/`.** يعمل `build_index.py` فقط عندما تشغّله ، أضف ملاحظة جديدة، ولن تجد `retrieve()` أي شيء فيها حتى تعيد تشغيل `uv run python build_index.py`. لا يوجد مراقب ملفات هنا؛ هذه خطوة يدوية بتصميم متعمد، حتى تعرف دائمًا بالضبط ما هو مُفهرَس.
 - **تضمين السؤال بنموذج مختلف عن ذلك المستخدم لبناء الفهرس.** يُثبِّت كل من `retrieve.py` و`build_index.py` قيمة `MODEL_NAME = "all-MiniLM-L6-v2"` عمدًا ، المتجهات من نموذجَي تضمين مختلفين غير قابلة للمقارنة إطلاقًا، حتى لو كان كلاهما "بـ384 بُعدًا." غيّر النموذج في ملف واحد ويجب أن تغيّره في كليهما، ثم تعيد بناء الفهرس.
-- **حدود المعدل على مستوى النموذج اللغوي المجاني.** الاسترجاع (الخطوتان 2-3) محلي وبلا حدود؛ فقط استدعاء `ask()` في الخطوة 4 يُحتسب ضمن حصة مستوى مزوّدك المجاني. خطأ 429 هناك هو المزوّد يخبرك بالتمهل، لا خطأ برمجي ، انظر [مشروع وكيل الذكاء الاصطناعي](/ar/مشاريع/ai-agent) لنفس النمط ومنهج إعادة محاولة يمكنك نسخه.
+- **حدود المعدل على مستوى النموذج اللغوي المجاني.** الاسترجاع (الخطوتان 2-3) محلي وبلا حدود؛ فقط استدعاء `ask()` في الخطوة 4 يُحتسب ضمن حصة مستوى مزوّدك المجاني. خطأ 429 هناك هو المزوّد يخبرك بالتمهل، لا خطأ برمجي ، انظر [مشروع وكيل الذكاء الاصطناعي](/ar/مشاريع/ai-agent/) لنفس النمط ومنهج إعادة محاولة يمكنك نسخه.
 
 ## ما بنيته للتو
 

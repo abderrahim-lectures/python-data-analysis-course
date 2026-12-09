@@ -22,7 +22,7 @@ learningObjectives:
 
 Éditer des images à la main dans un outil de peinture va bien pour une photo ; cela s'effondre quand tu as besoin de la même correction, éclaircir, recadrer, ajouter une bordure, pour une centaine de photos qui arrivent selon un planning. Ce projet construit ce qu'un humain ne peut pas faire : un éditeur d'images Python qui lit une instruction en anglais simple comme `crop to 400x300 and brighten 25%`, l'applique à n'importe quelle image, et peut annuler son propre travail. Pillow fait la chirurgie de pixels ; le pipeline fait le jugement, la pile d'annulation et le traitement par lot.
 
-Cela suppose Python 101 et l'aisance à exécuter des bibliothèques tierces, rien de l'Analyse de Données n'est requis. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets) pour la liste complète et croissante.
+Cela suppose Python 101 et l'aisance à exécuter des bibliothèques tierces, rien de l'Analyse de Données n'est requis. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets/) pour la liste complète et croissante.
 
 ## 🎯 Ce que tu vas faire
 
@@ -40,9 +40,9 @@ Cela suppose Python 101 et l'aisance à exécuter des bibliothèques tierces, ri
 
 **Google Colab, Kaggle Notebooks et Binder sont un moyen correct d'*essayer* le pipeline central.** Pillow est préinstallé dans Colab et Kaggle, et le notebook ci-dessous génère sa propre image d'exemple pour que chaque étape s'exécute pour de vrai. L'avertissement honnête : envoyer *tes propres* photos vers un notebook demande plus de friction que de pointer le CLI vers un dossier local, donc considère le chemin notebook comme le bac à sable et le `uv` local comme le vrai flux de travail.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-image-editor/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-image-editor/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-image-editor%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-image-editor/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-image-editor/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-image-editor%2Fnotebook.fr.ipynb)
 
 ## Configuration
 
@@ -476,7 +476,7 @@ Un éditeur d'images complet piloté par instructions : il charge et inspecte de
 ## Où aller à partir d'ici
 
 - Étends la table `OPS` avec `grayscale`, `blur` et `flip` comme nouvelles fonctions pures, ajouter une opération coûte maintenant une fonction de cinq lignes et une entrée de dict, jamais une nouvelle branche `if`.
-- Remplace l'analyseur regex par un appel à un LLM de niveau gratuit (voir le projet [Relecteur de Code Agentique](/projects/agentic-code-reviewer) pour le tableau des fournisseurs) pour que des instructions comme « fais-le paraître vintage » soient traduites en appels `OPS` paramétrés.
+- Remplace l'analyseur regex par un appel à un LLM de niveau gratuit (voir le projet [Relecteur de Code Agentique](/projects/agentic-code-reviewer/) pour le tableau des fournisseurs) pour que des instructions comme « fais-le paraître vintage » soient traduites en appels `OPS` paramétrés.
 - Ajoute la *comparaison* d'images au manifeste : enregistre le hash perceptuel de chaque sortie, puis signale les exécutions par lot où des sources similaires ont produit des résultats dissemblables.
 - Persiste la pile d'annulation sur disque comme fichier d'historique de modifications par image, pour que `Retoucher` survive à un redémarrage, le premier pas vers un véritable éditeur non destructif.
 

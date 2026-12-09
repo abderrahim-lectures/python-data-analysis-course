@@ -1,6 +1,7 @@
 ---
 title: "Construire un Vérificateur de Fraîcheur des Dépendances"
 description: "Construis un vrai outil CLI qui lit un pyproject.toml, vérifie sur PyPI les versions plus récentes de chaque dépendance, et signale ce qui est obsolète, sans clé API nécessaire."
+difficulty: "intermediate"
 ---
 
 
@@ -8,7 +9,7 @@ description: "Construis un vrai outil CLI qui lit un pyproject.toml, vérifie su
 
 Chaque vrai projet Python accumule des dépendances, et chaque dépendance finit par prendre du retard, un correctif de sécurité sort, un bug est corrigé, une nouvelle fonctionnalité arrive, et ton `pyproject.toml` ne le sait tout simplement pas. Ce projet construit l'outil qui te le dit : un vrai CLI qui lit un `pyproject.toml`, demande à l'API publique de PyPI quelle est réellement la version actuelle de chaque dépendance, et signale sur lesquelles tu as du retard, la même catégorie d'outil que `pip list --outdated`, mais un que tu comprends complètement parce que tu l'as construit toi-même.
 
-C'est optionnel et non noté, un bon choix une fois que tu as terminé Python 101 (aucune expérience Analyse de Données ou de clé API nécessaire, ce projet n'utilise aucun service payant ou restreint du tout). Voir [Projets du monde réel](/fr/projets) pour la liste complète et croissante.
+C'est optionnel et non noté, un bon choix une fois que tu as terminé Python 101 (aucune expérience Analyse de Données ou de clé API nécessaire, ce projet n'utilise aucun service payant ou restreint du tout). Voir [Projets du monde réel](/fr/projets/) pour la liste complète et croissante.
 
 ## 🎯 Ce que tu vas faire
 
@@ -25,9 +26,9 @@ C'est optionnel et non noté, un bon choix une fois que tu as terminé Python 10
 
 **Google Colab, Kaggle Notebooks, ou Binder** fonctionnent aussi, puisque ce projet n'a besoin ni de clé API ni de GPU, une version notebook réelle et exécutable vit dans [`examples/dependency-freshness-checker/notebook.fr.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/dependency-freshness-checker/notebook.fr.ipynb). Clique sur un badge pour le lancer directement, sans aucune installation locale :
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/dependency-freshness-checker/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/dependency-freshness-checker/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fdependency-freshness-checker%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/dependency-freshness-checker/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/dependency-freshness-checker/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fdependency-freshness-checker%2Fnotebook.fr.ipynb)
 
 Sois honnête avec toi-même sur le compromis, cependant : un notebook ne peut vérifier que le contenu `pyproject.toml` d'exemple que tu y colles, pas pointer vers un vrai dossier de projet sur disque comme peut le faire le CLI local.
 

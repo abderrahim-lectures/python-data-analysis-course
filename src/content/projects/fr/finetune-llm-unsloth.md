@@ -1,6 +1,7 @@
 ---
 title: "Affiner un petit modèle de langage avec Unsloth"
 description: "Passe du bac à sable dans le navigateur à du vrai Python : affinez un petit modèle de langage open-source avec LoRA via Unsloth, sur un GPU gratuit."
+difficulty: "advanced"
 ---
 
 
@@ -8,7 +9,7 @@ description: "Passe du bac à sable dans le navigateur à du vrai Python : affin
 
 Dans le track Difficile de Python 101, tu as construit un tout petit modèle de langage entièrement à partir de zéro, comptages de mots, tables de probabilités bigrammes, échantillonnage pondéré. Ce projet reprend exactement ce fil : plutôt que de construire les mathématiques d'un modèle de langage à partir de rien, tu vas prendre un vrai modèle pré-entraîné open-source et le spécialiser pour une tâche de ton choix en l'*affinant* (fine-tuning), en ajustant légèrement ses poids existants avec une petite quantité de tes propres données, en utilisant [Unsloth](https://unsloth.ai), une bibliothèque conçue spécifiquement pour rendre cela rapide et (surtout) gratuit.
 
-Ceci est optionnel et non noté, un bon choix une fois que tu as terminé le track Difficile de Python 101 (le modèle de langage construit à partir de zéro te donne l'intuition sur laquelle ce projet s'appuie). Voir [Projets concrets](/fr/projets) pour la liste complète, qui s'enrichit au fil du temps, y compris le [projet Agent IA](/fr/projets/ai-agent).
+Ceci est optionnel et non noté, un bon choix une fois que tu as terminé le track Difficile de Python 101 (le modèle de langage construit à partir de zéro te donne l'intuition sur laquelle ce projet s'appuie). Voir [Projets concrets](/fr/projets/) pour la liste complète, qui s'enrichit au fil du temps, y compris le [projet Agent IA](/fr/projets/ai-agent/).
 
 :::tip[Une différence honnête avec le projet Agent IA]
 Le projet Agent IA tourne entièrement sur ta propre machine. Celui-ci ne le peut pas complètement, affiner un modèle de langage, même petit, nécessite un GPU, et la plupart des ordinateurs portables personnels n'en ont pas un adapté à cette tâche. Ce projet divise donc le travail : la configuration du projet, la préparation des données, et l'exécution de ton modèle *terminé* se font localement avec `uv`, comme pour le projet Agent IA ; l'étape d'affinage elle-même s'exécute sur un GPU hébergé gratuit (Google Colab ou Kaggle) à la place. Ce n'est pas un raccourci, c'est la façon honnête et standard de faire cela sans dépenser d'argent.
@@ -27,8 +28,8 @@ Le projet Agent IA tourne entièrement sur ta propre machine. Celui-ci ne le peu
 
 Si tu préfères essayer les étapes de préparation de données et d'inférence locales dans un notebook hébergé au lieu d'utiliser `uv`, il y a un notebook compagnon fait pour cela :
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/finetune-llm-unsloth/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/finetune-llm-unsloth/notebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/finetune-llm-unsloth/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/finetune-llm-unsloth/notebook.fr.ipynb)
 
 Ce badge couvre seulement les étapes **locales** (préparation des données et inférence), l'étape d'affinage elle-même utilise encore le notebook officiel de Unsloth, lié séparément dans l'Étape 2.
 
@@ -231,7 +232,7 @@ Tu n'as pas entraîné un modèle de langage à partir de zéro, c'est ce que le
 
 - Essaie une tâche véritablement différente pour ton prochain affinage, un format de sortie fixe, un ton spécifique, ou un domaine étroit (par ex. répondre uniquement à des questions sur un sujet) tend à montrer des différences avant/après plus claires et convaincantes qu'un changement large et générique.
 - Lis la propre documentation d'Unsloth sur la **quantification**, les notebooks du palier gratuit utilisent déjà la quantification 4 bits pour faire tenir l'entraînement dans une mémoire GPU limitée ; comprendre ce que cela sacrifie (une petite quantité de précision) contre ce que cela permet (faire tenir un modèle qui ne tiendrait pas autrement) vaut la peine d'être su avant de s'y fier pour quoi que ce soit au-delà d'un projet de cours.
-- Compare ceci au [projet Agent IA](/fr/projets/ai-agent) : celui-là change le *comportement* d'un modèle en lui donnant des outils et des instructions au moment de la requête (aucun entraînement impliqué) ; celui-ci change les poids réels du modèle à l'avance. Les deux sont des approches réelles et actuelles pour construire avec des modèles de langage, savoir quand privilégier l'une ou l'autre est quelque chose de véritablement utile à avoir ressenti de première main, pas juste lu.
+- Compare ceci au [projet Agent IA](/fr/projets/ai-agent/) : celui-là change le *comportement* d'un modèle en lui donnant des outils et des instructions au moment de la requête (aucun entraînement impliqué) ; celui-ci change les poids réels du modèle à l'avance. Les deux sont des approches réelles et actuelles pour construire avec des modèles de langage, savoir quand privilégier l'une ou l'autre est quelque chose de véritablement utile à avoir ressenti de première main, pas juste lu.
 
 ## Partage ton projet avec la classe
 

@@ -17,7 +17,7 @@ author: abderrahim-adrabi
 
 Step into a room and a thermostat reads 21.4 °C; a motion detector blinks every time someone crosses; a humidity chip measures a damp corner. An *IoT sensor hub* is the thing that collects all those readings from every sensor, normalizes them into one stream, flags the ones out of a safe range, and stores them so you can look back at a chart. The physical sensors are optional, this project simulates them honestly with a configurable tick loop, so the entire hub (aggregation, alerting, persistence, and a Matplotlib dashboard) runs on pure Python with no hardware and no network. Everything you build is the same shape a real MQTT-backed hub takes; only the "sensor" source is faked, and you'll know it, because replacing the simulator with a real stream is a documented swap.
 
-This assumes Python 101 plus the course's Matplotlib module. Optional and ungraded; see [Real-World Projects](/projects) for the full list.
+This assumes Python 101 plus the course's Matplotlib module. Optional and ungraded; see [Real-World Projects](/projects/) for the full list.
 
 ## 🎯 What you'll do
 
@@ -35,9 +35,9 @@ This assumes Python 101 plus the course's Matplotlib module. Optional and ungrad
 
 **Google Colab, Kaggle Notebooks, and Binder run the pipeline honestly**, the hub is pure simulation and NumPy-free math, and Matplotlib renders the chart *inline* in the notebook, so `dashboard.png` becomes a live cell output instead of a file. The only thing a notebook can't do is tick in *real wall-clock* the way a local loop does, but the simulation is under your control, so "1 second per tick" vs "fast forward 100 ticks" both work, and that's the honest place the notebook really shines (you get the whole stream plus charts in one artifact).
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/sensor-hub/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/sensor-hub/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsensor-hub%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/sensor-hub/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/sensor-hub/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fsensor-hub%2Fnotebook.ipynb)
 
 ## Setup
 

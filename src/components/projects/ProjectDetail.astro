@@ -17,6 +17,7 @@ import {m} from '../../paraglide/messages.js';
 import {detectLocale, projectsHref, NAV_WORDS, type Locale} from '../../lib/routeSegments';
 import {localizedProjectSlug} from '../../lib/projectSlugs';
 import {PROJECT_TAGS, DIFFICULTY_COLORS} from '../../lib/projectArt';
+import {tagLabel} from '../../lib/tagLabels';
 import {XP} from '../../lib/gameState';
 import '../../styles/project-detail.css';
 
@@ -130,7 +131,7 @@ const jsonLd = {
       <h1 class="project-title">{title}</h1>
       {projectTags.length > 0 && (
         <div class="project-head__tags">
-          {projectTags.map((tag: string) => <span class="project-tag">{tag}</span>)}
+          {projectTags.map((tag: string) => <span class="project-tag">{tagLabel(locale, tag)}</span>)}
         </div>
       )}
     </header>
@@ -168,7 +169,12 @@ const jsonLd = {
   const xpReward = Number(article?.getAttribute('data-project-xp')) || undefined;
 
   // ── project-view XP ──────────────────────────────────────────────
-  if (slug) viewProject(slug);
+  if (slug) {
+    viewProject(slug);
+    // The first visit to a project pays 5 XP (and can cross a level); refresh
+    // the header bar now instead of leaving it stale until the next load.
+    document.dispatchEvent(new Event('pda:xp-changed'));
+  }
 
   // ── step clearing: any "## Step N: …" heading becomes a clear button ──
   // Locale-safe: ar/es/fr projects number their steps as الخطوة / Paso / Étape.

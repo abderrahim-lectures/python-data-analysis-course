@@ -1,7 +1,7 @@
 ---
 title: "عدم اليقين في العالم الحقيقي"
 description: "فترات إعادة المعاينة، والافتراضات وراء كل اختبار، وكيف تكتب تحليلًا يثق به مراجع."
-module: "applied-statistics"
+module: "inference-and-reporting"
 order: 19
 difficulty: "advanced"
 estimatedMinutes: 35

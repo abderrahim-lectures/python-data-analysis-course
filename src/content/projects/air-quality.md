@@ -22,7 +22,7 @@ author: abderrahim-adrabi
 
 Air quality is a number crunching problem hiding inside a sensor feed. This project takes a week of PM2.5 readings, tiny airborne particles that are the most common urban pollutant, converts each hourly concentration into an EPA Air Quality Index (AQI) value, buckets those values into health categories, and produces the two things a concerned citizen actually wants: a plain-language report ("Tuesday evening was the worst stretch") and a chart that shows the week at a glance. The data is real-shaped but honest: the project tries to fetch live readings from a public API and falls back to a deterministic sample you can reproduce to the decimal, so your reported numbers are always checkable.
 
-This assumes basic tidy data work and none of it is graded; it's optional and ungraded, see [Real-World Projects](/projects) for the full, growing list.
+This assumes basic tidy data work and none of it is graded; it's optional and ungraded, see [Real-World Projects](/projects/) for the full, growing list.
 
 ## 🎯 What you'll do
 
@@ -38,9 +38,9 @@ This assumes basic tidy data work and none of it is graded; it's optional and un
 
 **Google Colab, Kaggle Notebooks, and Binder** are all first-class here, pandas and matplotlib are pre-installed in each, `!pip install requests` covers the live-fetch wrapper, and `matplotlib.use("Agg")` in Step 5 keeps plotting headless-friendly in every environment. Notebooks are a great fit if your course machine lacks a local Python; just remember any live API data will change between sessions, which is exactly what the deterministic sample is for.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/air-quality/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/air-quality/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fair-quality%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/air-quality/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/air-quality/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fair-quality%2Fnotebook.ipynb)
 
 ## Setup
 

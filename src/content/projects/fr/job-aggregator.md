@@ -1,14 +1,15 @@
 ---
 title: "Construire un Agrégateur d'Offres d'Emploi"
 description: "Scrape plusieurs sources façon plateforme d'emploi, déduplique les annonces entre elles, et alerte sur les nouvelles correspondances par rapport à un filtre de mots-clés, avec requests/BeautifulSoup et pandas, aucune clé API nécessaire."
+difficulty: "intermediate"
 ---
 
 
 # 🕷️ Construire un Agrégateur d'Offres d'Emploi
 
-[Scraper et Analyser un Site Web en Direct](/fr/projets/scrape-analyze) a récupéré un site et transformé son HTML en CSV. La vraie recherche d'emploi signifie surveiller *plusieurs* sources à la fois, dont aucune ne s'accorde sur le balisage, et ne se soucier que de ce qui est authentiquement nouveau depuis ta dernière vérification. Ce projet construit ça : analyse les annonces d'une poignée de pages « plateforme d'emploi » structurées différemment, combine-les en une seule table, déduplique les publications qui apparaissent sur plus d'une plateforme, filtre vers les postes qui correspondent à un mot-clé qui t'intéresse, et n'alerte que sur les nouvelles correspondances, pas les dix mêmes annonces à chaque exécution. Cela suppose du Python de niveau Python 101 et, pour l'étape de déduplication/filtrage, de l'aisance avec pandas au niveau Analyse de Données, filtrage, `drop_duplicates`, masques booléens.
+[Scraper et Analyser un Site Web en Direct](/fr/projets/scrape-analyze/) a récupéré un site et transformé son HTML en CSV. La vraie recherche d'emploi signifie surveiller *plusieurs* sources à la fois, dont aucune ne s'accorde sur le balisage, et ne se soucier que de ce qui est authentiquement nouveau depuis ta dernière vérification. Ce projet construit ça : analyse les annonces d'une poignée de pages « plateforme d'emploi » structurées différemment, combine-les en une seule table, déduplique les publications qui apparaissent sur plus d'une plateforme, filtre vers les postes qui correspondent à un mot-clé qui t'intéresse, et n'alerte que sur les nouvelles correspondances, pas les dix mêmes annonces à chaque exécution. Cela suppose du Python de niveau Python 101 et, pour l'étape de déduplication/filtrage, de l'aisance avec pandas au niveau Analyse de Données, filtrage, `drop_duplicates`, masques booléens.
 
-C'est optionnel et non noté. Voir [Projets du monde réel](/fr/projets) pour la liste complète et croissante.
+C'est optionnel et non noté. Voir [Projets du monde réel](/fr/projets/) pour la liste complète et croissante.
 
 ## 🎯 Ce que tu vas faire
 
@@ -25,9 +26,9 @@ C'est optionnel et non noté. Voir [Projets du monde réel](/fr/projets) pour la
 
 **Google Colab, Kaggle Notebooks, ou Binder** sont authentiquement bien adaptés à ce projet en particulier, pas de GPU, pas de clé API, pas de processus de longue durée à gérer, et tout le pipeline tient confortablement dans une poignée de cellules. Une version notebook réelle et exécutable (les mêmes analyseurs, clé de déduplication, et filtre de mots-clés que les étapes ci-dessous) vit dans [`examples/job-aggregator/notebook.fr.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/job-aggregator/notebook.fr.ipynb). Clique sur un badge pour le lancer directement, sans aucune installation locale :
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/job-aggregator/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/job-aggregator/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fjob-aggregator%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/job-aggregator/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/job-aggregator/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fjob-aggregator%2Fnotebook.fr.ipynb)
 
 Sois honnête avec toi-même sur le compromis, cependant : c'est une façon de moindre fidélité de vivre le projet qu'un vrai projet `uv` local, pas de fichiers séparés, pas de vraie structure de projet, juste des cellules dans un notebook. Traite-le comme une façon rapide d'expérimenter, pas le chemin principal.
 

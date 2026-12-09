@@ -21,7 +21,7 @@ learningObjectives:
 
 سجل التدقيق هو السجل الذي تعرضه على المحقّق *بعد* أن يحدث الخطأ: مَن فعل ماذا، وبأي ترتيب، والأهم ، هل عُدّل أيٌّ منه بهدوء من بعده. ملف نصي من أسطر لا يثبت شيئًا بنفسه؛ فتحرير نص عادي يبدو مطابقًا لحدث حقيقي. يبني هذا المشروع البنية التي تجعل إعادة الكتابة قابلة للاكتشاف: سجل يُكتب بالإلحاق فقط حيث يحمل كل إدخال تجزئة SHA-256 لمضمونه الخاص **إضافةً إلى** تجزئة الإدخال السابق، مكوِّنًا سلسلة. غيِّر سطرًا واحدًا في أي مكان فتنكسر كل وصلة لاحقة؛ وتمريرة `verify()` واحدة تبلغ عن الإدخال الملموس بالضبط. حول هذا القلب تضيف استعلامات بالخطورة والمصدر، وتقليم احتفاظ يُبقي السلسلة سليمة، وتصدير JSONL لأدوات الامتثال ولوحات المعلومات. يعمل كل شيء على المكتبة القياسية وهو حتمي ، نفس الأحداث تتحقق بالطريقة ذاتها في كل مرة.
 
-هذا يفترض الصفوف والأساليب، والمدخلات/المخرجات من الملفات، ونظرة أولى على `hashlib.sha256`. إنه مشروع اختياري وغير مُقيَّم ، راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض الصفوف والأساليب، والمدخلات/المخرجات من الملفات، ونظرة أولى على `hashlib.sha256`. إنه مشروع اختياري وغير مُقيَّم ، راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -37,9 +37,9 @@ learningObjectives:
 
 **Google Colab وKaggle Notebooks وBinder** يشغّلون كل خطوة دون تعديل. استخدم مسارًا محليًا للمشروع (مثل `audit.log`) لا مسار نظام؛ فالدفاتر وBinder يسمحان لهذا الملف بالعيش بجوار الكود.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/audit-logger/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/audit-logger/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Faudit-logger%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/audit-logger/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/audit-logger/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Faudit-logger%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

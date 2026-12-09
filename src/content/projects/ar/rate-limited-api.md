@@ -1,6 +1,7 @@
 ---
 title: "بناء خدمة API محدودة المعدل"
 description: "انتقل من بيئة البرمجة داخل المتصفح إلى بايثون حقيقية: ابنِ خدمة FastAPI تغلّف مجموعة بياناتك الخاصة، مع مصادقة حقيقية بمفتاح API ومحدِّد معدل تبنيّه من الصفر."
+difficulty: "intermediate"
 ---
 
 
@@ -8,7 +9,7 @@ description: "انتقل من بيئة البرمجة داخل المتصفح إ
 
 كل مشروع آخر في هذا القسم يبني *عميلًا* من نوع ما ، سكربتًا أو وكيلًا يستدعي API شخصٍ آخر. هذا المشروع يقلب الأمر رأسًا على عقب: أنت تبني الـAPI. يُقيم هذا المشروع خدمة [FastAPI](https://fastapi.tiangolo.com/) حقيقية تغلّف مجموعة بيانات من بضع مئات من الاقتباسات والنكات تأتي مع المشروع، مع الأمرين اللذين يحتاجهما كل API عام حقيقي وتتجاهلهما الأمثلة التافهة عادة ، مصادقة مفتاح API وتحديد المعدل ، مبنيّين يدويًا، لا مستوردَين من مكتبة. يفترض المشروع إلمامًا بمستوى Python 101؛ لا شيء من تحليل البيانات مطلوب.
 
-هذا المشروع اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا المشروع اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -26,9 +27,9 @@ description: "انتقل من بيئة البرمجة داخل المتصفح إ
 
 **أما دفاتر الملاحظات فهي مناسبة فعلًا هنا، بخلاف معظم مشاريع الخادم الطويلة الأخرى في هذه السلسلة** ، مع تحفّظ واحد. لا يمكن لخلية دفتر ملاحظات أن تمسك منفذ استماع حقيقي بالطريقة التي تحصر بها Colab وKaggle وBinder الشبكات، لذا فهي خيار رديء *لتشغيل* `uvicorn` فعلًا وضربه عبر HTTP حقيقي. لكن FastAPI يشحن `TestClient` يخاطب كائن `app` الخاص بك مباشرة، داخل العملية، دون أي مقبس أو منفذ على الإطلاق ، نفس المسارات ورموز الحالة والترويسات تمامًا، لكن استدعاءً لها كدوال بايثون بدل طلبات شبكة. هذا عرض توضيحي جيد بحق لمنطق التقسيم إلى صفحات والتصفية والمصادقة وتحديد المعدل، و[`examples/rate-limited-api/notebook.ar.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/rate-limited-api/notebook.ar.ipynb) يفعل ذلك بالضبط:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/rate-limited-api/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/rate-limited-api/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Frate-limited-api%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/rate-limited-api/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/rate-limited-api/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Frate-limited-api%2Fnotebook.ar.ipynb)
 
 عاملِ الدفتر كطريقة *لرؤية* سلوك الـAPI بسرعة، لا كبديل عن تشغيل `uvicorn` محليًا فعلًا وإطلاق طلبات حقيقية نحوه ، الخطوات أدناه تفعل الشيء الحقيقي.
 

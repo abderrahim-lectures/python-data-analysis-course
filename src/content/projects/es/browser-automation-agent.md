@@ -1,14 +1,15 @@
 ---
 title: "Construye un Agente de Automatización de Navegador"
 description: "Combina la automatización de navegador de Playwright con un agente LLM de nivel gratuito que llama herramientas y llena por sí solo un formulario web de práctica real."
+difficulty: "advanced"
 ---
 
 
 # 🎭 Construye un Agente de Automatización de Navegador
 
-Cada otro proyecto de esta sección habla con una API o lee archivos locales. Este conduce un navegador real, haciendo clic, escribiendo y leyendo una página real, y luego entrega ese control a un agente LLM, para que pueda decidir *qué* campo llenar con *qué*, en lugar de que tú codifiques cada selector a mano. Conocimiento previo asumido: Python 101, más haber construido ya el [proyecto de Agente de IA](/es/proyectos/ai-agent), este reutiliza su patrón de llamada a herramientas (`deepagents`, una clave de API de nivel gratuito) y añade control real de navegador encima, así que no es el lugar para empezar con agentes desde cero.
+Cada otro proyecto de esta sección habla con una API o lee archivos locales. Este conduce un navegador real, haciendo clic, escribiendo y leyendo una página real, y luego entrega ese control a un agente LLM, para que pueda decidir *qué* campo llenar con *qué*, en lugar de que tú codifiques cada selector a mano. Conocimiento previo asumido: Python 101, más haber construido ya el [proyecto de Agente de IA](/es/proyectos/ai-agent/), este reutiliza su patrón de llamada a herramientas (`deepagents`, una clave de API de nivel gratuito) y añade control real de navegador encima, así que no es el lugar para empezar con agentes desde cero.
 
-Esto es opcional y no calificado. Consulta [Proyectos del mundo real](/es/proyectos) para la lista completa y creciente.
+Esto es opcional y no calificado. Consulta [Proyectos del mundo real](/es/proyectos/) para la lista completa y creciente.
 
 ## 🎯 Lo que harás
 
@@ -23,12 +24,12 @@ Esto es opcional y no calificado. Consulta [Proyectos del mundo real](/es/proyec
 
 **GitHub Codespaces** también funciona bien aquí, y es una alternativa genuina de configuración cero si prefieres no instalar nada localmente todavía: abre [todo el repositorio del curso en un Codespace gratuito](https://codespaces.new/abderrahim-lectures/python-data-analysis-course) (Node, Python y `uv` ya están instalados) y ejecuta `uv run playwright install chromium` desde una terminal en tu pestaña del navegador, la instalación del navegador funciona exactamente igual ahí que en tu propia máquina, el modo headless tampoco necesita una pantalla real en ningún caso.
 
-**Google Colab, Kaggle Notebooks o Binder son un mal ajuste para este proyecto en particular**, y esta página deliberadamente omite una versión de notebook en lugar de forzar una, un navegador Playwright real necesita un binario de navegador real más un proceso persistente que controla paso a paso, lo cual no se traduce limpiamente al modelo de celdas sin estado y sin ventana de navegador local de un notebook, como sí lo hacen las llamadas `requests` del [proyecto scrape-analyze](/es/proyectos/scrape-analyze). Si quieres experimentar en un notebook de todas formas, la versión honesta de eso es **no** tener control real de navegador en absoluto: simula una "página" falsa como un diccionario Python simple de nombres de campo y tipos, dale al agente herramientas que lean/escriban ese diccionario en lugar de una página real de Playwright, y úsalo para demostrar solo la *toma de decisiones* del agente, qué campo cree que corresponde a qué pieza de información, sin ningún navegador real abierto en ningún lugar. Esa es una forma legítima de explorar el razonamiento del Paso 3 de forma aislada, pero no es este proyecto; trátalo como un juguete, no como un sustituto de la Configuración de abajo.
+**Google Colab, Kaggle Notebooks o Binder son un mal ajuste para este proyecto en particular**, y esta página deliberadamente omite una versión de notebook en lugar de forzar una, un navegador Playwright real necesita un binario de navegador real más un proceso persistente que controla paso a paso, lo cual no se traduce limpiamente al modelo de celdas sin estado y sin ventana de navegador local de un notebook, como sí lo hacen las llamadas `requests` del [proyecto scrape-analyze](/es/proyectos/scrape-analyze/). Si quieres experimentar en un notebook de todas formas, la versión honesta de eso es **no** tener control real de navegador en absoluto: simula una "página" falsa como un diccionario Python simple de nombres de campo y tipos, dale al agente herramientas que lean/escriban ese diccionario en lugar de una página real de Playwright, y úsalo para demostrar solo la *toma de decisiones* del agente, qué campo cree que corresponde a qué pieza de información, sin ningún navegador real abierto en ningún lugar. Esa es una forma legítima de explorar el razonamiento del Paso 3 de forma aislada, pero no es este proyecto; trátalo como un juguete, no como un sustituto de la Configuración de abajo.
 
 - **Ejecútalo en el navegador.** Hay un cuaderno interactivo listo, ábrelo en Colab, Kaggle o Binder y sigue los pasos en orden.
-  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/browser-automation-agent/notebook.es.ipynb)
-  [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/browser-automation-agent/notebook.es.ipynb)
-  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fbrowser-automation-agent%2Fnotebook.es.ipynb)
+  [![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/browser-automation-agent/notebook.es.ipynb)
+  [![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/browser-automation-agent/notebook.es.ipynb)
+  [![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fbrowser-automation-agent%2Fnotebook.es.ipynb)
 
 ## Configuración
 
@@ -347,7 +348,7 @@ Un agente que no solo *habla*, toma acciones reales y verificables en un navegad
 
 - Añade una herramienta que lea de vuelta el valor *específico* en un campo después de llenarlo (no solo la página completa), para que el agente pueda verificar cada llenado antes de pasar al siguiente, en lugar de verificar solo al final.
 - Prueba con un formulario con más tipos de campo, un dropdown `<select>`, un formulario de varias páginas, un campo con validación del lado del cliente en tiempo real, y ve cuáles herramientas del Paso 2 necesitan crecer para manejarlo.
-- Compara esto con el [proyecto de Agente de IA](/es/proyectos/ai-agent): las herramientas de aquel siempre devuelven solo texto; estas herramientas cambian el estado real del navegador. Piensa en lo que esa diferencia significa para cuán cuidadosamente querrías probar el conjunto de herramientas de un agente antes de confiar en él sin supervisión.
+- Compara esto con el [proyecto de Agente de IA](/es/proyectos/ai-agent/): las herramientas de aquel siempre devuelven solo texto; estas herramientas cambian el estado real del navegador. Piensa en lo que esa diferencia significa para cuán cuidadosamente querrías probar el conjunto de herramientas de un agente antes de confiar en él sin supervisión.
 
 ## Comparte tu proyecto con la clase
 

@@ -1,6 +1,7 @@
 ---
 title: "ابنِ مُلخِّص ملاحظات الاجتماعات"
 description: "تخرَّج من بيئة اللعب داخل المتصفح إلى Python حقيقية: اكتب سكربتًا يحوّل نص اجتماع خام إلى ملخص مُهيكَل ، قرارات وعناصر عمل وأسئلة مفتوحة ، باستخدام نموذج لغوي من مستوى مجاني وتصميم prompt دقيق."
+difficulty: "intermediate"
 ---
 
 
@@ -8,7 +9,7 @@ description: "تخرَّج من بيئة اللعب داخل المتصفح إل
 
 كل شيء في الدورة حتى الآن عمل في بيئة لعب معزولة داخل المتصفح ، حتى تتمكن من البدء بكتابة Python من اليوم الأول بلا أي إعداد. هذا المشروع هو خطوة التخرّج: ثبّت Python فعليًا على جهازك الخاص، ثم استخدمها لبناء أداة تحل مشكلة حقيقية مزعجة فعلاً من العالم الواقعي ، تحويل جدار من نص اجتماع خام إلى ملخص قصير مُهيكَل: ما الذي أُقرَّ، ومن المكلّف بماذا، وما الذي لا يزال عالقًا بلا حل. يفترض هذا Python بمستوى 101؛ لا شيء من تحليل البيانات مطلوب.
 
-هذا اختياري وغير مُقيَّم. راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا اختياري وغير مُقيَّم. راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 ## 🎯 ما ستفعله
 
@@ -28,9 +29,9 @@ description: "تخرَّج من بيئة اللعب داخل المتصفح إل
 **Google Colab وKaggle Notebooks أو Binder** تعمل جيدًا أيضًا، وهي خيارات جيدة فعلًا هنا ، هذا المشروع سكربت خفيف يُطلق حفنة من استدعاءات واجهة برمجية، لا شيء يحتاج GPU أو بنية مشروع حقيقية ليكون مفيدًا. نسخة دفتر ملاحظات جاهزة للتشغيل تُشحن مع هذا المشروع ، انقر على شارة أدناه لفتحها، بلا أي إعداد محلي ، أو أنشئ دفتر ملاحظاتك الخاص، وشغّل `!pip install openai python-dotenv` في خلية، والصق السكربتات أدناه كخلايا، واضبط مفتاح API الخاص بك بسر دفتر ملاحظات (Colab) أو متغيّر بيئة بدلًا من ملف `.env`.
 
 {/* TODO: update these badge links to point at main once this PR merges */}
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meeting-notes-summarizer/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meeting-notes-summarizer/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fmeeting-notes-summarizer%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meeting-notes-summarizer/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/meeting-notes-summarizer/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fmeeting-notes-summarizer%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 
@@ -525,7 +526,7 @@ uv run python summarize.py transcripts/incident_review.txt
 ```
 شغّله على العيّنات الثلاث جميعًا (أو نسخة [`examples/meeting-notes-summarizer/`](https://github.com/abderrahim-lectures/python-data-analysis-course/tree/main/examples/meeting-notes-summarizer) الأشمل من المستودع، التي تُشحن بالثلاث جاهزة) وقارن المخرجات: اجتماع الوقوف، واجتماع تخطيط، ومراجعة حادثة، كل واحد يضغط على المخطط بشكل مختلف ، مراجعة الحادثة، مثلًا، تميل لإنتاج أسئلة مفتوحة أكثر بكثير من عناصر العمل.
 :::tip[حدود المعدل متوقعة، لا خلل]
-يحدّ كل مستوى مجاني الطلبات في الدقيقة أو في اليوم، وكل استدعاء لـ`summarize()` هو بالضبط طلب واجهة برمجية واحد ، لذا تشغيل هذا عبر عدة نصوص اجتماع متتالية قد يصادف أحيانًا خطأ `429`. ذلك هو المزوّد يطلب منك الإبطاء، لا علامة على أن شيئًا مكسور؛ انتظر العدد المقترح من الثواني وأعد التشغيل. راجع مشروع [وكيل الذكاء الاصطناعي](/ar/مشاريع/ai-agent#التعامل-مع-حدود-المعدل) لنمط `try`/`except`-مع-إعادة-محاولة يمكنك نسخه مباشرة إن أردت لهذا التعافي تلقائيًا.
+يحدّ كل مستوى مجاني الطلبات في الدقيقة أو في اليوم، وكل استدعاء لـ`summarize()` هو بالضبط طلب واجهة برمجية واحد ، لذا تشغيل هذا عبر عدة نصوص اجتماع متتالية قد يصادف أحيانًا خطأ `429`. ذلك هو المزوّد يطلب منك الإبطاء، لا علامة على أن شيئًا مكسور؛ انتظر العدد المقترح من الثواني وأعد التشغيل. راجع مشروع [وكيل الذكاء الاصطناعي](/ar/مشاريع/ai-agent/#التعامل-مع-حدود-المعدل) لنمط `try`/`except`-مع-إعادة-محاولة يمكنك نسخه مباشرة إن أردت لهذا التعافي تلقائيًا.
 :::
 
 **🎯 الناتج المتوقع :**
@@ -547,7 +548,7 @@ uv run python summarize.py transcripts/incident_review.txt
 **🤔 سؤال (أسئلة) سقراطي(ة)**
 
 - لو سلّمك زميل فريق نص اجتماع بلا قرارات واضحة على الإطلاق ، مجرد عصف ذهني مفتوح ، ماذا تتوقع أن تبدو عليه `decisions`، وهل تضمن صياغة الـ prompt الخاص بك ذلك فعلًا؟
-- ماذا سينكسر لو شغّلت هذا على نص اجتماع من ساعتين و15,000 كلمة بدلًا من هذه العيّنات القصيرة؟ عند أي نقطة ستحتاج إلى استراتيجية مثل نهج التقطيع من مشروع [RAG](/ar/مشاريع/rag-notes) بدلًا من إرسال كل شيء في prompt واحد؟
+- ماذا سينكسر لو شغّلت هذا على نص اجتماع من ساعتين و15,000 كلمة بدلًا من هذه العيّنات القصيرة؟ عند أي نقطة ستحتاج إلى استراتيجية مثل نهج التقطيع من مشروع [RAG](/ar/مشاريع/rag-notes/) بدلًا من إرسال كل شيء في prompt واحد؟
 
 ## ⚠️ مآزق شائعة
 
@@ -565,7 +566,7 @@ uv run python summarize.py transcripts/incident_review.txt
 - وسّع المخطط بحقل `sentiment` أو `meeting_type`، أو `priority` على كل عنصر عمل ، النمط (صِف الحقل في الـ prompt، تحقق منه بعد التحليل) مطابق لما بنيته بالفعل.
 - جرّب إطعام النموذج نص اجتماع بصيغة مختلفة تمامًا (تصدير دردشة، ملف ترجمة مُغلقة خام `.vtt`) وانظر كم من التنظيف يحتاجه `load_transcript` قبل أن تبقى النتائج جيدة.
 - اطّلع على مكتبة تحقق مخطط مثل `pydantic` لنسخة أكثر صرامة من `parse_summary` ، بدلًا من فحص المفاتيح يدويًا، عرّف نموذج `Summary` مرة واحدة ودعه يتحقق (بل وحتى يفرض) الأنواع عنك، رافعًا خطأ مُهيكَلًا على أي شيء لا يناسب.
-- ادمج هذا مع مشروع [وكيل الذكاء الاصطناعي](/ar/مشاريع/ai-agent): أعطِ الوكيل أداة تستدعي `summarize()` على ملف نص اجتماع، ليقدر هو أن يقرر *متى* يلخّص كجزء من مهمة أكبر بدلًا من أن تشغّل السكربت دائمًا يدويًا.
+- ادمج هذا مع مشروع [وكيل الذكاء الاصطناعي](/ar/مشاريع/ai-agent/): أعطِ الوكيل أداة تستدعي `summarize()` على ملف نص اجتماع، ليقدر هو أن يقرر *متى* يلخّص كجزء من مهمة أكبر بدلًا من أن تشغّل السكربت دائمًا يدويًا.
 
 ## شارك مشروعك مع الصف
 

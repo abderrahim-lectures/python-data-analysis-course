@@ -7,6 +7,7 @@ import Base from '../../layouts/Base.astro';
 import Icon from '../Icon.astro';
 import ProjectCard from './ProjectCard.astro';
 import {PROJECT_TAGS, projectArtEmoji, type Difficulty} from '../../lib/projectArt';
+import {tagLabel} from '../../lib/tagLabels';
 import {m} from '../../paraglide/messages.js';
 import type {Locale} from '../../lib/routeSegments';
 import '../../styles/projects.css';
@@ -89,7 +90,7 @@ const alternates = {
           </button>
           {allTags.map((tag) => (
             <button type="button" class="tag-pill" data-tag={tag} aria-pressed="false">
-              <span class="tag-pill__icon">{tagIcon[tag] ?? '🏷️'}</span>{tag}
+              <span class="tag-pill__icon">{tagIcon[tag] ?? '🏷️'}</span>{tagLabel(locale, tag)}
             </button>
           ))}
         </div>

@@ -234,59 +234,70 @@ const totalXp = sections.reduce((sum, {slug}) => sum + stats[slug].xp, 0);
   import {searchLessons, lessonHrefFor} from '../../lib/lessonSearch';
   import type {LessonIndexEntry} from '../../lib/lessonIndexTypes';
 
-  // The index and the locale's route words are inlined by the component, so
-  // this runs with no fetch and no loading state.
-  const index: LessonIndexEntry[] = JSON.parse(
-    document.getElementById('lesson-index')?.textContent || '[]',
-  );
-  const routeWords = JSON.parse(
-    document.getElementById('lesson-route-words')?.textContent || '{}',
-  ) as {learn: string; lessons: string; tracks: Record<string, string>};
+  // Reads the inlined index and locale route words on every page-load.
+  // This module executes once per session (and Astro's router dedupes the
+  // byte-identical inline copy), so module-scope lookups would leave the
+  // search bound to the first visit's detached input while the freshly
+  // rendered field on a later visit did nothing.
+  function initLessonSearch() {
+    const input = document.getElementById('lesson-search') as HTMLInputElement | null;
+    if (!input || input.dataset.pydaBound === '1') return;
+    input.dataset.pydaBound = '1';
 
-  const input = document.getElementById('lesson-search') as HTMLInputElement | null;
-  const results = document.getElementById('lesson-search-results');
-  const empty = document.getElementById('lesson-search-empty');
-  const i18n = JSON.parse(document.getElementById('lesson-search-i18n')?.textContent || '{}');
+    const index: LessonIndexEntry[] = JSON.parse(
+      document.getElementById('lesson-index')?.textContent || '[]',
+    );
+    const routeWords = JSON.parse(
+      document.getElementById('lesson-route-words')?.textContent || '{}',
+    ) as {learn: string; lessons: string; tracks: Record<string, string>};
 
-  function clearResults() {
-    if (results) { results.innerHTML = ''; results.hidden = true; }
-    if (empty) { empty.hidden = true; empty.textContent = ''; }
+    const results = document.getElementById('lesson-search-results');
+    const empty = document.getElementById('lesson-search-empty');
+    const i18n = JSON.parse(document.getElementById('lesson-search-i18n')?.textContent || '{}');
+
+    function clearResults() {
+      if (results) { results.innerHTML = ''; results.hidden = true; }
+      if (empty) { empty.hidden = true; empty.textContent = ''; }
+    }
+
+    function render(query: string) {
+      if (!results || !empty) return;
+      if (!query.trim()) { clearResults(); return; }
+
+      const hits = searchLessons(index, query, 8);
+      results.innerHTML = '';
+      if (hits.length === 0) {
+        results.hidden = true;
+        empty.hidden = false;
+        empty.textContent = (i18n.NO_MATCH || '').replace('{q}', query.trim());
+        return;
+      }
+      empty.hidden = true;
+      results.hidden = false;
+      for (const {entry} of hits) {
+        const li = document.createElement('li');
+        const a = document.createElement('a');
+        a.href = lessonHrefFor(entry, routeWords);
+        const title = document.createElement('span');
+        title.className = 'lesson-search__title';
+        title.textContent = entry.title;
+        const meta = document.createElement('span');
+        meta.className = 'lesson-search__meta';
+        // Show which section and track, so two similar titles are distinguishable.
+        meta.textContent = entry.section.replace(/-/g, ' ') + ' · ' + entry.track;
+        a.append(title, meta);
+        li.append(a);
+        results.append(li);
+      }
+    }
+
+    input.addEventListener('input', () => render(input.value));
+    // Escape clears, which is what a search field is expected to do.
+    input.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && input.value) { input.value = ''; render(''); }
+    });
   }
 
-  function render(query: string) {
-    if (!results || !empty) return;
-    if (!query.trim()) { clearResults(); return; }
-
-    const hits = searchLessons(index, query, 8);
-    results.innerHTML = '';
-    if (hits.length === 0) {
-      results.hidden = true;
-      empty.hidden = false;
-      empty.textContent = (i18n.NO_MATCH || '').replace('{q}', query.trim());
-      return;
-    }
-    empty.hidden = true;
-    results.hidden = false;
-    for (const {entry} of hits) {
-      const li = document.createElement('li');
-      const a = document.createElement('a');
-      a.href = lessonHrefFor(entry, routeWords);
-      const title = document.createElement('span');
-      title.className = 'lesson-search__title';
-      title.textContent = entry.title;
-      const meta = document.createElement('span');
-      meta.className = 'lesson-search__meta';
-      // Show which section and track, so two similar titles are distinguishable.
-      meta.textContent = entry.section.replace(/-/g, ' ') + ' · ' + entry.track;
-      a.append(title, meta);
-      li.append(a);
-      results.append(li);
-    }
-  }
-
-  input?.addEventListener('input', () => render(input.value));
-  // Escape clears, which is what a search field is expected to do.
-  input?.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && input.value) { input.value = ''; render(''); }
-  });
+  document.addEventListener('astro:page-load', initLessonSearch);
+  if (document.readyState === 'complete') initLessonSearch();
 </script>

@@ -72,5 +72,5 @@ export function lessonHrefFor(entry: LessonIndexEntry, routeWords: {
   const prefix = entry.locale === 'en' ? '' : `${entry.locale}/`;
   const lessonsWord = routeWords.lessons;
   const track = routeWords.tracks[entry.track] ?? entry.track;
-  return `/${prefix}${routeWords.learn}/${entry.section}/${track}/${lessonsWord}/${entry.slug}`;
+  return `/${prefix}${routeWords.learn}/${entry.section}/${track}/${lessonsWord}/${entry.slug}/`;
 }

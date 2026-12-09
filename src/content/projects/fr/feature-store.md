@@ -16,7 +16,7 @@ prerequisites: ["Python 101", "Data Analysis"]
 
 Les modèles de machine learning cassent quand le code qui calcule les features pendant l'entraînement dérive du code qui les calcule en production. Un magasin de features corrige cela en calculant les features une fois, en les versionnant, et en servant les mêmes valeurs que tu ajustes un modèle ou que tu scores une requête. Ce projet construit un magasin de features léger, adossé à des fichiers, avec une CLI : tu enregistres des définitions de features, tu les calcules à partir de données brutes, et tu les récupères par clé d'entité avec une exactitude à un instant donné.
 
-Ceci suppose Python 101 et une aisance avec pandas acquise en Analyse de données, rien au-delà. Facultatif et non noté ; consulte [Real-World Projects](/fr/projets) pour la liste complète.
+Ceci suppose Python 101 et une aisance avec pandas acquise en Analyse de données, rien au-delà. Facultatif et non noté ; consulte [Real-World Projects](/fr/projets/) pour la liste complète.
 
 ## 🎯 Ce que tu vas faire
 
@@ -33,9 +33,9 @@ Ceci suppose Python 101 et une aisance avec pandas acquise en Analyse de donnée
 
 **Google Colab, Kaggle Notebooks, et Binder** fonctionnent bien pour essayer l'outil. Le notebook installe les mêmes dépendances et utilise le même code ; le stockage sur fichiers fonctionne dans le système de fichiers éphémère d'un notebook pendant la durée de la session.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/feature-store/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/feature-store/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ffeature-store%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/feature-store/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/feature-store/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Ffeature-store%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

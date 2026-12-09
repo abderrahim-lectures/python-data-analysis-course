@@ -18,7 +18,7 @@ author: abderrahim-adrabi
 
 Every podcast episode, ringtone, and video game sound effect went through the same pipeline: someone trimmed the good parts, faded the edges so nothing clicks, adjusted the loudness, and stitched pieces together. Professional studios do this in heavyweight apps; this project builds a small command-line audio editor in Python that does all of it on real audio files with `pydub`, millisecond-precise trimming, fades, volume normalization, format conversion, clip splicing, and a waveform picture so you can *see* exactly what you changed.
 
-This assumes Python 101 and basic file I/O, nothing from Data Analysis is required. It's optional and ungraded; see [Real-World Projects](/projects) for the full, growing list.
+This assumes Python 101 and basic file I/O, nothing from Data Analysis is required. It's optional and ungraded; see [Real-World Projects](/projects/) for the full, growing list.
 
 ## 🎯 What you'll do
 
@@ -36,9 +36,9 @@ This assumes Python 101 and basic file I/O, nothing from Data Analysis is requir
 
 **Google Colab, Kaggle Notebooks, and Binder are a genuine way to run this nearly end to end**, more honest than most projects, because nothing here depends on your local git history. The honest caveat is audio input: a notebook has none of your audio files, so the notebook below *synthesizes the same test tone* you build in Step 1 and works with that. It can also install an `ffmpeg` binary for the format-conversion step, so even MP3/OGG conversion works, it's just converting a tone nobody recorded, rather than a clip you care about. Use it to see the whole pipeline run with zero setup; switch to local `uv` or a Codespace once you want it pointed at your own recordings.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/audio-editor/notebook.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/audio-editor/notebook.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Faudio-editor%2Fnotebook.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/audio-editor/notebook.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/audio-editor/notebook.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Faudio-editor%2Fnotebook.ipynb)
 
 ## Setup
 

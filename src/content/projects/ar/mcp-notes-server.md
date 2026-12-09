@@ -1,12 +1,13 @@
 ---
 title: "بناء خادم MCP لملاحظاتك"
 description: "فهرس مجلد Markdown حقيقي لملاحظات واعرضه لـClaude Desktop كأدوات قابلة للبحث بـModel Context Protocol -- خادم MCP لقاعدة معرفة شخصية مفيد فعليًا، لا مجرد لعبة."
+difficulty: "intermediate"
 ---
 
 
 # 🔌 بناء خادم MCP لملاحظاتك
 
-هذا يفترض Python 101 وارتياحًا في كتابة دوال بسيطة -- ويساعد كثيرًا أن تكون قد بنيت مشروع [بناء خادم MCP](/ar/مشاريع/mcp-server) أولًا، إذ يعيد هذا استخدام نفس نمط زخرفة `FastMCP` ويضيف فقط محتوى حقيقيًا للبحث فيه بدلًا من أداتين تجريبيتين. إنه اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية.
+هذا يفترض Python 101 وارتياحًا في كتابة دوال بسيطة -- ويساعد كثيرًا أن تكون قد بنيت مشروع [بناء خادم MCP](/ar/مشاريع/mcp-server/) أولًا، إذ يعيد هذا استخدام نفس نمط زخرفة `FastMCP` ويضيف فقط محتوى حقيقيًا للبحث فيه بدلًا من أداتين تجريبيتين. إنه اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية.
 
 إن كنت تحتفظ بملاحظات في Obsidian، أو Notion، أو مجرد مجلد بسيط من ملفات Markdown، يحوّل هذا المشروع ذلك المجلد إلى شيء يستطيع مساعد ذكاء اصطناعي البحث فيه والقراءة منه مباشرة فعليًا -- لا بلصق محتوى الملاحظات في نافذة دردشة، بل بمنح Claude Desktop أدوات حقيقية: البحث في ملاحظاتك بكلمة مفتاحية، أو سحب ملاحظة كاملة بعنوانها، أو سرد ما لمسته مؤخرًا. إنها نفس فكرة Model Context Protocol من مشروع MCP السابق، موجَّهة نحو شيء ستستمر على الأرجح في استخدامه بعد ذلك.
 
@@ -27,8 +28,8 @@ description: "فهرس مجلد Markdown حقيقي لملاحظات واعرض�
 
 مع ذلك، إن أردت فقط استكشاف دوال البحث والاستعلام كبايثون بسيط -- بلا بروتوكول MCP، بلا عملية خادم، بلا Claude Desktop -- يوجد دفتر ملاحظات أضيق لذلك بالضبط. يعرض دوال البحث/الاستعلام الأساسية بمعزل، لا خادم MCP الحي:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/mcp-notes-server/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/mcp-notes-server/notebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/mcp-notes-server/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/mcp-notes-server/notebook.ar.ipynb)
 
 يستدعي نفس منطق الأدوات مباشرة كدوال عادية، بلا زخرفة، بلا خادم، وبلا اتصال عميل -- مفيد للتجريب مع الكود، لا بديل عن المشروع الفعلي أدناه.
 

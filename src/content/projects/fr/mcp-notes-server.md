@@ -1,12 +1,13 @@
 ---
 title: "Construire un Serveur MCP pour tes Notes"
 description: "Indexe un vrai dossier de notes Markdown et expose-le à Claude Desktop comme des outils consultables avec le Model Context Protocol -- un serveur MCP de base de connaissances personnelle authentiquement utile, pas un jouet."
+difficulty: "intermediate"
 ---
 
 
 # 🔌 Construire un Serveur MCP pour tes Notes
 
-Cela suppose Python 101 et de l'aisance à écrire de simples fonctions -- et ça aide beaucoup d'avoir déjà construit le projet [Construire un Serveur MCP](/fr/projets/mcp-server) d'abord, puisque celui-ci réutilise le même pattern de décorateur `FastMCP` et n'ajoute qu'un vrai contenu à rechercher au lieu de deux outils jouets. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets) pour la liste complète et croissante.
+Cela suppose Python 101 et de l'aisance à écrire de simples fonctions -- et ça aide beaucoup d'avoir déjà construit le projet [Construire un Serveur MCP](/fr/projets/mcp-server/) d'abord, puisque celui-ci réutilise le même pattern de décorateur `FastMCP` et n'ajoute qu'un vrai contenu à rechercher au lieu de deux outils jouets. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets/) pour la liste complète et croissante.
 
 Si tu gardes des notes dans Obsidian, Notion, ou juste un simple dossier de fichiers Markdown, ce projet transforme ce dossier en quelque chose qu'un assistant IA peut réellement rechercher et lire directement -- pas en collant le contenu des notes dans une fenêtre de chat, mais en donnant à Claude Desktop de vrais outils : rechercher tes notes par mot-clé, faire remonter une note en entier par titre, ou lister ce que tu as touché le plus récemment. C'est la même idée de Model Context Protocol que le projet MCP précédent, visant quelque chose que tu continueras plausiblement d'utiliser après.
 
@@ -27,8 +28,8 @@ Si tu gardes des notes dans Obsidian, Notion, ou juste un simple dossier de fich
 
 Cela dit, si tu veux juste explorer les fonctions de recherche et de consultation en Python simple -- sans protocole MCP, sans processus serveur, sans Claude Desktop -- un notebook plus restreint existe exactement pour ça. Il démontre les fonctions de recherche/consultation sous-jacentes isolément, pas le serveur MCP en direct :
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/mcp-notes-server/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/mcp-notes-server/notebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/mcp-notes-server/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/mcp-notes-server/notebook.fr.ipynb)
 
 Il appelle la même logique d'outils directement comme des fonctions ordinaires, sans décorateur, sans serveur, et sans connexion client -- utile pour expérimenter avec le code, pas un substitut au vrai projet ci-dessous.
 

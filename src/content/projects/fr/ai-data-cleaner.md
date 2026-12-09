@@ -22,7 +22,7 @@ learningObjectives:
 
 Tout analyste a déjà rencontré le même jeu de données : des lignes en double, des cellules vides, une colonne `price` où une valeur vaut `"2.5 USD"` et une autre vaut `2.5`, et une date de commande où certaines lignes disent `2024-01-05` et certaines disent `05/01/2024`. Ces problèmes cachent du vrai signal et cassent les outils en aval de façon confuse. Ce projet construit un nettoyeur de données en ligne de commande qui prend un CSV en désordre, trouve ces problèmes automatiquement, applique la bonne correction par colonne et, la partie qui le rend digne de confiance, enregistre chaque changement dans une trace d'audit que tu peux lire comme un reçu.
 
-Cela suppose Python 101 et les bases de pandas du module Analyse de Données, rien au-delà. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets) pour la liste complète et croissante.
+Cela suppose Python 101 et les bases de pandas du module Analyse de Données, rien au-delà. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets/) pour la liste complète et croissante.
 
 ## 🎯 Ce que tu vas faire
 
@@ -41,9 +41,9 @@ Cela suppose Python 101 et les bases de pandas du module Analyse de Données, ri
 
 **Google Colab, Kaggle Notebooks et Binder sont un moyen réellement bon d'exécuter ceci**, contrairement aux projets qui ont besoin d'un dépôt git local ou d'un état de vrai système de fichiers, un nettoyeur de données n'a besoin que d'un CSV en mémoire. Le notebook ci-dessous construit un petit DataFrame volontairement en désordre pour que chaque détection et correction s'exécute pour de vrai ; utilise un notebook pour expérimenter rapidement, puis passe au `uv` local quand tu veux pointer l'outil vers de vrais fichiers `.csv` sur ta machine.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-data-cleaner/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-data-cleaner/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-data-cleaner%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-data-cleaner/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/ai-data-cleaner/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fai-data-cleaner%2Fnotebook.fr.ipynb)
 
 ## Configuration
 
@@ -525,8 +525,8 @@ Un CLI de nettoyage de données fonctionnel : il charge un CSV vraiment en déso
 
 - Transforme la liste `stuck` en point de décision : un drapeau `--strict` qui *refuse d'écrire la sortie* tant que toute valeur est irrécupérable, pour que le pipeline ne puisse pas livrer un fichier qu'il n'a pas entièrement compris.
 - Ajoute la gestion des espaces en fenêtre entière et des encodages mixtes avec l'option argparse `--encoding`, et normalise les fichiers UTF-8 BOM que pandas lit mal silencieusement.
-- Alimente la trace d'audit dans le module [Visualisation de Données](/fr/projets) du cours : rends un graphique à barres des problèmes par colonne et stratégie pour qu'un humain puisse approuver les remplissages d'un coup d'œil.
-- Pointe le pipeline vers l'API du projet [Tableau de Bord de Qualité de l'Air](/projects/air-quality) et nettoie les réponses `/api` avant qu'elles n'atteignent tes graphiques.
+- Alimente la trace d'audit dans le module [Visualisation de Données](/fr/projets/) du cours : rends un graphique à barres des problèmes par colonne et stratégie pour qu'un humain puisse approuver les remplissages d'un coup d'œil.
+- Pointe le pipeline vers l'API du projet [Tableau de Bord de Qualité de l'Air](/projects/air-quality/) et nettoie les réponses `/api` avant qu'elles n'atteignent tes graphiques.
 
 ## Partage ton projet avec la classe
 

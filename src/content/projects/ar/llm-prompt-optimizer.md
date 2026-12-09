@@ -1,6 +1,7 @@
 ---
 title: "مُحسّن مطالبات LLM"
 description: "تحسين المطالبات تلقائياً باستخدام اختبار A/B وأمثلة قليلة وأنماط التفكير التسلسلي."
+difficulty: "intermediate"
 ---
 
 
@@ -8,7 +9,7 @@ description: "تحسين المطالبات تلقائياً باستخدام ا
 
 المطالبة المتوسطة تعطي إجابات متوسطة. يضبط المهندسون المطالبات يدويًا بالمحاولة والخطأ غالبًا، لكن ذلك بطيء وغير قابل للتكرار. يبني هذا المشروع أداة CLI تأخذ مطالبة خام، وتولّد عدة صيغ منظمة (أمثلة قليلة، تفكير تسلسلي، قائمة على الدور)، وتقيّمها مقابل مجموعة ذهبية من الإجابات، وتبلّغ أي صيغة تؤدي أفضل.
 
-يفترض هذا إنهاء Python 101 وارتياحًا مع pandas من تحليل البيانات. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة.
+يفترض هذا إنهاء Python 101 وارتياحًا مع pandas من تحليل البيانات. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة.
 
 ## 🎯 ما ستفعله
 
@@ -22,9 +23,9 @@ description: "تحسين المطالبات تلقائياً باستخدام ا
 
 **محليًا باستخدام `uv`** هو المسار الأساسي ، هذه أداة CLI تعمل دون اتصال مقابل نموذج محاكاة.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/llm-prompt-optimizer/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/llm-prompt-optimizer/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fllm-prompt-optimizer%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/llm-prompt-optimizer/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/llm-prompt-optimizer/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fllm-prompt-optimizer%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

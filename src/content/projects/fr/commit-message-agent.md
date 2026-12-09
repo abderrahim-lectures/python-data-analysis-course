@@ -1,6 +1,7 @@
 ---
 title: "Construire un Générateur de Messages de Commit Git"
 description: "Construis un outil CLI qui lit un vrai git diff en stage via subprocess, rédige un message façon Conventional Commits avec un LLM gratuit, et ne commite qu'après ta confirmation explicite."
+difficulty: "intermediate"
 ---
 
 
@@ -8,7 +9,7 @@ description: "Construis un outil CLI qui lit un vrai git diff en stage via subpr
 
 « wip », « fix stuff », « asdf », chaque développeur a tapé un message de commit paresseux à 18h un vendredi. Ce projet construit un outil CLI qui élimine l'excuse : il capture ton vrai `git diff` **en stage** avec le module `subprocess` de Python, le transmet à un modèle de langage gratuit avec un system prompt conçu spécifiquement pour écrire des messages façon Conventional Commits, et te montre un brouillon que tu peux accepter, modifier, ou jeter, avant que quoi que ce soit ne soit jamais commité. L'outil ne commite jamais de lui-même ; un humain confirme toujours le message final en premier.
 
-Cela suppose Python 101 et assez d'aisance avec git pour savoir ce que font `git add` et `git commit`, rien de Analyse de Données n'est requis. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets) pour la liste complète et croissante.
+Cela suppose Python 101 et assez d'aisance avec git pour savoir ce que font `git add` et `git commit`, rien de Analyse de Données n'est requis. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets/) pour la liste complète et croissante.
 
 ## 🎯 Ce que tu vas faire
 
@@ -26,8 +27,8 @@ Cela suppose Python 101 et assez d'aisance avec git pour savoir ce que font `git
 
 **Google Colab et Kaggle Notebooks sont une façon raisonnable d'*essayer* la logique de rédaction, mais pas d'exécuter l'outil pour de vrai.** Aucun ne te donne par défaut un vrai dépôt git local avec des changements en stage, et la prémisse entière de cet outil est de rédiger un message pour *ton propre* travail en cours, le système de fichiers éphémère d'un notebook n'a rien de tout ça, et il n'y a rien de sensé à réellement commiter. Le notebook ci-dessous contourne cela honnêtement, plutôt que de prétendre que l'écart n'existe pas : il fait un `!git clone` du dépôt de ce cours lui-même dans le notebook et rédige un message pour un vrai petit commit historique de celui-ci avec `git show`, donc la capture du diff, le system prompt, et l'appel au LLM s'exécutent tous contre une sortie réelle et d'apparence réelle, c'est juste qu'il rédige pour un commit d'exemple fixe, et s'arrête là ; il ne démontre **pas** la boucle interactive d'accepter/modifier/commiter, puisque commiter n'a de sens que contre un dépôt dans lequel tu travailles vraiment. Utilise-le pour voir la logique de rédaction fonctionner de bout en bout sans aucune configuration ; passe à `uv` en local ou à un Codespace une fois que tu veux l'outil interactif complet pointé vers tes propres changements réels.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/commit-message-agent/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/commit-message-agent/notebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/commit-message-agent/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/commit-message-agent/notebook.fr.ipynb)
 
 ## Configuration
 

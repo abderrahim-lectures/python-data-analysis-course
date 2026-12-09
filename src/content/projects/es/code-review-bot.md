@@ -21,7 +21,7 @@ learningObjectives:
 
 Los bots de revisión leen cada pull request para que los humanos no tengan que hacerlo, y antes de que intervenga cualquier LLM, un bot de revisión es mayormente *reglas*. Este proyecto construye uno: un **agente de revisión de código** determinista que toma un diff de PR simulado (`payment.py`), aplica un registro de reglas (longitud de línea, espacios finales, `except` desnudo, `print` de depuración, `TODO` sin resolver, docstrings faltantes), adjunta un comentario por línea para cada acierto, los agrega por severidad, decide `REJECT` cuando existe un problema mayor, exporta toda la revisión como un payload JSON, y luego re-revisa el diff *corregido* para ver el veredicto pasar a `APPROVE`. Sin red, sin aleatoriedad, el mismo diff siempre produce la misma revisión, que es exactamente lo que hace auditable a un bot de reglas: cada comentario es trazable hasta una prueba.
 
-Esto asume funciones, colecciones, E/S de archivos y JSON. Es un proyecto opcional y no calificado, consulta [Proyectos del mundo real](/es/proyectos) para la lista completa, en crecimiento.
+Esto asume funciones, colecciones, E/S de archivos y JSON. Es un proyecto opcional y no calificado, consulta [Proyectos del mundo real](/es/proyectos/) para la lista completa, en crecimiento.
 
 ## 🎯 Lo que harás
 
@@ -42,9 +42,9 @@ touch review_bot.py
 
 **Google Colab, Kaggle Notebooks y Binder** ejecutan todo sin cambios, cada bloque es Python puro. La exportación JSON sigue siendo un archivo que puedes abrir.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/code-review-bot/notebook.es.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/code-review-bot/notebook.es.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcode-review-bot%2Fnotebook.es.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/code-review-bot/notebook.es.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/code-review-bot/notebook.es.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fcode-review-bot%2Fnotebook.es.ipynb)
 
 ## Configuración
 

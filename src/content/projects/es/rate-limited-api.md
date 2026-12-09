@@ -1,6 +1,7 @@
 ---
 title: "Construye un Servicio de API con Límite de Tasa"
 description: "Graduado del playground en el navegador a Python real: construye un servicio FastAPI que envuelve tu propio conjunto de datos, con autenticación genuina por clave de API y un limitador de tasa que construyes desde cero."
+difficulty: "intermediate"
 ---
 
 
@@ -8,7 +9,7 @@ description: "Graduado del playground en el navegador a Python real: construye u
 
 Cada uno de los otros proyectos de esta sección construye un *cliente* de algún tipo, un script o agente que llama a la API de otra persona. Este lo invierte: tú construyes la API. Este proyecto levanta un servicio real de [FastAPI](https://fastapi.tiangolo.com/) que envuelve un conjunto de datos de unos cientos de citas y chistes que viene incluido con el proyecto, con las dos cosas que toda API pública real necesita y que los ejemplos de juguete suelen omitir, autenticación por clave de API y limitación de tasa, construidas a mano, no importadas de una biblioteca. Asume Python a nivel 101; no se requiere nada de Análisis de Datos.
 
-Esto es opcional y no calificado; consulta [Proyectos del mundo real](/es/proyectos) para ver la lista completa y creciente.
+Esto es opcional y no calificado; consulta [Proyectos del mundo real](/es/proyectos/) para ver la lista completa y creciente.
 
 ## 🎯 Lo que harás
 
@@ -26,9 +27,9 @@ Esto es opcional y no calificado; consulta [Proyectos del mundo real](/es/proyec
 
 **Los notebooks son un ajuste genuinamente bueno aquí, a diferencia de la mayoría de los otros proyectos de servidor de larga duración de esta serie**, con una salvedad. Una celda de notebook no puede mantener abierto un puerto de escucha real de la forma en que Colab, Kaggle y Binder aíslan las redes, así que es una mala opción para *ejecutar de verdad* `uvicorn` y golpearlo por HTTP real. Pero FastAPI incluye un `TestClient` que habla con tu objeto `app` directamente, dentro del proceso, sin socket ni puerto de por medio, exactamente las mismas rutas, códigos de estado y cabeceras, solo que invocadas como llamadas a funciones de Python en lugar de peticiones de red. Es una demostración legítimamente buena de la lógica de paginación, filtrado, autenticación y limitación de tasa, y [`examples/rate-limited-api/notebook.es.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/rate-limited-api/notebook.es.ipynb) hace exactamente eso:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/rate-limited-api/notebook.es.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/rate-limited-api/notebook.es.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Frate-limited-api%2Fnotebook.es.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/rate-limited-api/notebook.es.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/rate-limited-api/notebook.es.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Frate-limited-api%2Fnotebook.es.ipynb)
 
 Trata el notebook como una forma de *ver* rápidamente el comportamiento de la API, no como un reemplazo para ejecutar `uvicorn` localmente y lanzar peticiones reales contra él, los pasos de abajo hacen lo real.
 

@@ -1,6 +1,7 @@
 ---
 title: "Consultar una base de datos en lenguaje natural con MCP"
 description: "Construye un servidor MCP que expone una base de datos SQLite local, y observa a un cliente LLM escribir y ejecutar su propio SQL para responder preguntas en lenguaje natural sobre ella."
+difficulty: "intermediate"
 ---
 
 
@@ -8,7 +9,7 @@ description: "Construye un servidor MCP que expone una base de datos SQLite loca
 
 Las bases de datos suelen estar detrás de un muro de SQL que solo quienes lo escribieron pueden consultar con comodidad. MCP cambia esa forma: en lugar de enseñarle SQL a todo el mundo, expones una base de datos mediante un puñado de herramientas bien descritas, y dejas que un cliente LLM escriba y ejecute el SQL él mismo, en tu nombre, una pregunta a la vez. Este proyecto construye exactamente eso: una pequeña base de datos SQLite local (una biblioteca de barrio: libros, autores, socios, préstamos) y un servidor MCP que permite a un asistente de IA listar sus tablas, inspeccionar el esquema de una tabla y ejecutar consultas **de solo lectura** sobre ella, de modo que puedas preguntar algo como "¿qué libros no ha devuelto todavía la biblioteca?" en lenguaje natural y verlo respondido correctamente.
 
-Este proyecto asume Python 101, idealmente también Análisis de Datos (sentirte cómodo con tablas, columnas y consultas sobre datos estructurados hará que la parte de SQL encaje más rápido), y haber construido ya el proyecto [Construye un servidor MCP](/es/proyectos/mcp-server), este proyecto reutiliza la configuración de `FastMCP` de ese proyecto y no la vuelve a explicar desde cero. Es opcional y no se califica; consulta [Proyectos del mundo real](/es/proyectos) para ver la lista completa y creciente.
+Este proyecto asume Python 101, idealmente también Análisis de Datos (sentirte cómodo con tablas, columnas y consultas sobre datos estructurados hará que la parte de SQL encaje más rápido), y haber construido ya el proyecto [Construye un servidor MCP](/es/proyectos/mcp-server/), este proyecto reutiliza la configuración de `FastMCP` de ese proyecto y no la vuelve a explicar desde cero. Es opcional y no se califica; consulta [Proyectos del mundo real](/es/proyectos/) para ver la lista completa y creciente.
 
 ## 🎯 Qué vas a hacer
 
@@ -25,8 +26,8 @@ Este proyecto asume Python 101, idealmente también Análisis de Datos (sentirte
 
 **Google Colab y Kaggle tampoco pueden ejecutar el servidor real**, el mismo razonamiento que en Construye un servidor MCP: una celda de notebook no puede ser un proceso local persistente al que se conecte un cliente de escritorio. Lo que un notebook sí puede hacer aquí es demostrar las funciones subyacentes de consulta e inspección de esquema de forma aislada, con simples llamadas a funciones y sin ningún protocolo MCP de por medio, para eso está [`examples/mcp-sqlite-server/notebook.es.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/mcp-sqlite-server/notebook.es.ipynb). Haz clic en una insignia para abrirlo directamente, sin ninguna instalación local:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/mcp-sqlite-server/notebook.es.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/mcp-sqlite-server/notebook.es.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/mcp-sqlite-server/notebook.es.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/mcp-sqlite-server/notebook.es.ipynb)
 
 ## Configuración
 

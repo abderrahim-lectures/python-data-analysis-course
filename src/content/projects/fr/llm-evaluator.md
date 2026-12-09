@@ -1,13 +1,14 @@
 ---
 title: "Suite d'Évaluation LLM"
 description: "Évaluez et comparez les performances des LLM en termes de précision, vitesse, coût et métriques de sécurité."
+difficulty: "advanced"
 ---
 
 # ⚖️ Construire une Suite d'Évaluation LLM
 
 Chaque LLM semble impressionnant dans les vidéos de démo. En choisir un pour la production nécessite des chiffres concrets : la précision sur ta tâche, la latence sous charge, le coût par appel et la question de savoir s'il émet des sorties nuisibles. Ce projet construit une suite d'évaluation standard qui exécute un ensemble de cas de test sur plusieurs modèles et les note sur la précision, la latence, le coût et la sécurité.
 
-Cela suppose Python 101 et l'aisance avec pandas issu de Analyse de Données. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets) pour la liste complète.
+Cela suppose Python 101 et l'aisance avec pandas issu de Analyse de Données. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets/) pour la liste complète.
 
 ## 🎯 Ce que tu vas faire
 
@@ -21,9 +22,9 @@ Cela suppose Python 101 et l'aisance avec pandas issu de Analyse de Données. C'
 
 **En local avec `uv`** est le chemin principal.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/llm-evaluator/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/llm-evaluator/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fllm-evaluator%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/llm-evaluator/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/llm-evaluator/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fllm-evaluator%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

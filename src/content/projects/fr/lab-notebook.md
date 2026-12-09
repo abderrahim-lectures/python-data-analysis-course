@@ -1,13 +1,14 @@
 ---
 title: "Cahier de Laboratoire Numérique"
 description: "Enregistrez des expériences avec des données structurées, des calculs et des pipelines d'analyse reproductibles."
+difficulty: "intermediate"
 ---
 
 # 📓 Construire un Cahier de Laboratoire Numérique
 
 Les scientifiques suivent les expériences, les hypothèses et les résultats versionnés. Un cahier de laboratoire numérique fait la même chose mais de façon structurée : chaque expérience reçoit un modèle, les mesures alimentent les calculs et les résultats s'exportent comme des rapports reproductibles. Ce projet construit exactement cela.
 
-Cela suppose Python 101 et l'aisance avec pandas issu de Analyse de Données. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets) pour la liste complète.
+Cela suppose Python 101 et l'aisance avec pandas issu de Analyse de Données. C'est optionnel et non noté ; voir [Projets du monde réel](/fr/projets/) pour la liste complète.
 
 ## 🎯 Ce que tu vas faire
 
@@ -21,9 +22,9 @@ Cela suppose Python 101 et l'aisance avec pandas issu de Analyse de Données. C'
 
 **En local avec `uv`** est le chemin principal, c'est un outil CLI qui écrit des fichiers d'expériences et des PDF.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/lab-notebook/notebook.fr.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/lab-notebook/notebook.fr.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Flab-notebook%2Fnotebook.fr.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/lab-notebook/notebook.fr.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/lab-notebook/notebook.fr.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Flab-notebook%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

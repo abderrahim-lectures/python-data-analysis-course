@@ -21,7 +21,7 @@ learningObjectives:
 
 «التعلم الآلي الآلي» في البرامج التعليمية يعيش على خادم تستأجره. يشغّل هذا المشروع الفكرة ذاتها على حاسوبك المحمول: طيار آلي صغير يأخذ صفوفًا خام، وينظّفها بخط أنابيب متسلسل، ويُسابق حفنة نماذج بمعايرة متقاطعة سليمة، ويضبط الواعدة منها ببحث شبكي، ويصدّر الفائز المتسلسل الذي يعيد تحميله في أي مكان. على الطريق يعلّم الانضباط الذي ترمّزه مكتبات ML الحقيقية: **تقسيم التدريب/الاختبار يُقرَّر قبل أي ضبط**، و**الملء والقياس يتعلّمان من بيانات التدريب فقط**، و**البحث الشبكي المضبوط على المعايرة قد يخالف مجموعة الاختبار** ، هذا المشروع يجعل الثلاثة صالحة للملاحظة ببيانات صغيرة مكتوبة باليد. المجموعة اصطناعية (إحصاءات حركة شبكة تترابط مع حالة سليمة/غير سليمة)، فكل رقم في هذا الدليل قابل للتكرار من بذرة ثابتة.
 
-هذا يفترض pandas وsklearn أساسيًا وبعض numpy. إنه مشروع اختياري غير مُقيَّم ، راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة والنامية. يثبّت حزمتين (`pandas`, `scikit-learn`) ، و`uv` يجعل ذلك سهلًا.
+هذا يفترض pandas وsklearn أساسيًا وبعض numpy. إنه مشروع اختياري غير مُقيَّم ، راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة والنامية. يثبّت حزمتين (`pandas`, `scikit-learn`) ، و`uv` يجعل ذلك سهلًا.
 
 ## 🎯 ما ستفعله
 
@@ -42,9 +42,9 @@ uv add pandas scikit-learn joblib
 
 **Google Colab وKaggle Notebooks وBinder** يشغّلون كل خطوة دون تعديل ، المنصتان تحملان pandas وscikit-learn مثبتين مسبقًا. البيانات الاصطناعية والبذور الثابتة تجعل ناتج الدفتر متطابقًا عبر الأجهزة.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/automl-pipeline/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/automl-pipeline/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fautoml-pipeline%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/automl-pipeline/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/automl-pipeline/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fautoml-pipeline%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

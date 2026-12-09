@@ -19,7 +19,7 @@ prerequisites:
 
 Chaque site web a des signaux SEO invisibles, descriptions méta, hiérarchie des en-têtes, balises Open Graph, qui déterminent si les moteurs de recherche le classent bien ou l'enterrent. Ce projet construit une boîte à outils qui récupère n'importe quelle URL, extrait ces signaux, les score contre les meilleures pratiques, et génère un rapport structuré que tu peux comparer à travers plusieurs pages, le tout avec des bibliothèques Python pures qui tournent n'importe où.
 
-Cela suppose les bases de Python, les bases de HTML, et la bibliothèque `requests` (couverte dans la Configuration), rien de l'Analyse de Données n'est requis. C'est optionnel et non noté ; vois [Projets du monde réel](/fr/projets) pour la liste complète, et grandissante.
+Cela suppose les bases de Python, les bases de HTML, et la bibliothèque `requests` (couverte dans la Configuration), rien de l'Analyse de Données n'est requis. C'est optionnel et non noté ; vois [Projets du monde réel](/fr/projets/) pour la liste complète, et grandissante.
 
 ## 🎯 Ce que tu vas faire
 
@@ -42,9 +42,9 @@ Ce projet fonctionne presque partout, `requests`, `BeautifulSoup` et `pandas` so
 **Binder et les Notebooks Kaggle** fonctionnent aussi, puisque aucun GPU ni dépendance native n'est nécessaire.
 
 - **Exécutez-le dans le navigateur.** Un compagnon notebook interactif est prêt, ouvrez-le dans Colab, Kaggle ou Binder et suivez les étapes dans l'ordre.
-  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/seo-analyzer/notebook.fr.ipynb)
-  [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/seo-analyzer/notebook.fr.ipynb)
-  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fseo-analyzer%2Fnotebook.fr.ipynb)
+  [![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/seo-analyzer/notebook.fr.ipynb)
+  [![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/seo-analyzer/notebook.fr.ipynb)
+  [![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fseo-analyzer%2Fnotebook.fr.ipynb)
 
 ## Configuration
 

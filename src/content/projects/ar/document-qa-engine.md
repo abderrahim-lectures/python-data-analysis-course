@@ -19,7 +19,7 @@ learningObjectives:
 
 في عالم ما قبل نماذج اللغة الكبيرة ، وفي كل بيئة طرفية يكون فيها النموذج ثقيلًا جدًا أو بطيئًا جدًا أو باهظًا جدًا ، «اسأل مستنداتك» هي *مشكلة بحث مع تنسيق جميل*. الآلية صادقة وتعلّمك أكثر من القشرة الحوارية: قسّم النص المؤلَّف إلى كتل، وفهرِس كل مصطلح إلى الكتل التي يظهر فيها، وسجّل الكتل لاستعلام، واختر الجملة التي تجيب عنه أفضل إجابة، واستشهد بمصدرها. هذا المشروع يبني الطبقات الخمس كلها في بايثون نقي، وسترى محركًا حقيقيًا يفعل شيئًا حقيقيًا: لا تخمين لأحد، وكل إجابة تحمل اسم الملف الذي أتت منه.
 
-يفترض هذا ما يعادل بايثون 101 إضافةً إلى الراحة مع `re` و`pathlib`. لا شيء من وحدة تحليل البيانات مطلوب. هذا المشروع اختياري وغير مقيَّم؛ راجع [المشاريع الواقعية](/ar/مشاريع) للقائمة الكاملة المتزايدة.
+يفترض هذا ما يعادل بايثون 101 إضافةً إلى الراحة مع `re` و`pathlib`. لا شيء من وحدة تحليل البيانات مطلوب. هذا المشروع اختياري وغير مقيَّم؛ راجع [المشاريع الواقعية](/ar/مشاريع/) للقائمة الكاملة المتزايدة.
 
 ## 🎯 ما ستفعله
 
@@ -37,9 +37,9 @@ learningObjectives:
 
 **Google Colab وKaggle Notebooks أو Binder** تعمل مع كل خطوة ، يشغّل الدفتر في [`examples/document-qa-engine/notebook.ar.ipynb`](https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/document-qa-engine/notebook.ar.ipynb) المحرك نفسه على النص المؤلَّف المرفق في الذاكرة.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/document-qa-engine/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/document-qa-engine/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fdocument-qa-engine%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/document-qa-engine/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/document-qa-engine/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fdocument-qa-engine%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 

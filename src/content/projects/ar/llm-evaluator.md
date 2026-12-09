@@ -1,6 +1,7 @@
 ---
 title: "مجموعة تقييم LLM"
 description: "قياس ومقارنة أداء LLM عبر مقاييس الدقة والسرعة والتكلفة والأمان."
+difficulty: "advanced"
 ---
 
 
@@ -8,7 +9,7 @@ description: "قياس ومقارنة أداء LLM عبر مقاييس الدق�
 
 يبدو كل نموذج لغوي كبير مبهرًا في فيديوهات العروض التوضيحية. اختيار واحد للإنتاج يتطلب أرقامًا صلبة: الدقة على مهمتك، وزمن الانتظار تحت الحمل، والتكلفة لكل استدعاء، وما إذا كان ينتج مخرجًا ضارًا. يبني هذا المشروع مجموعة تقييم معيارية تشغّل مجموعة حالات اختبار عبر نماذج متعددة وتقيّمها على الدقة وزمن الانتظار والتكلفة والأمان.
 
-يفترض هذا إنهاء Python 101 وارتياحًا مع pandas من تحليل البيانات. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع) للاطلاع على القائمة الكاملة.
+يفترض هذا إنهاء Python 101 وارتياحًا مع pandas من تحليل البيانات. هذا اختياري وغير مُقيَّم؛ راجع [مشاريع من العالم الحقيقي](/ar/مشاريع/) للاطلاع على القائمة الكاملة.
 
 ## 🎯 ما ستفعله
 
@@ -22,9 +23,9 @@ description: "قياس ومقارنة أداء LLM عبر مقاييس الدق�
 
 **محليًا باستخدام `uv`** هو المسار الأساسي.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/llm-evaluator/notebook.ar.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/llm-evaluator/notebook.ar.ipynb)
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fllm-evaluator%2Fnotebook.ar.ipynb)
+[![Open In Colab](/img/badges/colab.svg)](https://colab.research.google.com/github/abderrahim-lectures/python-data-analysis-course/blob/main/examples/llm-evaluator/notebook.ar.ipynb)
+[![Open In Kaggle](/img/badges/kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/abderrahim-lectures/python-data-analysis-course/blob/main/examples/llm-evaluator/notebook.ar.ipynb)
+[![Binder](/img/badges/binder.svg)](https://mybinder.org/v2/gh/abderrahim-lectures/python-data-analysis-course/main?filepath=examples%2Fllm-evaluator%2Fnotebook.ar.ipynb)
 
 ## الإعداد
 
