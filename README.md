@@ -17,6 +17,8 @@ A free, browser-based Python and data analysis course — no installs required u
 
 Everything is searchable and filterable: the 136 projects by tag and difficulty, and all 272 lessons from a search box on the learn hub that matches titles, descriptions, tags and module names in the reader's own language.
 
+Questions, corrections and feedback go through a [contact page](https://pyda-course.online/contact/) available in all four locales; the page carries no email address, so address scrapers have nothing to harvest.
+
 Run entirely in the browser: every lesson's code is a runnable cell powered by Pyodide (Python compiled to WebAssembly) — hit ▶ Run and it executes right on the page, no install, no account. A dedicated [playground page](https://pyda-course.online/playground) offers a big scratch editor with a ⛶ "open in full-screen editor" button on every lesson cell. Each lesson also ships a generated `.ipynb` companion (see `notebooks/`) with one-click Colab/Kaggle/Binder/nbviewer/Deepnote badges for anyone who wants a real Jupyter environment, and bundled datasets (CSVs under `public/datasets/`, served via a manifest) are mounted into the in-browser filesystem automatically so `open('students-performance.csv')` just works.
 
 The whole site ships in four languages — English, Arabic (right-to-left), Spanish and French — with translated URL segments, so a lesson lives at `/learn/python-101/normal/lessons/01-printing`, `/ar/تعلم/python-101/عادي/دروس/01-printing`, `/es/aprender/...` and `/fr/apprendre/...`.
@@ -25,9 +27,9 @@ See [`plan/`](./plan/README.md) for the full design plan and rationale behind ev
 
 ## Screenshots
 
-| Homepage + onboarding | Lesson + playground | Progress & badges | Mobile |
+| Homepage | Lesson + playground | Progress & badges | Mobile |
 |---|---|---|---|
-| ![Homepage with the onboarding card](./static/img/screenshots/homepage.png) | ![Lesson page with runnable cells](./static/img/screenshots/lesson-page.png) | ![Progress page with badges](./static/img/screenshots/progress-page.png) | ![Mobile lesson view](./static/img/screenshots/mobile-lesson.png) |
+| ![Homepage](./static/img/screenshots/homepage.png) | ![Lesson page with runnable cells](./static/img/screenshots/lesson-page.png) | ![Progress page with badges](./static/img/screenshots/progress-page.png) | ![Mobile lesson view](./static/img/screenshots/mobile-lesson.png) |
 
 ## Learning objectives
 
